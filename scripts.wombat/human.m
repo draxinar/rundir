@@ -2252,7 +2252,18 @@ trigger give {
 						}
 						Q463 = Q55U;
 					}
+					int before = getSkillLevelNoStatNoMod(giver, Q5TI);
+					if (Q463 <= 0x00) {
+						bark(this, "I cannot teach thee, for thou knowest all I can teach!");
+						return(0x00);
+					}
 					addSkillLevel(giver, Q5TI, Q463);
+					if (getSkillLevelNoStatNoMod(giver, Q5TI) <= before) {
+						setObjVar(this, "trainerSkillToTeach", Q5TI);
+						setObjVar(giver, "trainingSkillToLearn", Q5U5);
+						systemMessage(giver, "Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first.");
+						return(0x00);
+					}
 					bark(this, "Let me show thee something of how this is done.");
 					Q4J9(this);
 					if ((isShopkeeper(this)) && (getObjType(givenobj) == 0x0EED)) {
