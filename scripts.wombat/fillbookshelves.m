@@ -38,8 +38,10 @@ trigger decay {
 		if (!hasObjVar(this, "filled")) {
 			Q4JX(this);
 			setObjVar(this, "filled", 0x01);
-		} else if (!hasCallback(this, 0x50)) {
-			callback(this, random(0x0E10, 0x1518), 0x50);
+		} else {
+			if (!hasCallback(this, 0x50)) {
+				callback(this, random(0x0E10, 0x1518), 0x50);
+			}
 		}
 	}
 	return(0x01);
