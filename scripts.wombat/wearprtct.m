@@ -1,5 +1,7 @@
 inherits spelskil;
 
+member int equipped;
+
 trigger creation {
 	shortcallback(this, 0x01, 0x2F);
 	return(0x01);
@@ -24,9 +26,20 @@ function int Q53Z() {
 	return(charges);
 }
 
+function void takeBack(obj wearer) {
+	if (equipped) {
+		int mod = modifySkillMod(wearer, 0x05, (0x00 - 0x64));
+	} else {
+		loseSkillLevel(wearer, 0x05, 0x64);
+	}
+	equipped = 0x00;
+	return;
+}
+
 trigger equip {
 	if (Q53Z()) {
 		int mod = modifySkillMod(equippedon, 0x05, 0x64);
+		equipped = 0x01;
 	} else {
 		detachScript(this, "wearprtct");
 	}
@@ -34,14 +47,14 @@ trigger equip {
 }
 
 trigger unequip {
-	int mod = modifySkillMod(unequippedfrom, 0x05, (0x00 - 0x64));
+	takeBack(unequippedfrom);
 	return(0x01);
 }
 
 trigger time("min:*0") {
 	if (isEquipped(this)) {
 		if (!Q53Z()) {
-			int mod = modifySkillMod(containedBy(this), 0x05, (0x00 - 0x64));
+			takeBack(containedBy(this));
 			detachScript(this, "wearprtct");
 		}
 	}

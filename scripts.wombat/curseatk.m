@@ -4,6 +4,8 @@ member int Q688;
 
 member int Q472;
 
+member int equipped;
+
 trigger equip {
 	list Q57J = 0x0F4F, 0x0F50, 0x13B1, 0x13B2, 0x13FC, 0x13FD;
 	int weapon = getObjType(this);
@@ -20,16 +22,21 @@ trigger equip {
 	} else {
 		mod = modifySkillMod(equippedon, 0x1B, (0x00 - Q472));
 	}
+	equipped = 0x01;
 	return(0x01);
 }
 
 trigger unequip {
 	Q472 = 0xC8;
-	int mod;
+	int skill = 0x1B;
 	if (Q688 == 0x01) {
-		mod = modifySkillMod(unequippedfrom, 0x1F, Q472);
-	} else {
-		mod = modifySkillMod(unequippedfrom, 0x1B, Q472);
+		skill = 0x1F;
 	}
+	if (equipped) {
+		int mod = modifySkillMod(unequippedfrom, skill, Q472);
+	} else {
+		addSkillLevel(unequippedfrom, skill, Q472);
+	}
+	equipped = 0x00;
 	return(0x01);
 }
