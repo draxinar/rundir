@@ -10842,6 +10842,7 @@
 <alignment      EVIL>
 <notoriety      -125>
 <objvar         int nonHuman 0>
+<objvar         int packLeader   1>
 <script         nonhuman>
 <script         nonhumaneq>
 <script         loot>
@@ -10866,12 +10867,12 @@
 <eq             { rich_backpack 1 filthyrich_backpack 2 } 0 0 1>
 <eq             { flithyrich_backpack 0 } 0 0 1>
 <eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
-<eq           100522 0 0 -1 AT  1 -1 0 >
-<eq           100538 0 0 -1 AT  2  2 0 >
-<eq           100538 0 0 -1 AT  2 -2 0 >
-<eq           100538 0 0 -1 AT -2  2 0 >
-<eq           100528 0 0 -1 AT -3 -3 0 >
-<eq           100602 0 0 -1 AT -1  1 0 >
+<eq           100522 0 0 -1 AT  1 -1 0 pack_cleanup>
+<eq           100538 0 0 -1 AT  2  2 0 pack_cleanup>
+<eq           100538 0 0 -1 AT  2 -2 0 pack_cleanup>
+<eq           100538 0 0 -1 AT -2  2 0 pack_cleanup>
+<eq           100528 0 0 -1 AT -3 -3 0 pack_cleanup>
+<eq           100602 0 0 -1 AT -1  1 0 pack_cleanup>
 <resource       food        15  3    MEAT>
 <resource       shelter    576  1    CAVES>
 <resource       shelter    576  1    DUNGEONS>
@@ -10899,6 +10900,7 @@
 <notoriety      -125>
 <hue            { red_colors 1 34 39 1 } >
 <objvar         int petCanTame   90>
+<objvar         int packLeader   1>
 <objvar         int petAckSfx    animals_wolf1>
 <objvar         int petRefuseSfx animals_wolf4>
 <script         monster>
@@ -10921,12 +10923,12 @@
 <sk             skill_battle_defense 1d125+625>
 <naturalwc      4d5+2>
 <naturalac      11>
-<eq             100605 0 0 -1 AT -1 1 0>
-<eq             100605 0 0 -1 AT 2 -2 0>
-<eq             100605 0 0 -1 AT -3 3 0>
-<eq             100605 0 0 -1 AT -2 -2 0>
-<eq             100605 0 0 -1 AT 1 -1 0>
-<eq             100605 0 0 -1 AT 3 -3 0>
+<eq             100605 0 0 -1 AT -1 1 0 pack_cleanup>
+<eq             100605 0 0 -1 AT 2 -2 0 pack_cleanup>
+<eq             100605 0 0 -1 AT -3 3 0 pack_cleanup>
+<eq             100605 0 0 -1 AT -2 -2 0 pack_cleanup>
+<eq             100605 0 0 -1 AT 1 -1 0 pack_cleanup>
+<eq             100605 0 0 -1 AT 3 -3 0 pack_cleanup>
 <resource       food        15  3    MEAT>
 <resource       shelter    288  1    CAVES>
 <resource       production   6  0    CARNIVOREMEAT>

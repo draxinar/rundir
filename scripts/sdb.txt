@@ -9044,3 +9044,11 @@ learned
 "You get "
 " gold back."
 fee
+leader
+nearest
+mobs
+mob
+distance
+"packLeader"
+"pack_cleanup"
+players
