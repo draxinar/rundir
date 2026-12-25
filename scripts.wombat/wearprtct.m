@@ -26,7 +26,7 @@ function int Q53Z() {
 
 trigger equip {
 	if (Q53Z()) {
-		addSkillLevel(equippedon, 0x05, 0x64);
+		int mod = modifySkillMod(equippedon, 0x05, 0x64);
 	} else {
 		detachScript(this, "wearprtct");
 	}
@@ -34,14 +34,14 @@ trigger equip {
 }
 
 trigger unequip {
-	loseSkillLevel(unequippedfrom, 0x05, 0x64);
+	int mod = modifySkillMod(unequippedfrom, 0x05, (0x00 - 0x64));
 	return(0x01);
 }
 
 trigger time("min:*0") {
 	if (isEquipped(this)) {
 		if (!Q53Z()) {
-			loseSkillLevel(containedBy(this), 0x05, 0x64);
+			int mod = modifySkillMod(containedBy(this), 0x05, (0x00 - 0x64));
 			detachScript(this, "wearprtct");
 		}
 	}

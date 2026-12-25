@@ -14,20 +14,22 @@ trigger equip {
 			Q688 = 0x01;
 		}
 	}
+	int mod;
 	if (Q688 == 0x01) {
-		loseSkillLevel(equippedon, 0x1F, Q472);
+		mod = modifySkillMod(equippedon, 0x1F, (0x00 - Q472));
 	} else {
-		loseSkillLevel(equippedon, 0x1B, Q472);
+		mod = modifySkillMod(equippedon, 0x1B, (0x00 - Q472));
 	}
 	return(0x01);
 }
 
 trigger unequip {
 	Q472 = 0xC8;
+	int mod;
 	if (Q688 == 0x01) {
-		addSkillLevel(unequippedfrom, 0x1F, Q472);
+		mod = modifySkillMod(unequippedfrom, 0x1F, Q472);
 	} else {
-		addSkillLevel(unequippedfrom, 0x1B, Q472);
+		mod = modifySkillMod(unequippedfrom, 0x1B, Q472);
 	}
 	return(0x01);
 }
