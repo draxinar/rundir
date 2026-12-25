@@ -18904,13 +18904,14 @@
 <frequency    110>
 <region       { ORCCAMP 10 DARKFOREST 1 } >
 <regionlimit  { ORCCAMP 10 DARKFOREST 2 } >
-<eq           100522 0 0 -1 AT  1 -1 0 >
-<eq           100538 0 0 -1 AT  2  2 0 >
-<eq           100538 0 0 -1 AT  2 -2 0 >
-<eq           100538 0 0 -1 AT -2  2 0 >
-<eq           100538 0 0 -1 AT -2 -2 0 >
-<eq           100528 0 0 -1 AT -3 -3 0 >
-<eq           100602 0 0 -1 AT 0 0 0 >
+<script       poi_cleanup>
+<eq           100522 0 0 -1 AT  1 -1 0 poi_cleanup>
+<eq           100538 0 0 -1 AT  2  2 0 poi_cleanup>
+<eq           100538 0 0 -1 AT  2 -2 0 poi_cleanup>
+<eq           100538 0 0 -1 AT -2  2 0 poi_cleanup>
+<eq           100538 0 0 -1 AT -2 -2 0 poi_cleanup>
+<eq           100528 0 0 -1 AT -3 -3 0 poi_cleanup>
+<eq           100602 0 0 -1 AT 0 0 0 poi_cleanup>
 <@@@ END @@@>
 <1558>
 # Small Lizardman Camp
