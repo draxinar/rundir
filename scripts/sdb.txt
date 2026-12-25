@@ -9026,3 +9026,6 @@ fillbookshelves
 "This doesn't belong to me, I'll have to steal it."
 before
 "Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first."
+"Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first."
+taken
+"poi_cleanup"
