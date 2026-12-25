@@ -9029,3 +9029,18 @@ before
 "Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first."
 taken
 "poi_cleanup"
+findOffer
+offers
+teacher
+who
+getOffer
+learner
+"trainingOffers"
+closeOffer
+openOffer
+coins
+learned
+"The skill cap (700 points) has no room for more."
+"You get "
+" gold back."
+fee

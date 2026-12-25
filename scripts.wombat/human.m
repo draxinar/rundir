@@ -20,6 +20,63 @@ forward int Q4M7(obj , obj , string );
 
 forward int Q4LD(obj , obj , string );
 
+function int findOffer(list offers, obj teacher) {
+	int i;
+	for (i = 0x00; i < numInList(offers); i = i + 0x02) {
+		obj who = offers[i];
+		if (who == teacher) {
+			return(i);
+		}
+	}
+	return(i);
+}
+
+function int getOffer(obj learner, obj teacher) {
+	list offers;
+	if (hasObjListVar(learner, "trainingOffers")) {
+		getObjListVar(offers, learner, "trainingOffers");
+	}
+	int i = findOffer(offers, teacher);
+	int skill = 0xFF;
+	if (i < numInList(offers)) {
+		skill = offers[i + 0x01];
+	}
+	return(skill);
+}
+
+function void closeOffer(obj learner, obj teacher) {
+	list offers;
+	if (hasObjListVar(learner, "trainingOffers")) {
+		getObjListVar(offers, learner, "trainingOffers");
+	}
+	int i = findOffer(offers, teacher);
+	if (i < numInList(offers)) {
+		removeItem(offers, i);
+		removeItem(offers, i);
+		setObjVar(learner, "trainingOffers", offers);
+	}
+	if (numInList(offers) == 0x00) {
+		removeObjVar(learner, "trainingOffers");
+	}
+	return();
+}
+
+function void openOffer(obj learner, obj teacher, int skill) {
+	closeOffer(learner, teacher);
+	list offers;
+	if (hasObjListVar(learner, "trainingOffers")) {
+		getObjListVar(offers, learner, "trainingOffers");
+	}
+	if (numInList(offers) >= 0x10) {
+		removeItem(offers, 0x00);
+		removeItem(offers, 0x00);
+	}
+	appendToList(offers, teacher);
+	appendToList(offers, skill);
+	setObjVar(learner, "trainingOffers", offers);
+	return();
+}
+
 function int Q4UX(int Q52T) {
 	if (Q52T < 0x02) {
 		return(0x01);
@@ -1170,7 +1227,7 @@ function int Q5TJ(obj this, obj speaker, string arg) {
 	bark(this, Q44N);
 	Q4J9(this);
 	setObjVar(this, "trainerSkillToTeach", Q5TI);
-	setObjVar(speaker, "trainingSkillToLearn", Q5TI);
+	openOffer(speaker, this, Q5TI);
 	return(0x00);
 }
 
@@ -2208,74 +2265,60 @@ trigger give {
 			return(0x01);
 		}
 	}
-	if (hasObjVar(this, "trainerSkillToTeach")) {
-		if (0x00) {
-			bark(this, "I am teaching!");
+	int Q5TI = getOffer(giver, this);
+	if (Q5TI != 0xFF) {
+		int Q463;
+		int Q51L = getResource(Q463, givenobj, "gold", 0x03, 0x02);
+		if (Q463 > 0x00) {
+			if (Q463 < 0x0A) {
+				bark(this, "'Tis but a pittance! I require 10 gold at a minimum.");
+				return(0x00);
+			}
+			int coins = Q463;
+			int Q55U = (getSkillLevelNoStat(this, Q5TI) / 0x03) - getSkillLevelNoStat(giver, Q5TI);
+			if (Q463 > Q55U) {
+				Q463 = Q55U;
+			}
+			if (Q463 <= 0x00) {
+				closeOffer(giver, this);
+				bark(this, "I cannot teach thee, for thou knowest all I can teach!");
+				return(0x00);
+			}
+			int learned = getSkillLevelNoStatNoMod(giver, Q5TI);
+			addSkillLevel(giver, Q5TI, Q463);
+			learned = getSkillLevelNoStatNoMod(giver, Q5TI) - learned;
+			if (learned <= 0x00) {
+				systemMessage(giver, "Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first.");
+				return(0x00);
+			}
+			closeOffer(giver, this);
+			bark(this, "Let me show thee something of how this is done.");
+			Q4J9(this);
+			systemMessage(giver, "Your skill level increases.");
+			if (learned < Q463) {
+				systemMessage(giver, "The skill cap (700 points) has no room for more.");
+			}
+			if (getObjType(givenobj) != 0x0EED) {
+				deleteObject(givenobj);
+			} else {
+				if (coins > learned) {
+					systemMessage(giver, "You get " + (coins - learned) + " gold back.");
+				}
+				if (isShopkeeper(this)) {
+					int Q5B1 = depositIntoBank(this, givenobj, learned);
+				} else {
+					obj fee = createNoResObjectAt(0x0EED, getLocation(this));
+					transferResources(fee, givenobj, learned, "gold");
+					deleteObject(fee);
+				}
+			}
+			intRet(0x01);
+			return(0x00);
 		}
-		if (hasObjVar(giver, "trainingSkillToLearn")) {
-			if (0x00) {
-				bark(this, "And the asker is learning.");
-			}
-			int Q5TI = getObjVar(this, "trainerSkillToTeach");
-			int Q5U5 = getObjVar(giver, "trainingSkillToLearn");
+		if (hasObjVar(this, "trainerSkillToTeach")) {
 			removeObjVar(this, "trainerSkillToTeach");
-			removeObjVar(giver, "trainingSkillToLearn");
-			if (Q5TI == Q5U5) {
-				if (0x00) {
-					bark(this, "And we agree on what to learn.");
-				}
-				int Q463;
-				int Q51L = getResource(Q463, givenobj, "gold", 0x03, 0x02);
-				if (0x00) {
-					string Q50R = Q463;
-					bark(this, Q50R);
-					if (!Q51L) {
-						bark(this, "Failed to get gold resource on item.");
-					}
-				}
-				if (!Q51L) {
-					bark(this, "I require gold in payment!");
-					return(0x00);
-				}
-				if (Q463 < 0x0A) {
-					bark(this, "'Tis but a pittance! I require 10 gold at a minimum.");
-					return(0x00);
-				}
-				if (Q463 > 0x00) {
-					if (0x00) {
-						bark(this, "And I was paid.");
-					}
-					int Q55U = (getSkillLevelNoStat(this, Q5TI) / 0x03) - getSkillLevelNoStat(giver, Q5TI);
-					if (Q463 > Q55U) {
-						if (0x00) {
-							bark(this, "Overpaid, even.");
-						}
-						Q463 = Q55U;
-					}
-					int before = getSkillLevelNoStatNoMod(giver, Q5TI);
-					if (Q463 <= 0x00) {
-						bark(this, "I cannot teach thee, for thou knowest all I can teach!");
-						return(0x00);
-					}
-					addSkillLevel(giver, Q5TI, Q463);
-					if (getSkillLevelNoStatNoMod(giver, Q5TI) <= before) {
-						setObjVar(this, "trainerSkillToTeach", Q5TI);
-						setObjVar(giver, "trainingSkillToLearn", Q5U5);
-						systemMessage(giver, "Make sure this skill is marked to raise. If you are near the skill cap (700 points) you may need to lose some points in another skill first.");
-						return(0x00);
-					}
-					bark(this, "Let me show thee something of how this is done.");
-					Q4J9(this);
-					if ((isShopkeeper(this)) && (getObjType(givenobj) == 0x0EED)) {
-						int Q5B1 = depositIntoBank(this, givenobj, Q463);
-					} else {
-						deleteObject(givenobj);
-					}
-					systemMessage(giver, "Your skill level increases.");
-					intRet(0x01);
-					return(0x00);
-				}
-			}
+			bark(this, "I require gold in payment!");
+			return(0x00);
 		}
 	}
 	list Q50W;
