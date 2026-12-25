@@ -79,6 +79,7 @@ function string Q4RI(string Q5NW) {
 trigger creation {
 	disableBehaviors(this);
 	setObjVar(this, "isPrisoner", 0x01);
+	attachScript(this, "poi_cleanup");
 
 member string Q5L1;
 	list Q5JS = "inn", "tavern", "city", "shrine", "city_yew", "city_vesper", "city_minoc", "city_nujelm", "city_cove", "city_moonglow", "city_magincia", "city_ocllo", "city_serphold", "city_jhelom", "city_skara", "city_trinsic";
@@ -219,5 +220,15 @@ trigger callback(0x01) {
 
 trigger callback(0x7A) {
 	deleteObject(this);
+	return(0x01);
+}
+
+trigger destroyed {
+	if (hasObjVar(this, "myBoardPost")) {
+		obj Q48K = getObjVar(this, "myBoardPost");
+		if (isValid(Q48K)) {
+			deleteObject(Q48K);
+		}
+	}
 	return(0x01);
 }
