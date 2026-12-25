@@ -50,8 +50,11 @@ trigger speech("*") {
 				list args = 0x06;
 				if (getSkillLevel(speaker, 0x26) < 0x3C) {
 					bark(this, "Bless thee sir, for that cause I will teach you to track it down for free!");
-					systemMessage(speaker, "Your skill level increases.");
+					int before = getSkillLevelNoStatNoMod(speaker, 0x26);
 					addSkillLevel(speaker, 0x26, (0x64 - getSkillLevel(speaker, 0x26)) * 0x0A);
+					if (getSkillLevelNoStatNoMod(speaker, 0x26) > before) {
+						systemMessage(speaker, "Your skill level increases.");
+					}
 					multimessage(speaker, "usedme", args);
 					Q5YX = 0x01;
 				} else {
