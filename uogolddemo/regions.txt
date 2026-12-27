@@ -1723,5 +1723,290 @@ version 64207
  9173  5932  2800   207   267  -127   127            0 ETTINSMALL_LOSTLANDS_4 0 0 0 0 0
  9174  5932  2800   207   267  -127   127            0 REAPERSMALL_LOSTLANDS 0 0 0 0 0
  9175  5932  2800   207   267  -127   127            0 CORPSERSMALL_LOSTLANDS 0 0 0 0 0
+ 9176   936   280   128   200  -127   127            0 WARPARTYMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9177   936   280   128   200  -127   127            0 ORCMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9178   936   280   128   200  -127   127            0 ETTINMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9179   936   280   128   200  -127   127            0 HARPYMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9180   936   280   128   200  -127   127            0 CORPSERMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9181   936   280   128   200  -127   127            0 REAPERMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9182   936   280   128   200  -127   127            0 RATMANMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9183   936   280   128   200  -127   127            0 LIZARDMANMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9184   936   280   128   200  -127   127            0 DIREWOLFMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9185   936   280   128   200  -127   127            0 AIRELEMENTALMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9186   936   280   128   200  -127   127            0 WATERELEMENTALMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9187   936   280   128   200  -127   127            0 GAZERMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9188   936   280   128   200  -127   127            0 GARGOYLEMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9189   936   280   128   200  -127   127            0 DOEMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9190   936   280   128   200  -127   127            0 RABBITMEDIUM_S01 0 0 0 0 0 Site 1: E peninsula N of Yew
+ 9191   792   344    88   176  -127   127            0 DOELARGE_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9192   792   344    88   176  -127   127            0 BSTAGMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9193   792   344    88   176  -127   127            0 ORCMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9194   792   344    88   176  -127   127            0 ETTINMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9195   792   344    88   176  -127   127            0 HARPYMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9196   792   344    88   176  -127   127            0 CORPSERMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9197   792   344    88   176  -127   127            0 REAPERMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9198   792   344    88   176  -127   127            0 RATMANMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9199   792   344    88   176  -127   127            0 LIZARDMANMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9200   792   344    88   176  -127   127            0 DIREWOLFMEDIUM_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9201   792   344    88   176  -127   127            0 AIRELEMENTALSMALL_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9202   792   344    88   176  -127   127            0 GARGOYLESMALL_S02 0 0 0 0 0 Site 2: W peninsula N of Yew
+ 9203   956   696    67   136  -127    -1            0 ELDERLICHE_S03 0 0 0 0 0 Site 3: Yew Catacombs
+ 9204   800   896   352   256  -127   127            0 WARPARTYLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9205   800   896   352   256  -127   127            0 ETTINLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9206   800   896   352   256  -127   127            0 TROLLLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9207   800   896   352   256  -127   127            0 OGRELARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9208   800   896   352   256  -127   127            0 LIZARDMANLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9209   800   896   352   256  -127   127            0 GIANTSPIDERLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9210   800   896   352   256  -127   127            0 ZOMBIELARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9211   800   896   352   256  -127   127            0 SKELETONLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9212   800   896   352   256  -127   127            0 GHOSTLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9213   800   896   352   256  -127   127            0 CORPSERLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9214   800   896   352   256  -127   127            0 REAPERLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9215   800   896   352   256  -127   127            0 WISPLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9216  1120   144   432   336  -127   127            0 WARPARTYLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9217  1120   144   432   336  -127   127            0 LIZARDMANLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9218  1120   144   432   336  -127   127            0 GIANTSPIDERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9219  1120   144   432   336  -127   127            0 ZOMBIELARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9220  1120   144   432   336  -127   127            0 WISPLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9221  1120   144   432   336  -127   127            0 AIRELEMENTALSMALL_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9222  1120   144   432   336  -127   127            0 GAZERSMALL_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9223   720  1152   384   144  -127   127            0 WARPARTYLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9224   720  1152   384   144  -127   127            0 ETTINLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9225   720  1152   384   144  -127   127            0 TROLLLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9226   720  1152   384   144  -127   127            0 OGRELARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9227   720  1152   384   144  -127   127            0 LIZARDMANLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9228   720  1152   384   144  -127   127            0 GIANTSPIDERLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9229   720  1152   384   144  -127   127            0 ZOMBIELARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9230   720  1152   384   144  -127   127            0 SKELETONLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9231   720  1152   384   144  -127   127            0 GHOSTLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9232   720  1152   384   144  -127   127            0 CORPSERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9233   720  1152   384   144  -127   127            0 REAPERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9234   720  1152   384   144  -127   127            0 WISPLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9235  1072   592   240   304  -127   127            0 WARPARTYLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9236  1072   592   240   304  -127   127            0 LIZARDMANLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9237  1072   592   240   304  -127   127            0 GIANTSPIDERLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9238  1072   592   240   304  -127   127            0 ZOMBIELARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9239  1072   592   240   304  -127   127            0 WISPLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9240   128  1344   152   184  -127   127            0 WARPARTYMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9241   128  1344   152   184  -127   127            0 ORCMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9242   128  1344   152   184  -127   127            0 ETTINMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9243   128  1344   152   184  -127   127            0 TROLLMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9244   128  1344   152   184  -127   127            0 CORPSERMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9245   128  1344   152   184  -127   127            0 REAPERMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9246   128  1344   152   184  -127   127            0 GAZERMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9247   128  1344   152   184  -127   127            0 WATERELEMENTALMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9248   128  1344   152   184  -127   127            0 AIRELEMENTALMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9249   128  1344   152   184  -127   127            0 HARPYMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9250   128  1344   152   184  -127   127            0 GARGOYLEMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9251   128  1344   152   184  -127   127            0 DIREWOLFMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9252   128  1344   152   184  -127   127            0 DOEMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9253   128  1344   152   184  -127   127            0 RABBITMEDIUM_S07 0 0 0 0 0 Site 7: Beach and forest NW of Shame
+ 9254   392  1584   152   128  -127   127            0 WARPARTYLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9255   392  1584   152   128  -127   127            0 AIRELEMENTALLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9256   392  1584   152   128  -127   127            0 WATERELEMENTALLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9257   392  1584   152   128  -127   127            0 GAZERLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9258   392  1584   152   128  -127   127            0 RABBITMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9259   748  1386    36    42  -127   127            0 ETTINSMALL_S10 0 0 0 0 0 Site 10: Ruins between Britain and Yew
+ 9260   748  1386    36    42  -127   127            0 TROLLSMALL_S10 0 0 0 0 0 Site 10: Ruins between Britain and Yew
+ 9261   748  1386    36    42  -127   127            0 LIZARDMANSMALL_S10 0 0 0 0 0 Site 10: Ruins between Britain and Yew
+ 9262   984  1288    96    56  -127   127            0 MOUNTAIN_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9263   984  1288    96    56  -127   127            0 RATMENCAMP_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9264   984  1344    96    56  -127   127            0 MOUNTAIN_S11_2 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9265   984  1344    96    56  -127   127            0 RATMENCAMP_S11_2 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9266  1000  1400    80    56  -127   127            0 MOUNTAIN_S11_3 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9267  1000  1400    80    56  -127   127            0 RATMENCAMP_S11_3 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9268   984  1288    96   168  -127   127            0 ORCLARGE_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9269   984  1288    96   168  -127   127            0 TROLLMEDIUM_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9270   984  1288    96   168  -127   127            0 ETTINMEDIUM_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9271   984  1288    96   168  -127   127            0 OGREMEDIUM_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9272   984  1288    96   168  -127   127            0 GAZERMEDIUM_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9273   984  1288    96   168  -127   127            0 HARPYMEDIUM_S11 0 0 0 0 0 Site 11: Orc and Rat Valley
+ 9274   796  1600    88   112  -127   127            0 RATMANSMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9275   796  1600    88   112  -127   127            0 ZOMBIESMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9276   796  1600    88   112  -127   127            0 GHOSTSMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9277   796  1600    88   112  -127   127            0 GIANTSPIDERSMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9278   796  1600    88   112  -127   127            0 ETTINSMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9279   796  1600    88   112  -127   127            0 OGRESMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9280   656  1784   280   232  -127   127            0 DOELARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9281   656  1784   280   232  -127   127            0 RABBITLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9282   656  1784   280   232  -127   127            0 ORCLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9283   656  1784   280   232  -127   127            0 GHOSTLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9284   656  1784   280   232  -127   127            0 HEADLESSLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9285   656  1784   280   232  -127   127            0 ZOMBIELARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9286   656  1784   280   232  -127   127            0 LIZARDMANLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9287   656  1784   280   232  -127   127            0 RATMANLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9288   656  1784   280   232  -127   127            0 WISPLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9289   656  1784   280   232  -127   127            0 GIANTSPIDERLARGE_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9290   656  1784   280   232  -127   127            0 ETTINSMALL_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9291   656  1784   280   232  -127   127            0 TROLLSMALL_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9292   656  1784   280   232  -127   127            0 OGRESMALL_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9293   656  1784   280   232  -127   127            0 HARPYSMALL_S13 0 0 0 0 0 Site 13: Peninsula N of Skara Brae
+ 9294  1016  1912    88    80  -127   127            0 OGRESMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9295  1016  1912    88    80  -127   127            0 ORCSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9296  1016  1912    88    80  -127   127            0 TROLLSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9297  1016  1912    88    80  -127   127            0 ETTINSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9298  1016  1912    88    80  -127   127            0 LIZARDMANSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9299  1016  1912    88    80  -127   127            0 GHOSTSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9300  1016  1912    88    80  -127   127            0 HARPYSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9301  1016  1912    88    80  -127   127            0 GIANTSPIDERSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9302  1016  1912    88    80  -127   127            0 SKELETONSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
+ 9303   904  1936    96   120  -127   127            0 DOELARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
+ 9304   904  1936    96   120  -127   127            0 RABBITLARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
+ 9305  1080  2016   272   144  -127   127            0 ETTINSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9306  1112  2206    62    62  -127   127            0 DOESMALL_S17 0 0 0 0 0 Site 17: Center of Hedge Maze
+ 9307  1112  2206    62    62  -127   127            0 RABBITSMALL_S17 0 0 0 0 0 Site 17: Center of Hedge Maze
+ 9308  1096  2752   168   296  -127   127            0 SLIMESMALL_S18 0 0 0 0 0 Site 18: Swamp S of Destard
+ 9309  1056  3392   136   168  -127   127            0 DOEMEDIUM_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island
+ 9310  1056  3392   136   168  -127   127            0 RABBITMEDIUM_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island
+ 9311  2300  3376   106   170  -127   127            0 RABBITLARGE_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9312  2300  3376   106   170  -127   127            0 SCORPIONSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9313  2436  3540   116   130  -127   127            0 PANTHERLARGE_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9314  2112  3032    64   128  -127   127            0 RATMANMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9315  2112  3032    64   128  -127   127            0 ETTINMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9316  2112  3032    64   128  -127   127            0 OGREMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9317  2112  3032    64   128  -127   127            0 ORCMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9318  2112  3032    64   128  -127   127            0 ZOMBIEMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9319  2112  3032    64   128  -127   127            0 SKELETONMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9320  2112  3032    64   128  -127   127            0 GHOSTMEDIUM_S21 0 0 0 0 0 Site 21: 2nd peninsula S of Trinsic
+ 9321  1808  2896   184   184  -127   127            0 ETTINMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9322  1808  2896   184   184  -127   127            0 OGREMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9323  1808  2896   184   184  -127   127            0 ORCMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9324  1808  2896   184   184  -127   127            0 GHOSTMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9325  1808  2896   184   184  -127   127            0 WISPMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9326  1808  2896   184   184  -127   127            0 DOEMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9327  1808  2896   184   184  -127   127            0 RABBITMEDIUM_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9328  1992  2968   136    80  -127   127            0 ETTINSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9329  1992  2968   136    80  -127   127            0 OGRESMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9330  1992  2968   136    80  -127   127            0 ORCSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9331  1992  2968   136    80  -127   127            0 GHOSTSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9332  1992  2968   136    80  -127   127            0 WISPSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9333  1992  2968   136    80  -127   127            0 DOESMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9334  1992  2968   136    80  -127   127            0 RABBITSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
+ 9335  1800  2232   336   224  -127   127            0 SLIMELARGE_S23 0 0 0 0 0 Site 23: Swamp N of Trinsic
+ 9336  1392  1880   208   208  -127   127            0 ORCMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9337  1392  1880   208   208  -127   127            0 RATMANMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9338  1392  1880   208   208  -127   127            0 TROLLMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9339  1392  1880   208   208  -127   127            0 ETTINMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9340  1392  1880   208   208  -127   127            0 MONGBATMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9341  1192  1256   264   224  -127   127            0 LIZARDMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9342  1192  1256   264   224  -127   127            0 HARPYLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9343  1192  1256   264   224  -127   127            0 ORCLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9344  1192  1256   264   224  -127   127            0 TROLLLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9345  1192  1256   264   224  -127   127            0 RATMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9346  1308  1050    50    50  -127   127            0 TROLLSMALL_S27 0 0 0 0 0 Site 27: Outside Despise entrance
+ 9347  1712  1264   200   304  -127   127            0 MONGBATLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9348  1712  1264   200   304  -127   127            0 ETTINLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9349  1712  1264   200   304  -127   127            0 TROLLLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9350  1712  1264   200   304  -127   127            0 DIREWOLFLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9351  1712  1264   200   304  -127   127            0 OGRELARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9352  1712  1264   200   304  -127   127            0 REAPERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9353  1712  1264   200   304  -127   127            0 CORPSERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9354  1712  1264   200   304  -127   127            0 SKELETONLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9355  1712  1264   200   304  -127   127            0 GARGOYLESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9356  1712  1264   200   304  -127   127            0 GAZERSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9357  1912  1216   104   136  -127   127            0 MONGBATSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9358  1912  1216   104   136  -127   127            0 ETTINSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9359  1912  1216   104   136  -127   127            0 TROLLSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9360  1912  1216   104   136  -127   127            0 OGRESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9361  1912  1216   104   136  -127   127            0 SKELETONSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9362  1912  1216   104   136  -127   127            0 DIREWOLFSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9363  1952  1336    72   232  -127   127            0 GARGOYLELARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9364  1952  1336    72   232  -127   127            0 WATERELEMENTALLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9365  1952  1336    72   232  -127   127            0 ETTINLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9366  1952  1336    72   232  -127   127            0 TROLLLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9367  1952  1336    72   232  -127   127            0 OGRELARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9368  1952  1336    72   232  -127   127            0 GAZERLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9369  1832   808   192   152  -127   127            0 GIANTSPIDERMEDIUM_S31 0 0 0 0 0 Site 31: Desert, Shrine of Compassion
+ 9370  1832   808   192   152  -127   127            0 EARTHELEMENTALSMALL_S31 0 0 0 0 0 Site 31: Desert, Shrine of Compassion
+ 9371  1832   808   192   152  -127   127            0 RATMANSMALL_S31 0 0 0 0 0 Site 31: Desert, Shrine of Compassion
+ 9372  1584   384   312   368  -127   127            0 HARPYSMALL_S32 0 0 0 0 0 Site 32: Forests N of Desert, S of Wrong
+ 9373  1584   384   312   368  -127   127            0 ETTINSMALL_S32 0 0 0 0 0 Site 32: Forests N of Desert, S of Wrong
+ 9374  1584   384   312   368  -127   127            0 AIRELEMENTALSMALL_S32 0 0 0 0 0 Site 32: Forests N of Desert, S of Wrong
+ 9375  1616   200   104   112  -127   127            0 AIRELEMENTALSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9376  1616   200   104   112  -127   127            0 WATERELEMENTALSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9377  1616   200   104   112  -127   127            0 TROLLSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9378  1616   200   104   112  -127   127            0 SKELETONSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9379  1616   200   104   112  -127   127            0 DIREWOLFSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9380  1616   200   104   112  -127   127            0 LIZARDMANSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9381  1616   200   104   112  -127   127            0 HARPYSMALL_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9382  1720   200   104   112  -127   127            0 GAZERMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9383  1720   200   104   112  -127   127            0 ETTINMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9384  1720   200   104   112  -127   127            0 TROLLMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9385  1720   200   104   112  -127   127            0 WARPARTYMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9386  1720   200   104   112  -127   127            0 GARGOYLEMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9387  1720   200   104   112  -127   127            0 DIREWOLFMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9388  1616   200   208   112  -127   127            0 DOEMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9389  1616   200   208   112  -127   127            0 RABBITMEDIUM_S33 0 0 0 0 0 Site 33: Westernmost peninsula N of Wrong
+ 9390  1848   152   176   120  -127   127            0 ETTINSMALL_S34 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9391  1848   152   176   120  -127   127            0 DOESMALL_S34 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9392  2032    16    40   112  -127   127            0 DOESMALL_S34_2 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9393  2032    16    40   112  -127   127            0 RABBITSMALL_S34 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9394  1922    34    92   100  -127   127            0 WARPARTYSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9395  1922    34    92   100  -127   127            0 ORCSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9396  1922    34    92   100  -127   127            0 GAZERSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9397  1922    34    92   100  -127   127            0 ETTINSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9398  1922    34    92   100  -127   127            0 GARGOYLESMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9399  1922    34    92   100  -127   127            0 DOESMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9400  1922    34    92   100  -127   127            0 RABBITSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9401  2080    48   136   400  -127   127            0 ORCMEDIUM_S36 0 0 0 0 0 Site 36: N and E of Wrong, behind mountains
+ 9402  2080    48   136   400  -127   127            0 ETTINMEDIUM_S36 0 0 0 0 0 Site 36: N and E of Wrong, behind mountains
+ 9403  2080    48   136   400  -127   127            0 AIRELEMENTALMEDIUM_S36 0 0 0 0 0 Site 36: N and E of Wrong, behind mountains
+ 9404  2080    48   136   400  -127   127            0 DOEMEDIUM_S36 0 0 0 0 0 Site 36: N and E of Wrong, behind mountains
+ 9405  2080    48   136   400  -127   127            0 RABBITMEDIUM_S36 0 0 0 0 0 Site 36: N and E of Wrong, behind mountains
+ 9406  2330    46    70   178  -127   127            0 HARPYSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9407  2330    46    70   178  -127   127            0 ETTINSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9408  2330    46    70   178  -127   127            0 ORCSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9409  2330    46    70   178  -127   127            0 OGRESMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9410  2330    46    70   178  -127   127            0 TROLLSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9411  2330    46    70   178  -127   127            0 SKELETONSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9412  2330    46    70   178  -127   127            0 ZOMBIESMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9413  2330    46    70   178  -127   127            0 LIZARDMANSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9414  2330    46    70   178  -127   127            0 HEADLESSSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9415  2330    46    70   178  -127   127            0 WISPSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9416  2330    46    70   178  -127   127            0 DOESMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9417  2330    46    70   178  -127   127            0 RABBITSMALL_S37 0 0 0 0 0 Site 37: Strip W of Northern Minoc Mountains
+ 9418  2448    64   192   192  -127   127            0 DOELARGE_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9419  2448    64   192   192  -127   127            0 COWLARGE_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9420  2448    64   192   192  -127   127            0 ORCMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9421  2448    64   192   192  -127   127            0 TROLLMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9422  2448    64   192   192  -127   127            0 LIZARDMANMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9423  2448    64   192   192  -127   127            0 ETTINMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9424  2448    64   192   192  -127   127            0 HEADLESSMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9425  2448    64   192   192  -127   127            0 WATERELEMENTALMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9426  2448    64   192   192  -127   127            0 OGREMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9427  2448    64   192   192  -127   127            0 WISPMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9428  3320   176   200   264  -127   127            0 ORCLARGE_S39 0 0 0 0 0 Site 39: Forests around Shrine of Sacrifice
+ 9429  3320   176   200   264  -127   127            0 ETTINLARGE_S39 0 0 0 0 0 Site 39: Forests around Shrine of Sacrifice
+ 9430  3320   176   200   264  -127   127            0 OGRELARGE_S39 0 0 0 0 0 Site 39: Forests around Shrine of Sacrifice
+ 9431  3320   176   200   264  -127   127            0 LIZARDMANLARGE_S39 0 0 0 0 0 Site 39: Forests around Shrine of Sacrifice
+ 9432  3120   568   152   232  -127   127            0 AIRELEMENTALSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9433  3120   568   152   232  -127   127            0 WATERELEMENTALSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9434  3120   568   152   232  -127   127            0 ETTINSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9435  3120   568   152   232  -127   127            0 TROLLSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9436  3120   568   152   232  -127   127            0 OGRESMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9437  3120   568   152   232  -127   127            0 LIZARDMANSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9438  2312   576   152   176  -127   127            0 TROLLMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9439  2312   576   152   176  -127   127            0 ORCMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9440  2312   576   152   176  -127   127            0 ETTINMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9441  2312   576   152   176  -127   127            0 OGREMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9442  2312   576   152   176  -127   127            0 HEADLESSMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9443  2312   576   152   176  -127   127            0 SKELETONMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9444  2312   576   152   176  -127   127            0 GHOSTMEDIUM_S42 0 0 0 0 0 Site 42: Forest N of Covetous, W of Minoc
+ 9445  3352  2472   160   336  -127   127            0 LIZARDMANSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9446  3352  2472   160   336  -127   127            0 TROLLSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9447  3352  2472   160   336  -127   127            0 RATMANSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9448  3352  2472   160   336  -127   127            0 GHOSTSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9449  3352  2472   160   336  -127   127            0 BRIGANDSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9450  3352  2472   160   336  -127   127            0 WARPARTYSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9451  3352  2472   160   336  -127   127            0 HARPYSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9452  2952  3568    96    64  -127   127            0 MONGBATSMALL_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9453  2952  3568    96    64  -127   127            0 RATMENCAMP_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9454  4528  3104   232   424  -127   127            0 ORCSMALL_S49 0 0 0 0 0 Site 49: N and W of Fire Temple, Hythloth Island
+ 9455  4440  3088    38    36  -127   127            0 ORC_S50 0 0 0 0 0 Site 50: Ruins N end of Hythloth Island
+ 9456  4432  1352   104   128  -127   127            0 TIMBERWOLFLARGE_S52 0 0 0 0 0 Site 52: W of Moonglow Zoo (Timber Wolf Lane)
  9458  5640  1300    60    60  -127   127            0 ORCCAPSMALL_DUNGN_FIRE 0 0 0 0 0
+ 9459   956   696    67   136  -127    -1            0 SKELETONSMALL_S03 0 0 0 0 0 Site 3: Yew Catacombs
+ 9460  1056  3392   136   168  -127   127            0 RATMANSMALL_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island
+ 9461  1056  3392   136   168  -127   127            0 LIZARDMANSMALL_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island
+ 9462  2382  3866   172   192  -127   127            0 LIZARDMANSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
  9463  5535  1836   100    90  -127   127            0 GHOSTMEDIUM_DUNGN_COVETOUS 0 0 0 0 0
