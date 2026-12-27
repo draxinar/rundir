@@ -9400,8 +9400,8 @@
 # dire wolf   Difficulty 5
 <type           NORMAL TIMBER_WOLF>
 <frequency      120>
-<region         { DARKFOREST 0 DARKERFOREST 0 } >
-<regionlimit    { DARKFOREST 15 DARKERFOREST 15 } >
+<region         { DARKFOREST 0 DARKERFOREST 0 DIREWOLF 0 DIREWOLFSMALL 0 DIREWOLFMEDIUM 0 DIREWOLFLARGE 0 } >
+<regionlimit    { DARKFOREST 15 DARKERFOREST 15 DIREWOLF 1 DIREWOLFSMALL 3 DIREWOLFMEDIUM 6 DIREWOLFLARGE 10 } >
 <sex            OTHER>
 <name           565>
 <objvar         int predator 1>
@@ -12222,8 +12222,8 @@
 # orc War Party   Difficulty 10
 <type           NORMAL ORC_CAP>
 <frequency      45>
-<region         { HYTHLOTH 0 DESERT 0 } >
-<regionlimit    { HYTHLOTH 3 DESERT 1 } >
+<region         { HYTHLOTH 0 DESERT 0 WARPARTY 0 WARPARTYSMALL 0 WARPARTYMEDIUM 0 WARPARTYLARGE 0 } >
+<regionlimit    { HYTHLOTH 3 DESERT 1 WARPARTY 1 WARPARTYSMALL 1 WARPARTYMEDIUM 2 WARPARTYLARGE 3 } >
 <sex            OTHER>
 <name           603>
 <corpsename     Orcish>
