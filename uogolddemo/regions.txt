@@ -1558,15 +1558,15 @@ version 64207
  9011  5666  3282    10    10  -127   127            0 STABLES_PAPUA 0 0 0 0 0
  9012  5693  3277    10    10  -127   127            0 BUTCHER_PAPUA 0 0 0 0 0
  9013  5800  3295    10    10  -127   127            0 WEAPONRY_PAPUA 0 0 0 0 0
- 9014  5709  3197    10    10  -127   127            0 CLOTHIER_PAPUA 0 0 0 0 0
- 9015  5800  3265    10    10  -127   127            0 MAPMAKER_PAPUA 0 0 0 0 0
+ 9014  5709  3197    10    10  -127   127            0 HERBALIST_PAPUA 0 0 0 0 0 The Reagent Shoppe in Papua
+ 9015  5800  3265    10    10  -127   127            0 SHIPWRIGHT_PAPUA 0 0 0 0 0 Pier 39 in Papua
  9016  5747  3267    10    10  -127   127            0 CLOTHIER_PAPUA_2 0 0 0 0 0
  9017  5834  3251    10    10  -127   127            0 FISHERMANSMALL_PAPUA 0 0 0 0 0
  9018  5741  3195    10    10  -127   127            0 BAKER_PAPUA 0 0 0 0 0
  9019  5770  3156    10    10  -127   127            0 INN_PAPUA 0 0 0 0 0
  9020  5732  3217    10    10  -127   127            0 HEALER_PAPUA 0 0 0 0 0
- 9021  5686  3204    10    10  -127   127            0 ARCHITECT_PAPUA 0 0 0 0 0
- 9022  5731  3258    10    10  -127   127            0 COBBLER_PAPUA 0 0 0 0 0
+ 9021  5686  3204    10    10  -127   127            0 CARPENTER_PAPUA 0 0 0 0 0 The Carpentry House in Papua
+ 9022  5731  3258    10    10  -127   127            0 PROVISIONER_PAPUA 0 0 0 0 0 Adventure Outfitters in Papua
  9023  2396   197    11    23  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 cave north of Minoc
  9024  6085  3674    23    24  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 clearing far east of Delucia
  9025  1945  2055    50    25  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 marble hall south of Britain
