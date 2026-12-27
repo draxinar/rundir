@@ -1606,3 +1606,6 @@ version 64207
  9027  2480  3564    30    40  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple isle south of Trinsic
  9028  5897  4060    20    19  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple east of Delucia
  9029  5662  2384    32    26  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 lighthouse north of the desert
+ 9030  5271  4002     9    20  -127   127            0 COTTON_DELUCIA 0 0 0 0 0 A Cotton Field in Delucia
+ 9031  5251  4002    17     9  -127   127            0 LETTUCE_DELUCIA 0 0 0 0 0 A Lettuce Field in Delucia
+ 9032  5251  4014    17     8  -127   127            0 TURNIP_DELUCIA 0 0 0 0 0 A Turnip Field in Delucia
