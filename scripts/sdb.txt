@@ -9062,3 +9062,18 @@ tillerman
 "Ar, I refuse to take that matey through here!"
 "trapFound"
 "trap here"
+isAtDoorOrSteps
+near
+"*i wish to place a trash barrel*"
+"trashBarrel"
+"You already have a trash barrel!"
+"You cannot place a trash barrel near a door or near steps."
+barrel
+"trashbarrel"
+"You have a new trash barrel.  Three minutes after you put something in the barrel, the trash will be emptied.  Be forewarned, this is permanent!"
+lockdown
+empty
+numInContainer
+"Emptying the trashcan!"
+"3703"
+"a trash barrel"

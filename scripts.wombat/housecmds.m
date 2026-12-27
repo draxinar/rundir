@@ -72,6 +72,44 @@ trigger speech("*remove thyself*") {
 	return(0x01);
 }
 
+function int isAtDoorOrSteps(loc place) {
+	list near;
+	getObjectsInRange(near, place, 0x02);
+	for (int i = 0x00; i < numInList(near); i++) {
+		if ((getObjectFlags(near[i], 0x20000000) != 0x00) || (getObjectFlags(near[i], 0x0400) != 0x00)) {
+			return(0x01);
+		}
+	}
+	return(0x00);
+}
+
+trigger speech("*i wish to place a trash barrel*") {
+	obj multi = getMultiSlaveId(this);
+	if (!Q4X6(multi, speaker)) {
+		return(0x01);
+	}
+	loc place = getLocation(speaker);
+	if (isAnyMultiBelow(place) != multi) {
+		systemMessage(speaker, "You must be in your house to do this.");
+		return(0x01);
+	}
+	if (hasObjVar(multi, "trashBarrel")) {
+		if (isValid(getObjVar(multi, "trashBarrel"))) {
+			systemMessage(speaker, "You already have a trash barrel!");
+			return(0x01);
+		}
+	}
+	if (isAtDoorOrSteps(place)) {
+		systemMessage(speaker, "You cannot place a trash barrel near a door or near steps.");
+		return(0x01);
+	}
+	obj barrel = createNoResObjectAt(0x0E77, place);
+	attachScript(barrel, "trashbarrel");
+	setObjVar(multi, "trashBarrel", barrel);
+	systemMessage(speaker, "You have a new trash barrel.  Three minutes after you put something in the barrel, the trash will be emptied.  Be forewarned, this is permanent!");
+	return(0x01);
+}
+
 trigger targetobj {
 	if (!hasObjVar(this, "cmdAction")) {
 		return(0x01);
