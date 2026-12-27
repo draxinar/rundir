@@ -233,7 +233,8 @@ version 64207
  1840  1505  1564    13    13    20    40            0 VET_BRITAIN 0 0 0 0 0 Britannia Animal Care
  1850  1440  1660    16    10    10    30            0 ARTISAN_BRITAIN 0 0 0 0 0 Artists' Guild in Britain
  1860  1491  1601    10    20    21    40            0 INN_BRITAIN_1 0 0 0 0 0 Sweet Dreams in Britain
- 1861  1501  1609     7    17    21    40            0 INN_BRITAIN_1 0 0 0 0 0 Sweet Dreams in Britain
+ 1861  1501  1609     7     9    21    40            0 INN_BRITAIN_1 0 0 0 0 0 Sweet Dreams in Britain
+ 1862  1501  1618     7     8    21    40            0 INN_BRITAIN_1 0 0 0 0 0 Sweet Dreams in Britain
  1880  1468  1576    11     8    20    40            0 BOWYER_BRITAIN 0 0 0 0 0 Quality Fletching in Britain
  1890  1468  1592    17     8    20    40            0 MERCHANTGUILD_BRITAIN 0 0 0 0 0 Merchants' Guild in Britain
  1900  1436  1646    16     8    10    30            0 ARMORER_BRITAIN_2 0 0 0 0 0 Heavy Metal Armorer in Britain
@@ -462,7 +463,7 @@ version 64207
  3630  1884  2645    24    14  -127   127            0 ARMORER_TRINSIC 0 0 0 0 0 Shining Path Armory in Trinsic
  3640  1836  2700    16    20  -127   127            0 MAGE_TRINSIC 0 0 0 0 0 Encyclopedia Magicka in Trinsic
  3650  1880  2680    24    16    10    50            0 BANK_TRINSIC_1 0 0 0 0 0 Trinsic Royal Bank
- 3660  1876  2700    36    40     0    39            0 TOWNHALL_TRINSIC 0 0 0 0 0 Trinsic Meeting Hall
+ 3660  1876  2713    10    12     0    39            0 TOWNHALL_TRINSIC 0 0 0 0 0 Trinsic Meeting Hall
  3670  1859  2639    17    16     0    29            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3671  1820  2668    16    16     0    10            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3672  1800  2700    16    16  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
@@ -485,7 +486,7 @@ version 64207
  3770  1907  2803    16    10  -127   127            0 HEALER_TRINSIC_1 0 0 0 0 0 Trinsic Healer
  3780  1809  2819     9    19     0    19            0 BANK_TRINSIC_2 0 0 0 0 0 Bank of Britannia in Trinsic
  3790  1976  2829     9    16    15    34            0 WEAVER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
- 3800  1986  2836     8     9    15    34            0 CLOTHIER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
+ 3800  1986  2838     5     7    15    34            0 CLOTHIER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
  3810  2020  2832    16    24     0    49            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3811  2020  2856    12    14  -127   127            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3825  1985  2858    12    18    20    39            0 TANNER_TRINSIC 0 0 0 0 0 Trinsic Fine Skins
@@ -532,7 +533,7 @@ version 64207
  4165  1352  3776     8    16  -127   127            0 CLOTHIER_JHELOM_1 0 0 0 0 0 Adventurer's Needle in Jhelom
  4175  1361  3776     8     8  -127   127            0 WEAVER_JHELOM 0 0 0 0 0 Adventurer's Needle in Jhelom
  4185  1376  3768    23     8     0    20            0 LIBRARY_JHELOM 0 0 0 0 0 Jhelom Library
- 4186  1376  3776    16     8     0    20            0 LIBRARY_JHELOM 0 0 0 0 0 Jhelom Library
+ 4186  1385  3776     7     8     0    20            0 LIBRARY_JHELOM 0 0 0 0 0 Jhelom Library
  4200  1408  3768    16    16  -127   127            0 HEALER_JHELOM 0 0 0 0 0 Jhelom Healer
  4201  1408  3784     8     8  -127   127            0 HEALER_JHELOM 0 0 0 0 0 Jhelom Healer
  4215  1376  3792     8     8  -127   127            0 GUARD_JHELOM 0 0 0 0 0 a guard post in Jhelom
@@ -989,9 +990,9 @@ version 64207
  7610  5159    15    25     9  -127    56            0 INN_WIND_1 0 0 0 0 0 Seeker's Inn in Wind
  7611  5159    15     9    25  -127    56            0 INN_WIND_1 0 0 0 0 0 Seeker's Inn in Wind
  7612  5175    15     9    17  -127    56            0 INN_WIND_1 0 0 0 0 0 Seeker's Inn in Wind
- 7615  5212   159     9    24     5    24            0 INN_WIND_2 0 0 0 0 0 Windy Inn
+ 7615  5212   159     9    18     5    24            0 INN_WIND_2 0 0 0 0 0 Windy Inn
  7616  5212   171    16    12     5    24            0 INN_WIND_2 0 0 0 0 0 Windy Inn
- 7617  5206   164    15    15     5    24            0 INN_WIND_2 0 0 0 0 0 Windy Inn
+ 7617  5206   163    15    15     5    24            0 INN_WIND_2 0 0 0 0 0 Windy Inn
  7635  5303    28    16    14  -127    59            0 INN_WIND_3 0 0 0 0 0
  7645  5144    53    14    13    25    44            0 MAGE_WIND_1 0 0 0 0 0 Wind Alchemy
  7646  5144    53     8    33     0    44            0 MAGE_WIND_1 0 0 0 0 0 Wind Alchemy
@@ -1555,7 +1556,7 @@ version 64207
  9004  5281  3976    10    10  -127   127            0 MAGIC_DELUCIA 0 0 0 0 0
  9005  5626  3111   200   200  -127   127            0 EAGLESMALL_PAPUA 0 0 0 0 0
  9007  5664  3126    10    10  -127   127            0 BANK_PAPUA 0 0 0 0 0
- 9008  5726  3187    10    10     2     8            0 MAGEGUILD_PAPUA 0 0 0 0 0
+ 9008  5726  3187    10    10     2    20            0 MAGEGUILD_PAPUA 0 0 0 0 0
  9009  5721  3238    10    10  -127   127            0 TINKERGUILD_PAPUA 0 0 0 0 0
  9010  5657  3145    10    10  -127   127            0 JEWELER_PAPUA 0 0 0 0 0
  9011  5666  3282    10    10  -127   127            0 STABLES_PAPUA 0 0 0 0 0
