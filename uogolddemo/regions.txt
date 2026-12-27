@@ -817,28 +817,28 @@ version 64207
  6505  3596  2460   111   220   -20   127            0 HOUSING_NO_OCLLO_1 0 0 0 0 0 Ocllo
  6515  3690  2556    72   172   -20   127            0 HOUSING_NO_OCLLO_2 0 0 0 0 0 Ocllo
  6525  3695  2558    65   153    -5   100            0 JUSTICE_OCLLO 0 0 0 0 0 Ocllo
- 6535  3706  2664    10    31     0     1            0 WHEAT_OCLLO_7 0 0 0 0 0 a wheat field in Ocllo
- 6545  3743  2576     5    34     0     1            0 WHEAT_OCLLO_4 0 0 0 0 0 a wheat field in Ocllo
- 6555  3729  2576     5    32     0     1            0 WHEAT_OCLLO_1 0 0 0 0 0 a wheat field in Ocllo
- 6565  3703  2647    17     9     0    20            0 BUTCHER_OCLLO 0 0 0 0 0 Sweet Meat in Ocllo
- 6575  3735  2679     9    17     0    20            0 FARM_OCLLO_4 0 0 0 0 0 a farm in Ocllo
- 6585  3746  2651     6    21     0     1            0 WHEAT_OCLLO_9 0 0 0 0 0 a wheat field in Ocllo
- 6595  3740  2679    12     9     0    20            0 FARM_OCLLO_5 0 0 0 0 0 a farm in Ocllo
- 6605  3704  2611     5    20     0     1            0 WHEAT_OCLLO_6 0 0 0 0 0 a wheat field in Ocllo
- 6615  3703  2583     9     9     0    20            0 FARM_OCLLO_1 0 0 0 0 0 a farm in Ocllo
- 6625  3735  2560     9     8     0    20            0 FARM_OCLLO_2 0 0 0 0 0 a farm in Ocllo
- 6635  3741  2611     7    10     0     1            0 WHEAT_OCLLO_5 0 0 0 0 0 a wheat field in Ocllo
- 6645  3712  2632     7     7     0     1            0 TURNIP_OCLLO 0 0 0 0 0 a turnip field in Ocllo
- 6655  3733  2655     9     5     0     1            0 CARROT_OCLLO_3 0 0 0 0 0 a carrot field in Ocllo
- 6665  3751  2655     4    11     0     1            0 WHEAT_OCLLO_10 0 0 0 0 0 a wheat field in Ocllo
- 6675  3735  2666     7     6     0     1            0 ONION_OCLLO 0 0 0 0 0 an onion field in Ocllo
- 6685  3713  2608     6     6     0     1            0 LETTUCE_OCLLO 0 0 0 0 0 a lettuce field in Ocllo
- 6695  3713  2615     6     6     0     1            0 CABBAGE_OCLLO 0 0 0 0 0 a cabbage field in Ocllo
- 6705  3729  2609     3     8     0     1            0 WHEAT_OCLLO_2 0 0 0 0 0 a wheat field in Ocllo
- 6715  3708  2568     3     7     0     1            0 CARROT_OCLLO_1 0 0 0 0 0 a carrot field in Ocllo
- 6725  3745  2650     7     2     0     1            0 WHEAT_OCLLO_8 0 0 0 0 0 a wheat field in Ocllo
- 6735  3730  2620     2     3     0     1            0 WHEAT_OCLLO_3 0 0 0 0 0 a wheat field in Ocllo
- 6745  3718  2568     1     4     0     1            0 CARROT_OCLLO_2 0 0 0 0 0 a carrot field in Ocllo
+ 6535  3706  2664    10    31    20    21            0 WHEAT_OCLLO_7 0 0 0 0 0 a wheat field in Ocllo
+ 6545  3743  2576     5    34    40    41            0 WHEAT_OCLLO_4 0 0 0 0 0 a wheat field in Ocllo
+ 6555  3729  2576     5    32    40    41            0 WHEAT_OCLLO_1 0 0 0 0 0 a wheat field in Ocllo
+ 6565  3703  2647    17     9    20    40            0 BUTCHER_OCLLO 0 0 0 0 0 Sweet Meat in Ocllo
+ 6575  3735  2679     9    17    40    60            0 FARM_OCLLO_4 0 0 0 0 0 a farm in Ocllo
+ 6585  3746  2651     6    21    40    41            0 WHEAT_OCLLO_9 0 0 0 0 0 a wheat field in Ocllo
+ 6595  3740  2679    12     9    40    60            0 FARM_OCLLO_5 0 0 0 0 0 a farm in Ocllo
+ 6605  3704  2611     5    20    20    21            0 WHEAT_OCLLO_6 0 0 0 0 0 a wheat field in Ocllo
+ 6615  3703  2583     9     9    20    40            0 FARM_OCLLO_1 0 0 0 0 0 a farm in Ocllo
+ 6625  3735  2560     9     8    40    60            0 FARM_OCLLO_2 0 0 0 0 0 a farm in Ocllo
+ 6635  3741  2611     7    10    40    41            0 WHEAT_OCLLO_5 0 0 0 0 0 a wheat field in Ocllo
+ 6645  3712  2632     7     7    20    21            0 TURNIP_OCLLO 0 0 0 0 0 a turnip field in Ocllo
+ 6655  3733  2655     9     5    40    41            0 CARROT_OCLLO_3 0 0 0 0 0 a carrot field in Ocllo
+ 6665  3751  2655     4    11    40    41            0 WHEAT_OCLLO_10 0 0 0 0 0 a wheat field in Ocllo
+ 6675  3735  2666     7     6    40    41            0 ONION_OCLLO 0 0 0 0 0 an onion field in Ocllo
+ 6685  3713  2608     6     6    20    21            0 LETTUCE_OCLLO 0 0 0 0 0 a lettuce field in Ocllo
+ 6695  3713  2615     6     6    20    21            0 CABBAGE_OCLLO 0 0 0 0 0 a cabbage field in Ocllo
+ 6705  3729  2609     3     8    40    41            0 WHEAT_OCLLO_2 0 0 0 0 0 a wheat field in Ocllo
+ 6715  3708  2568     3     7    20    21            0 CARROT_OCLLO_1 0 0 0 0 0 a carrot field in Ocllo
+ 6725  3745  2650     7     2    40    41            0 WHEAT_OCLLO_8 0 0 0 0 0 a wheat field in Ocllo
+ 6735  3730  2620     2     3    40    41            0 WHEAT_OCLLO_3 0 0 0 0 0 a wheat field in Ocllo
+ 6745  3718  2568     1     4    20    21            0 CARROT_OCLLO_2 0 0 0 0 0 a carrot field in Ocllo
  6755  3648  2656    25    30    -3    17            0 DOCKS_OCLLO_3 0 0 0 0 0 docks in Ocllo
  6765  3637  2648    15    37    -3    17            0 DOCKS_OCLLO_2 0 0 0 0 0 docks in Ocllo
  6775  3848     0  1272  4096  -127   127            0 BRITANNIA_6 0 0 0 0 0
