@@ -340,6 +340,7 @@ version 64207
  2605     0  2032  2688  2064  -127   127            0 BRITANNIA_4 0 0 0 0 0
  2615  2570  2032   118   328  -127   127            0 NONE_BUCDEN_1 0 0 0 0 0 Buccaneer's Den
  2625  2612  2057    76   210  -127   127            0 CITY_BUCDEN 11 0 0 0 0 Buccaneer's Den
+ 2626  2612  2057    76   210  -127   127            0 NO_GUARD_BUCDEN 0 0 0 0 0 Buccaneer's Den
  2635  2664  2232    24     8  -127   127            0 TAVERN_BUCDEN 34 0 0 0 0 The Pirate's Plunder in Buccaneer's Den
  2636  2672  2240    16     8  -127   127            0 TAVERN_BUCDEN 34 0 0 0 0 The Pirate's Plunder in Buccaneer's Den
  2650  2632  2080     8    16  -127   127            0 BLACKSMITH_BUCDEN 0 0 0 0 0 Cutlass Smithing in Buccaneer's Den
@@ -715,6 +716,7 @@ version 64207
  5610  3704  1224    16     8  -127   127            0 CUSTOMS_NUJELM 0 0 0 0 0 Customs in Nujel'm
  5615  2688  1930   194   430  -127   127            0 NONE_BUCS_DEN 0 0 0 0 0 Buccaneer's Den
  5625  2688  2057    88   210  -127   127            0 CITY_BUCDEN 11 0 0 0 0 Buccaneer's Den
+ 5626  2688  2057    88   210  -127   127            0 NO_GUARD_BUCDEN 0 0 0 0 0 Buccaneer's Den
  5635  2712  2080    16    16  -127   127            0 INN_BUCDEN 0 0 0 0 0 The Peg Leg Inn in Buccaneer's Den
  5636  2712  2096     8     8  -127   127            0 INN_BUCDEN 0 0 0 0 0 The Peg Leg Inn in Buccaneer's Den
  5650  2704  2128     8    24  -127   127            0 HEALER_BUCDEN 0 0 0 0 0 Healer of Buccaneer's Den
