@@ -290,6 +290,7 @@ version 64207
  2184  1575  1551    18    18    20    30            0 FIGHTER_BRITAIN_2 0 0 0 0 0 Cavalry Guild in Britain
  2190  1536  1583    16    33  -127   127            0 NONE_BRITAIN_3 0 0 0 0 0 The Chamber of Virtue
  2191  1552  1591     8    17    10    20            0 NONE_BRITAIN_3 0 0 0 0 0 The Chamber of Virtue
+ 2192  1552  1591     8    17    10    20            0 TEMPLE_BRITAIN 0 0 0 0 0 The Chamber of Virtue
  2205  1647  1599    10    18    20    30            0 BANK_BRITAIN_2 0 0 0 0 0 east Britain bank
  2206  1657  1599     8    11    20    30            0 BANK_BRITAIN_2 0 0 0 0 0 east Britain bank
  2220  1543  1647    10    18    26    36            0 CLOTHIER_BRITAIN_2 0 0 0 0 0 The Right Fit
@@ -480,6 +481,7 @@ version 64207
  3705  1928  2768    12     8  -127   127            0 WEAPONRY_TRINSIC 0 0 0 0 0 Honorable Arms in Trinsic
  3715  1934  2758    16    10  -127   127            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3716  1934  2758    16    10  -127   127            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
+ 3717  2016  2744    23     7    30    49            0 WEAPONTRAINER_TRINSIC 0 0 0 0 0 Trinsic Training Hall
  3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3726  1995  2724    16     4  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3740  1844  2786    18    14  -127   127            0 PROVISIONER_TRINSIC 0 0 0 0 0 Britannia Provisions in Trinsic
@@ -573,6 +575,7 @@ version 64207
  4435  1448  4000    16     8  -127   127            0 CLOTHIER_JHELOM_2 0 0 0 0 0 Adventurer's Needle in Jhelom
  4445  1448  4024    16     8  -127   127            0 BUTCHER_JHELOM 0 0 0 0 0 Finest Cuts in Jhelom
  4455  1385  3729    28    30   -21    -1            0 HOUSING_NO_DUELPIT_JHELOM 0 0 0 0 0 Jhelom Fighting Pits
+ 4456  1385  3729    28    30   -21    -1            0 DUELPIT_JHELOM 0 0 0 0 0 Jhelom Fighting Pits
  4465  1272  3712    28    39     0    19            0 CEMETERY_JHELOM 0 0 0 0 0 Jhelom Graveyard
  4485  1494  3767    12    11  -127   127            0 JUSTICE_JHELOM 0 0 0 0 0 Jhelom Moongate
  4495  1161  3590    40    63  -127   127            0 FARM_JHELOM_2 0 0 0 0 0 a farm on Jhelom Islands
@@ -750,6 +753,7 @@ version 64207
  5744  3649  2094   163   209  -127   127            0 CITY_MAGINCIA 15 0 0 0 0 Magincia
  5760  3684  2064    20     8  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
  5761  3692  2056    12    24  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
+ 5762  3692  2056    12    24  -127   127            0 TEMPLE_MAGINCIA 0 0 0 0 0 Temple of Magincia
  5775  3656  2136    16     8  -127   127            0 MINERSGUILD_MAGINCIA 0 0 0 0 0 Magincia Miner's Guild
  5776  3664  2128     8    24  -127   127            0 MINERSGUILD_MAGINCIA 0 0 0 0 0 Magincia Miner's Guild
  5790  3712  2120    16    16  -127   127            0 TINKER_MAGINCIA 0 0 0 0 0 The Tic - Toc Shop in Magincia
