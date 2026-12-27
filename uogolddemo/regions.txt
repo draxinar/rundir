@@ -707,6 +707,7 @@ version 64207
  5525  3760  1256    14    15     0    19            0 CLOTHIER_NUJELM 0 0 0 0 0 Tailor of the Isle in Nujel'm
  5535  3800  1272     8    16  -127   127            0 DOCKS_NUJELM 0 0 0 0 0 docks in Nujel'm
  5545  3728  1288    24    40     0    39            0 INN_NUJELM 0 0 0 0 0 Restful Slumber in Nujel'm
+ 5550  3760  1312     8     8     0    19            0 BANK_NUJELM 0 0 0 0 0 Bank of Nujel'm
  5555  3708  1376    12    12     0    29            0 JAIL_NUJELM 0 0 0 0 0 Debtor's Prison
  5565  3708  1383     8     4     0    29            0 CELL_NUJELM 0 0 0 0 0
  5575  3716  1376     4    12     0    29            0 HEALER_NUJELM 0 0 0 0 0
@@ -786,6 +787,7 @@ version 64207
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
  6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
+ 6245  2872  3496    16    16  -127   127            0 CLOTHIER_SERPHOLD 0 0 0 0 0 Silver Serpent Tailors in Serpents Hold
  6250  2765  3434   103   128  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
  6251  2967  3566    79    62  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
  6265  3330  2348   480   582  -127   127            0 NONE_OCLLO_ISLAND 0 0 0 0 0 Ocllo Island
@@ -1008,6 +1010,7 @@ version 64207
  7770  5346    52     6    11    15    34            0 BUTCHER_WIND 0 0 0 0 0 Mage's Appetite in Wind
  7780  5185   146    12    12  -127   127            0 DAEMON_WIND 0 0 0 0 0
  7790  5134   138     8     8  -127   127            0 WATERELEMENTAL_WIND 0 0 0 0 0
+ 7795  5299    87    11     6    15    34            0 ALCHEMIST_WIND 0 0 0 0 0 The Alchemist of Wind
  7800  5376   516   256   128  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
  7801  5376   644   256   128  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
  7802  5376   772   128   256  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
