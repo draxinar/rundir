@@ -2004,6 +2004,7 @@ version 64207
  9454  4528  3104   232   424  -127   127            0 ORCSMALL_S49 0 0 0 0 0 Site 49: N and W of Fire Temple, Hythloth Island
  9455  4440  3088    38    36  -127   127            0 ORC_S50 0 0 0 0 0 Site 50: Ruins N end of Hythloth Island
  9456  4432  1352   104   128  -127   127            0 TIMBERWOLFLARGE_S52 0 0 0 0 0 Site 52: W of Moonglow Zoo (Timber Wolf Lane)
+ 9457  1140  2234    12    10    15    25            0 MAZEPUZZLE 0 0 0 0 0 Relvinian's puzzle in the hedge maze
  9458  5640  1300    60    60  -127   127            0 ORCCAPSMALL_DUNGN_FIRE 0 0 0 0 0
  9459   956   696    67   136  -127    -1            0 SKELETONSMALL_S03 0 0 0 0 0 Site 3: Yew Catacombs
  9460  1056  3392   136   168  -127   127            0 RATMANSMALL_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island

@@ -24390,3 +24390,17 @@
 <eq           LEATHER_GLOVES BLACK_COLORS 1>
 <eq           8252 1109 1109 1>
 <@@@ END @@@>
+<3505>
+# brazier for the hedge maze's puzzle
+<type           ITEM 7979>
+<frequency      20>
+<region         { MAZEPUZZLE 0 } >
+<regionlimit    { MAZEPUZZLE 3 } >
+<@@@ END @@@>
+<3506>
+# bucket of water for the hedge maze's puzzle
+<type           ITEM 4090>
+<frequency      20>
+<region         { MAZEPUZZLE 0 } >
+<regionlimit    { MAZEPUZZLE 3 } >
+<@@@ END @@@>
