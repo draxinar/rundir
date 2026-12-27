@@ -22526,6 +22526,33 @@
 <resource     food       1 1 HUMANS>
 <resource     production 1 0 INTEREST>
 <@@@ END @@@>
+<1629>
+# dart trap, hidden in a dungeon
+<type           ITEM 1>
+<script         trap_dart>
+<script         dungeontrap>
+<frequency      20>
+<region         { DUNGN 0 } >
+<regionlimit    { DUNGN 4 } >
+<@@@ END @@@>
+<1630>
+# poison gas trap, hidden in a dungeon
+<type           ITEM 1>
+<script         trap_poison>
+<script         dungeontrap>
+<frequency      20>
+<region         { DUNGN 0 } >
+<regionlimit    { DUNGN 3 } >
+<@@@ END @@@>
+<1631>
+# explosion trap, hidden in a dungeon
+<type           ITEM 1>
+<script         trap_explosion>
+<script         dungeontrap>
+<frequency      20>
+<region         { DUNGN 0 } >
+<regionlimit    { DUNGN 3 } >
+<@@@ END @@@>
 <1700>
 # House deed template
 <type         ITEM open_map>

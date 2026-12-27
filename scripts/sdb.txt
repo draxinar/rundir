@@ -9060,3 +9060,5 @@ sendAway
 z
 tillerman
 "Ar, I refuse to take that matey through here!"
+"trapFound"
+"trap here"

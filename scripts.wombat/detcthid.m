@@ -14,6 +14,8 @@ function void Q4JF(obj user, loc place) {
 			if (!isMobile(Q4VX[x])) {
 				if (hasObjVar(Q4VX[x], "trapLevel")) {
 					barkTo(Q4VX[x], user, "You notice something funny about this object.");
+					list args;
+					message(Q4VX[x], "trapFound", args);
 					Q4VV = 0x01;
 				}
 			}
