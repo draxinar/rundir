@@ -108,6 +108,7 @@ version 64207
   820  2433   846   128   128  -127   127            0 HOUSING_NO_COVETOUS 0 0 0 0 0 Covetous Entrance
   850  2423  1081    30    39     0    47            0 CEMETERY_COVE 0 0 0 0 0 Cove Cemetery
   865  2509  1098    10    11  -127   127            0 RUINS_6 0 0 0 0 0
+  866  2575  1108    15    22  -127   127            0 RUINS_21 0 0 0 0 0 ruins
   875  2578  1111    10    17  -127   127            0 LICHSMALL 0 0 0 0 0
   885  2092  1030   294   250  -127   127            0 ZOO_FOREST_NEARTOWN_COVE 27 0 0 0 0
   895  2200  1110    50    50  -127   127            0 JUSTICE_COVE 0 0 0 0 0 Cove
@@ -314,7 +315,7 @@ version 64207
  2355  1631  1503    10    18    35    45            0 NOBLE_BRITAIN_3 0 0 0 0 0 a home in Britain
  2365  1155  1280   658   128  -127   127            0 ZOO_FOREST_NEARTOWN_BRITAIN_1 27 0 0 0 0 Forest near Britain
  2375   372  1601   331   178  -127   127            0 ZOO_FOREST_DARKER 27 0 0 0 0
- 2385   466  1644    22    19  -127   127            0 RUINS_1 0 0 0 0 0 ruins
+ 2385   744  1394    23    22  -127   127            0 RUINS_1 0 0 0 0 0 ruins
  2395   637  1781   468   251  -127   127            0 PLAINS 31 0 0 0 0 plains near Britain
  2405   100  1280   988   321  -127   127            0 ZOO_FOREST_DARK 27 0 0 0 0 3020
  2415   709  1473    31    18  -127   127            0 GUARD_1 0 0 0 0 0 a guard post
@@ -417,6 +418,8 @@ version 64207
  3200  1409  2098    19    14  -127   127            0 GUARD_9 0 0 0 0 0 a guard tower south of Britain
  3210  1258  2159   284   145  -127   127            0 ZOO_FOREST_DARK_5 27 0 0 0 0 forest south of Britain
  3230  1464  2500    16    16  -127   127            0 RUINS_14 0 0 0 0 0
+ 3231  1558  2582    21    12  -127   127            0 RUINS_22 0 0 0 0 0 ruins
+ 3232  1808  2403    32    26  -127   127            0 RUINS_23 0 0 0 0 0 ruins with a graveyard
  3250  1034  2304   757   561  -127   127            0 DARKFOREST_TRINSIC 27 0 0 0 0 forest between Skara Brae and Trinsic
  3260   910  2561   317   190  -127   127            0 ZOO_FOREST_NOTNEARTOWN_4 27 0 0 0 0 forest near Destard
  3270  1286  2865   505   709  -127   127            0 JUNGLE_TRINSIC 29 0 0 0 0 Trinsic jungles
@@ -591,7 +594,7 @@ version 64207
  4541  2234  2032   330   368  -127   127            0 OCEAN 32 0 0 0 0
  4542  2576  2032   112   314  -127   127            0 OCEAN 32 0 0 0 0
  4543  1031  3084   102   142  -127   127            0 ZOO_FOREST_NOTNEARTOWN_DRAGON 27 0 0 0 0 Dragon Isle
- 4550  1178  3224    24    20  -127   127            0 RUINS_20 0 0 0 0 0
+ 4550  1042  3126    24    20  -127   127            0 RUINS_20 0 0 0 0 0 ruins on Dragon Isle
  4560  2098  3876   118   148  -127   127            0 ZOO_JUNGLE_AMOEBA 29 0 0 0 0 Amoeba Island
  4570  2382  3866   172   192  -127   127            0 ZOO_JUNGLE_VALOR 29 0 0 0 0 Valor Island
  4580  2487  3926    10    10  -127   127            0 NONE_VALOR 0 0 0 0 0 Valor Shrine
