@@ -5,34 +5,34 @@ version 64207
    21    10   245   648   390  -127   127            0 OCEAN 32 0 0 0 0
    22    10   893   224   368  -127   127            0 OCEAN 32 0 0 0 0
    23  1082    10   470   100  -127   127            0 OCEAN 32 0 0 0 0
-   25   657   618   185   304  -127   127            0 FORESTNEARTOWN_YEW 27 0 0 0 0
-   26   699   922   143   340  -127   127            0 FORESTNEARTOWN_YEW 27 0 0 0 0
-   27  1552   229   203   606  -127   127            0 FORESTNEARTOWN_YEW 27 0 0 0 0
+   25   657   618   185   304  -127   127            0 ZOO_FOREST_NEARTOWN_YEW 27 0 0 0 0
+   26   699   922   143   340  -127   127            0 ZOO_FOREST_NEARTOWN_YEW 27 0 0 0 0
+   27  1552   229   203   606  -127   127            0 ZOO_FOREST_NEARTOWN_YEW 27 0 0 0 0
    45  1349   848   103   161  -127   127            0 NONE_WIND 23 0 0 0 0
    55  1357   879    10    18  -127   127            0 NONE_WIND_1 23 0 0 0 0 Wind entrance
-   65  1297   923    42    83  -127   127            0 PLAINS_4 31 0 0 0 0
-   75  1457   544    95   184  -127   127            0 PLAINS 31 0 0 0 0
-   85  1109   121   443   142  -127   127            0 DARKESTFOREST 27 0 0 0 0
-   86   713   263   441   355  -127   127            0 DARKESTFOREST 27 0 0 0 0
-  100  1154   263   284   181  -127   127            0 DARKERFOREST_2 27 0 0 0 0
-  110  1452   848   100   311  -127   127            0 DARKERFOREST_4 27 0 0 0 0
-  120  1154   693   195   230  -127   127            0 DARKERFOREST_3 27 0 0 0 0
+   65  1297   923    42    83  -127   127            0 ZOO_PLAINS_4 31 0 0 0 0
+   75  1457   544    95   184  -127   127            0 ZOO_PLAINS_5 31 0 0 0 0
+   85  1109   121   443   142  -127   127            0 ZOO_FOREST_DARKEST 27 0 0 0 0
+   86   713   263   441   355  -127   127            0 ZOO_FOREST_DARKEST 27 0 0 0 0
+  100  1154   263   284   181  -127   127            0 ZOO_FOREST_DARKER_2 27 0 0 0 0
+  110  1452   848   100   311  -127   127            0 ZOO_FOREST_DARKER_4 27 0 0 0 0
+  120  1154   693   195   230  -127   127            0 ZOO_FOREST_DARKER_3 27 0 0 0 0
   130  1244   852    20    35    16    35            0 GUARD_5 0 0 0 0 0 a guard post
   131  1254   887    13    11  -127   127            0 GUARD_5 0 0 0 0 0 a guard post
-  145   842   618   312   305  -127   127            0 DARKERFOREST_1 27 0 0 0 0 forest east of Yew
+  145   842   618   312   305  -127   127            0 ZOO_FOREST_DARKER_1 27 0 0 0 0 forest east of Yew
   155   943   687    25    33     0    39            0 CEMETERYHARD_RUINS_1 0 0 0 0 0 Yew fort of the damned
   157  1011   692     9    19     0    19            0 CEMETERYHARD_RUINS_1 0 0 0 0 0 Yew fort of the damned
   158   959   751    17    13     0    19            0 CEMETERYHARD_RUINS_1 0 0 0 0 0 Yew fort of the damned
   159  1005   818    16    13     0    19            0 CEMETERYHARD_RUINS_1 0 0 0 0 0 Yew fort of the damned
   160   956   696    67   136  -127    -1            0 CEMETERYHARD_RUINS_1 0 0 0 0 0 Yew fort of the damned
-  170  1293  1020   159   241  -127   127            0 PLAINS_9 31 0 0 0 0
+  170  1293  1020   159   241  -127   127            0 ZOO_PLAINS_9 31 0 0 0 0
   180  1296  1043    97   100  -127   127            0 NONE_DESPISE 0 0 0 0 0 Despise entrance
   190  1297  1046    31    53  -127   127            0 HOUSING_NO_DESPISE 0 0 0 0 0
-  200  1349   728   203   120  -127   127            0 FORESTNOTNEARTOWN_2 27 0 0 0 0 northern territories
+  200  1349   728   203   120  -127   127            0 ZOO_FOREST_NOTNEARTOWN_2 27 0 0 0 0 northern territories
   210  1455   839     8     8  -127   127            0 NONE_CHAOS 0 0 0 0 0 Chaos Shrine
-  220   842   923   451   338  -127   127            0 FORESTNOTNEARTOWN_3 27 0 0 0 0 forest east of Yew
+  220   842   923   451   338  -127   127            0 ZOO_FOREST_NOTNEARTOWN_3 27 0 0 0 0 forest east of Yew
   230  1031  1075    23    16  -127   127            0 GUARD 0 0 0 0 0
-  240  1154   444   244   249  -127   127            0 FORESTNOTNEARTOWN_4 27 0 0 0 0
+  240  1154   444   244   249  -127   127            0 ZOO_FOREST_NOTNEARTOWN_4 27 0 0 0 0
   250  1296   628    10    15  -127   127            0 NONE_JUSTICE 0 0 0 0 0 justice shrine
   260  1259   512    28    44  -127   127            0 ISLAND_JUSTICE 0 0 0 0 0 justice island
   270   761   741    19    21     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew Moongate
@@ -83,33 +83,30 @@ version 64207
   620  1552     0  1136  1280  -127   127            0 BRITANNIA_2 0 0 0 0 0
   630  1552     0   324   155  -127   127            0 OCEAN 32 0 0 0 0 2120
   631  2198    10   115   216  -127   127            0 OCEAN 32 0 0 0 0 2120
-  645  2035   762   252   174  -127   127            0 PLAINS 31 0 0 0 0 bloody plains
-  646  2092   936   195    94  -127   127            0 PLAINS 31 0 0 0 0 bloody plains
+  645  2035   762   252   268  -127   127            0 PLAINS 31 0 0 0 0 bloody plains
   660  2039   788    38    32     0    39            0 GUARD_9 0 0 0 0 0
   661  2261   918    24    18     0    34            0 GUARD_9 0 0 0 0 0
-  675  1600   155   276   315  -127   127            0 PLAINS 31 0 0 0 0 northern territories
-  676  1552   470   260   311  -127   127            0 PLAINS 31 0 0 0 0 northern territories
-  677  2197   263    90   499  -127   127            0 PLAINS 31 0 0 0 0 northern territories
-  695  1876     9   321   201  -127   127            0 DARKESTFOREST_3 27 0 0 0 0 northern territories
-  705  1876   210   321   260  -127   127            0 DARKESTFOREST_2 27 0 0 0 0 northern territories
+  675  1600   155   276   315  -127   127            0 ZOO_PLAINS_6 31 0 0 0 0 northern territories
+  676  1552   470   260   311  -127   127            0 ZOO_PLAINS_6 31 0 0 0 0 northern territories
+  677  2197   263    90   499  -127   127            0 ZOO_PLAINS_6 31 0 0 0 0 northern territories
+  695  1876     9   321   201  -127   127            0 ZOO_FOREST_DARKEST_3 27 0 0 0 0 northern territories
+  705  1876   210   321   260  -127   127            0 ZOO_FOREST_DARKEST_2 27 0 0 0 0 northern territories
   715  1939   215   134   137  -127   127            0 HOUSING_NO_WRONG 30 0 0 0 0 Wrong Entrance
-  725  1812   470   223   331  -127   127            0 DARKESTFOREST_1 27 0 0 0 0 northern territories
+  725  1812   470   223   331  -127   127            0 ZOO_FOREST_DARKEST_1 27 0 0 0 0 northern territories
   726  2036   470   161   292  -127   127            0 DARKESTFOREST_1 27 0 0 0 0 northern territories
   740  1815   718     9    13  -127   127            0 GUARD_4 0 0 0 0 0
-  750  1953   936   139   137  -127   127            0 SWAMP 33 0 0 0 0 bog of desolation
-  760  1953  1073   139   207  -127   127            0 PLAINS 31 0 0 0 0 2140
-  770  2313     4   375   224  -127   127            0 PLAINS 31 0 0 0 0 north mines
-  780  1552   781   260   499  -127   127            0 FORESTNOTNEARTOWN_1 27 0 0 0 0
-  790  1812   977   141   303  -127   127            0 FORESTNOTNEARTOWN_2 27 0 0 0 0
+  750  1953   936   139   137  -127   127            0 ZOO_SWAMP_3 33 0 0 0 0 bog of desolation
+  760  1953  1073   139   207  -127   127            0 ZOO_PLAINS_7 31 0 0 0 0 2140
+  770  2313     4   375   224  -127   127            0 ZOO_PLAINS_8 31 0 0 0 0 north mines
+  780  1552   781   260   499  -127   127            0 ZOO_FOREST_NOTNEARTOWN_1 27 0 0 0 0
+  790  1812   977   141   303  -127   127            0 ZOO_FOREST_NOTNEARTOWN_2 27 0 0 0 0
   800  1922  1141    21    17  -127   127            0 GUARD_9 0 0 0 0 0 a guard post
-  810  2288   739   399   291  -127   127            0 FORESTNOTNEARTOWN_3 27 0 0 0 0 forest near Minoc
+  810  2288   739   399   541  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest between Minoc, Cove and Vesper
   820  2433   846   128   128  -127   127            0 HOUSING_NO_COVETOUS 0 0 0 0 0 Covetous Entrance
-  830  2601  1030    87   250  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
-  840  2387  1030   214   250  -127   127            0 DARKFOREST_5 27 0 0 0 0 forest near Cove
   850  2423  1081    30    39     0    47            0 CEMETERY_COVE 0 0 0 0 0 Cove Cemetery
   865  2509  1098    10    11  -127   127            0 RUINS_6 0 0 0 0 0
   875  2578  1111    10    17  -127   127            0 LICHSMALL 0 0 0 0 0
-  885  2092  1030   294   250  -127   127            0 FORESTNEARTOWN_COVE 27 0 0 0 0
+  885  2092  1030   294   250  -127   127            0 ZOO_FOREST_NEARTOWN_COVE 27 0 0 0 0
   895  2200  1110    50    50  -127   127            0 JUSTICE_COVE 0 0 0 0 0 Cove
   896  2200  1160    86    86  -127   127            0 JUSTICE_COVE 0 0 0 0 0 Cove
   898  2200  1160    86    86  -127   127            0 CITY_COVE 47 0 0 0 0 Cove
@@ -121,12 +118,9 @@ version 64207
   950  2213  1184     8    16  -127   127            0 FARM_COVE 0 0 0 0 0 Farmers' Market in Cove
   960  2241  1225     8    16  -127   127            0 HEALER_COVE 0 0 0 0 0 The Healing Hand in Cove
   970  2250  1166    14    20  -127   127            0 DOCKS_COVE 0 0 0 0 0 Docks in Cove
-  980  1812   801   223    74  -127   127            0 DESERT 31 0 0 0 0 desert of compassion
-  981  1813   875   207    30  -127   127            0 DESERT 31 0 0 0 0 desert of compassion
-  982  1813   905   172    31  -127   127            0 DESERT 31 0 0 0 0 desert of compassion
-  983  1813   936   140    34  -127   127            0 DESERT 31 0 0 0 0 desert of compassion
+  980  1812   801   223   169  -127   127            0 DESERT 31 0 0 0 0 desert of compassion
   985  1851   865    12    16  -127   127            0 NONE_COMPASSION 0 0 0 0 0 Shrine of Compassion
-  995  2287   228   401   511  -127   127            0 FORESTNEARTOWN_MINOC 27 0 0 0 0
+  995  2287   228   401   511  -127   127            0 ZOO_FOREST_NEARTOWN_MINOC 27 0 0 0 0
  1005  2411   366   135   241  -127   127            0 JUSTICE_MINOC 0 0 0 0 0 Minoc
  1006  2548   495    72    55  -127   127            0 JUSTICE_MINOC 0 0 0 0 0 Minoc
  1007  2564   585     3    42  -127   127            0 JUSTICE_MINOC 0 0 0 0 0 Minoc
@@ -312,11 +306,11 @@ version 64207
  2336  1616  1759     7     8    60   110            0 GUARD_BRITAIN 0 0 0 0 0 A guard post in Britain
  2337  1407  1711     9     8    20    30            0 GUARD_BRITAIN 0 0 0 0 0 A guard post in Britain
  2355  1631  1503    10    18    35    45            0 NOBLE_BRITAIN_3 0 0 0 0 0 a home in Britain
- 2365  1155  1280   658   128  -127   127            0 FORESTNEARTOWN_BRITAIN_1 27 0 0 0 0 Forest near Britain
- 2375   372  1601   331   178  -127   127            0 DARKERFOREST 27 0 0 0 0
+ 2365  1155  1280   658   128  -127   127            0 ZOO_FOREST_NEARTOWN_BRITAIN_1 27 0 0 0 0 Forest near Britain
+ 2375   372  1601   331   178  -127   127            0 ZOO_FOREST_DARKER 27 0 0 0 0
  2385   466  1644    22    19  -127   127            0 RUINS_1 0 0 0 0 0 ruins
  2395   637  1781   468   251  -127   127            0 PLAINS 31 0 0 0 0 plains near Britain
- 2405   100  1280   988   321  -127   127            0 DARKFOREST 27 0 0 0 0 3020
+ 2405   100  1280   988   321  -127   127            0 ZOO_FOREST_DARK 27 0 0 0 0 3020
  2415   709  1473    31    18  -127   127            0 GUARD_1 0 0 0 0 0 a guard post
  2416   739  1289    22    36  -127   127            0 GUARD_1 0 0 0 0 0 a guard post
  2430   749  1394    18    16  -127   127            0 LICHSMALL 0 0 0 0 0 ruins
@@ -328,22 +322,22 @@ version 64207
  2455   623  1479    24    18     0    10            0 ORCCAMP_2 0 0 0 0 0 Yew orc fort
  2465   630  1475     9     8    14    25            0 ORCCAPSMALL_1 0 0 0 0 0 Yew orc fort
  2475   939  1305   150   174  -127   127            0 RATMANLARGE 0 0 0 0 0 rat valley
- 2485  1815  1280   226   128  -127   127            0 FORESTNOTNEARTOWN_1 27 0 0 0 0
- 2486  1923  1408   118   164  -127   127            0 FORESTNOTNEARTOWN_1 27 0 0 0 0
- 2500   704  1603   363   176  -127   127            0 FORESTNOTNEARTOWN_2 27 0 0 0 0
+ 2485  1815  1280   226   128  -127   127            0 ZOO_FOREST_NOTNEARTOWN_1 27 0 0 0 0
+ 2486  1923  1408   118   164  -127   127            0 ZOO_FOREST_NOTNEARTOWN_1 27 0 0 0 0
+ 2500   704  1603   363   176  -127   127            0 ZOO_FOREST_NOTNEARTOWN_2 27 0 0 0 0
  2510   836  1672    35    31  -127   127            0 BRIGANDLARGE 0 0 0 0 0 a brigand camp
  2520   949  1757    24    14  -127   127            0 GUARD_2 0 0 0 0 0
- 2530  1173  1908   403   124  -127   127            0 NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
- 2531  1416  1837   187    70  -127   127            0 NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
- 2545  1178  1408   238   128  -127   127            0 NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
- 2546  1416  1408    52    90  -127   127            0 NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
- 2547  1595  1408   319    86  -127   127            0 NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
- 2548  1743  1495   171    92  -127   127            0 NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 2530  1173  1908   403   124  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
+ 2531  1416  1837   187    70  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
+ 2545  1178  1408   238   128  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 2546  1416  1408    52    90  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 2547  1595  1408   319    86  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 2548  1743  1495   171    92  -127   127            0 ZOO_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
  2550  1337  1444    52    66    10    30            0 CEMETERY_BRITAIN 0 0 0 0 0 Britain Cemetery
  2560  2137  1280    90   146  -127   127            0 ORC_COVE 0 0 0 0 0 near Cove orc fort
  2570  2143  1336    65    64  -127   127            0 ORCCAMP_COVE 0 0 0 0 0 Cove orc fort
- 2575  1641  1929   132   103  -127   127            0 FORESTNEARTOWN_EIFFEL 27 0 0 0 0 Eiffel Island
- 2585  1997  1917   210   115  -127   127            0 FORESTNEARTOWN_OCARINA 27 0 0 0 0 Ocarina Isle
+ 2575  1641  1929   132   103  -127   127            0 ZOO_FOREST_NEARTOWN_EIFFEL 27 0 0 0 0 Eiffel Island
+ 2585  1997  1917   210   115  -127   127            0 ZOO_FOREST_NEARTOWN_OCARINA 27 0 0 0 0 Ocarina Isle
  2605     0  2032  2688  2064  -127   127            0 BRITANNIA_4 0 0 0 0 0
  2615  2570  2032   118   328  -127   127            0 NONE_BUCDEN_1 0 0 0 0 0 Buccaneer's Den
  2625  2612  2057    76   210  -127   127            0 CITY_BUCDEN 11 0 0 0 0 Buccaneer's Den
@@ -354,7 +348,7 @@ version 64207
  2660  2624  2096     8     8  -127   127            0 WOODWORKER_BUCDEN 0 0 0 0 0 Violente Woodworks in Buccaneer's Den
  2670  2656  2185     8    24  -127   127            0 PIRATE_BUCDEN 0 0 0 0 0 Pirate's Den in Buccaneer's Den
  2671  2648  2192    16     8  -127   127            0 PIRATE_BUCDEN 0 0 0 0 0 Pirate's Den in Buccaneer's Den
- 2685  2605  2267    76    57     0   127            0 JUNGLE_BUCDEN_1 29 0 0 0 0
+ 2685  2605  2267    76    57     0   127            0 ZOO_JUNGLE_BUCDEN_1 29 0 0 0 0
  2695   518  2050   182   252  -127   127            0 NONE_SKARA_BRAE 0 0 0 0 0 Skara Brae
  2705   638  2062    12    11  -127   127            0 JUSTICE_SKARA_BRAE 0 0 0 0 0 Skara Brae Moongate
  2715   538  2107   150   190  -127   127            0 JUSTICE_SKARA_BRAE 0 0 0 0 0 Skara Brae
@@ -392,7 +386,7 @@ version 64207
  2990   638  2224    44    24  -127   127            0 DOCKS_SKARA_BRAE 0 0 0 0 0 docks in Skara Brae
  3000   648  2176     8    16  -127   127            0 CLOTHIER_SKARA_BRAE 0 0 0 0 0 Shear Pleasure in Skara Brae
  3010   656  2136    16     8  -127   127            0 MAGE_SKARA_BRAE_2 0 0 0 0 0 Mystic Treasures in Skara Brae
- 3020   714  2032   320   529  -127   127            0 FORESTNEARTOWN_SKARA_BRAE 27 0 0 0 0 forest near Skara Brae
+ 3020   714  2032   320   529  -127   127            0 ZOO_FOREST_NEARTOWN_SKARA_BRAE 27 0 0 0 0 forest near Skara Brae
  3030   714  2117   227   316  -127   127            0 RANGER_SKARA_BRAE 0 0 0 0 0 Skara Brae
  3040   736  2136    24    24  -127   127            0 RANGERGUILD_SKARA_BRAE_2 0 0 0 0 0 Rangers' Guild in Skara Brae
  3050   793  2149    43    56  -127   127            0 FARM_SKARA_BRAE_1 0 0 0 0 0 a farm in Skara Brae
@@ -411,45 +405,39 @@ version 64207
  3162   736  2344     8     8  -127   127            0 RANGER_SKARA_BRAE 0 0 0 0 0 a ranger hut in Skara Brae
  3163   864  2312     8     8  -127   127            0 RANGER_SKARA_BRAE 0 0 0 0 0 a ranger hut in Skara Brae
  3165  1034  2159   224   145  -127   127            0 NONE_HEDGEMAZE 0 0 0 0 0 Hedge Maze
- 3175  1094  2751   133   168  -127   127            0 SWAMP_2 33 0 0 0 0 Destard Swamps
- 3176  1080  2919   190   134  -127   127            0 SWAMP_2 33 0 0 0 0 Destard Swamps
- 3190  1034  2032   508   127  -127   127            0 FORESTNOTNEARTOWN_0 27 0 0 0 0 forest south of Britain
+ 3175  1094  2751   133   168  -127   127            0 ZOO_SWAMP_2 33 0 0 0 0 Destard Swamps
+ 3176  1080  2919   190   134  -127   127            0 ZOO_SWAMP_2 33 0 0 0 0 Destard Swamps
+ 3190  1034  2032   508   127  -127   127            0 ZOO_FOREST_NOTNEARTOWN_0 27 0 0 0 0 forest south of Britain
  3200  1409  2098    19    14  -127   127            0 GUARD_9 0 0 0 0 0 a guard tower south of Britain
- 3210  1258  2159   284   145  -127   127            0 DARKFOREST_5 27 0 0 0 0 forest south of Britain
- 3220  1296  2304   246   257  -127   127            0 DARKERFOREST_3 27 0 0 0 0 forest northeast of Trinsic
+ 3210  1258  2159   284   145  -127   127            0 ZOO_FOREST_DARK_5 27 0 0 0 0 forest south of Britain
  3230  1464  2500    16    16  -127   127            0 RUINS_14 0 0 0 0 0
- 3240  1227  2561   315   304  -127   127            0 DARKERFOREST_2 27 0 0 0 0
- 3250  1034  2304   262   257  -127   127            0 FORESTNOTNEARTOWN_5 27 0 0 0 0 forest east of Skara Brae
- 3260   910  2561   317   190  -127   127            0 FORESTNOTNEARTOWN_4 27 0 0 0 0 forest near Destard
- 3270  1286  2865   256   397  -127   127            0 JUNGLE_0 29 0 0 0 0
- 3280  1542  2865   249   449  -127   127            0 JUNGLE_1 29 0 0 0 0 Trinsic jungles
+ 3250  1034  2304   757   561  -127   127            0 DARKFOREST_TRINSIC 27 0 0 0 0 forest between Skara Brae and Trinsic
+ 3260   910  2561   317   190  -127   127            0 ZOO_FOREST_NOTNEARTOWN_4 27 0 0 0 0 forest near Destard
+ 3270  1286  2865   505   709  -127   127            0 JUNGLE_TRINSIC 29 0 0 0 0 Trinsic jungles
  3290  1651  2938    35    62  -127   127            0 NONE_HIDDENVALLEY 0 0 0 0 0 hidden valley
  3291  1686  2962    13    44  -127   127            0 NONE_HIDDENVALLEY 0 0 0 0 0 hidden valley
- 3305  1791  3156   332   158  -127   127            0 JUNGLE_2 29 0 0 0 0 Trinsic jungles
+ 3305  1791  3156   332   158  -127   127            0 ZOO_JUNGLE_2 29 0 0 0 0 Trinsic jungles
  3315  1835  3193    25    23  -127   127            0 RUINS_10 0 0 0 0 0 ruins south of Trinsic
  3316  1975  3197    21    20  -127   127            0 RUINS_10 0 0 0 0 0 ruins south of Trinsic
- 3330  1570  3314   221   260  -127   127            0 JUNGLE_3 29 0 0 0 0
  3340  1724  3529    13    11  -127   127            0 NONE_HONOR 0 0 0 0 0 Honor Shrine
  3350  1603  3367    12    13  -127   127            0 RUINS_11 0 0 0 0 0 ruins
  3351  1740  3431    16    18  -127   127            0 RUINS_11 0 0 0 0 0 ruins
  3365  1602  3525    15    14  -127   127            0 PIRATESMALL_1 0 0 0 0 0 a pirate camp
- 3375  1791  3314   239   209  -127   127            0 JUNGLE_4 29 0 0 0 0
+ 3375  1791  3314   239   209  -127   127            0 ZOO_JUNGLE_4 29 0 0 0 0
  3385  1919  3412    17    17  -127   127            0 RUINS_12 0 0 0 0 0 ruins
  3386  2012  3374    14    14  -127   127            0 RUINS_12 0 0 0 0 0 ruins
- 3400  1791  2928   404   228  -127   127            0 PLAINS_3 31 0 0 0 0 Plains south of Trinsic
+ 3400  1791  2928   404   228  -127   127            0 ZOO_PLAINS_3 31 0 0 0 0 Plains south of Trinsic
  3410  1823  2943    11    11  -127   127            0 JUSTICE_TRINSIC 0 0 0 0 0 Trinsic Moongate
- 3420  1542  2032   249   207  -127   127            0 FORESTNOTNEARTOWN_1 27 0 0 0 0 forest south of Britain
+ 3420  1542  2032   249   207  -127   127            0 ZOO_FOREST_NOTNEARTOWN_1 27 0 0 0 0 forest south of Britain
  3430  1582  2139    16    28  -127   127            0 BRIGANDSMALL 0 0 0 0 0 a small brigand camp
- 3440  1791  2050   214   189  -127   127            0 PLAINS_1 31 0 0 0 0
+ 3440  1791  2050   214   189  -127   127            0 ZOO_PLAINS_1 31 0 0 0 0
  3450  1832  2058   151    96  -127   127            0 NONE_MARBLE 0 0 0 0 0 Marble Island
- 3460  2005  2050   208   162  -127   127            0 FORESTNOTNEARTOWN_HORSESHOE 27 0 0 0 0 Horseshoe Island
- 3470  1805  2239   145   202  -127   127            0 SWAMP_1 33 0 0 0 0 Fens of the Dead
- 3471  1950  2239   215   176  -127   127            0 SWAMP_1 33 0 0 0 0 Fens of the Dead
- 3485  1772  2441   145   190  -127   127            0 PLAINS_2 31 0 0 0 0 Plains north of Trinsic
- 3495  1542  2631   249   234  -127   127            0 FORESTNEARTOWN_TRINSIC 27 0 0 0 0 forest west of Trinsic
+ 3460  2005  2050   208   162  -127   127            0 ZOO_FOREST_NOTNEARTOWN_HORSESHOE 27 0 0 0 0 Horseshoe Island
+ 3470  1805  2239   360   202  -127   127            0 SWAMP_1 33 0 0 0 0 Fens of the Dead
+ 3485  1772  2441   145   190  -127   127            0 ZOO_PLAINS_2 31 0 0 0 0 Plains north of Trinsic
  3505  1677  2672    14    10  -127   127            0 GUARD_11 0 0 0 0 0 a guard post west of Trinsic
  3515  1791  2631   373   297  -127   127            0 NONE_TRINSIC 0 0 0 0 0
- 3525  2099  2655    62   183  -127   127            0 PLAINS_BARRIER 31 0 0 0 0
+ 3525  2099  2655    62   183  -127   127            0 ZOO_PLAINS_BARRIER 31 0 0 0 0
  3535  2099  2782    18    25  -127   127            0 JUSTICE_TRINSIC 0 0 0 0 0 Trinsic
  3545  1856  2636    75    28  -127   127            0 JUSTICE_TRINSIC 0 0 0 0 0 Trinsic
  3546  1816  2664   283   231  -127   127            0 JUSTICE_TRINSIC 0 0 0 0 0 Trinsic
@@ -504,14 +492,13 @@ version 64207
  3835  1984  2878    16    14     5    24            0 BUTCHER_TRINSIC 0 0 0 0 0 The Trinsic Cut
  3836  1984  2892    10    10  -127   127            0 BUTCHER_TRINSIC 0 0 0 0 0 The Trinsic Cut
  3850  2056  2848    32    16  -127   127            0 DOCKS_TRINSIC 0 0 0 0 0 docks in Trinsic
- 3860  1542  2441   230   190  -127   127            0 FORESTNOTNEARTOWN_3 27 0 0 0 0 forest northwest of Trinsic
  3870  1588  2484    15    13  -127   127            0 NONE_SPIRITUALITY 0 0 0 0 0 Spirituality Shrine
  3880  1685  2445    10    54  -127   127            0 GUARD_10 0 0 0 0 0 a guard post northeast of Trinsic
  3881  1652  2468    33     7  -127   127            0 GUARD_10 0 0 0 0 0 a guard post northeast of Trinsic
- 3895  1542  2239   263   202  -127   127            0 FORESTNOTNEARTOWN_2 27 0 0 0 0 forest north of Trinsic
- 3905  2030  3314   206   346  -127   127            0 JUNGLE_5 29 0 0 0 0 Cape of Heroes
+ 3895  1542  2239   263   202  -127   127            0 ZOO_FOREST_NOTNEARTOWN_2 27 0 0 0 0 forest north of Trinsic
+ 3905  2030  3314   206   346  -127   127            0 ZOO_JUNGLE_5 29 0 0 0 0 Cape of Heroes
  3915  2171  3362    17    16  -127   127            0 RUINS_13 0 0 0 0 0 ruins
- 3925   430  2032    79    94  -127   127            0 FORESTNEARTOWN_IVERS 27 0 0 0 0 Iver's Rounding
+ 3925   430  2032    79    94  -127   127            0 ZOO_FOREST_NEARTOWN_IVERS 27 0 0 0 0 Iver's Rounding
  3935  1078  3588   124   121  -127   127            0 HOUSING_NO_JHELOM 0 0 0 0 0 Jhelom Islands
  3936  1224  3592   309   473  -127   127            0 HOUSING_NO_JHELOM 0 0 0 0 0 Jhelom Islands
  3937  1046  3361   184   227  -127   127            0 HOUSING_NO_JHELOM 0 0 0 0 0 Jhelom Islands
@@ -585,7 +572,7 @@ version 64207
  4495  1161  3590    40    63  -127   127            0 FARM_JHELOM_2 0 0 0 0 0 a farm on Jhelom Islands
  4505  1168  3592    30    30  -127   127            0 LIVESTK_JHELOM_2 0 0 0 0 0
  4515  1118  3681    18    16  -127   127            0 DOCKS_JHELOM_2 0 0 0 0 0 docks in Jhelom
- 4525  1047  3365   164   195  -127   127            0 JUNGLE_JHELOM 29 0 0 0 0 north Jhelom island
+ 4525  1047  3365   164   195  -127   127            0 ZOO_JUNGLE_JHELOM 29 0 0 0 0 north Jhelom island
  4535    10  2032   408  2054  -127   127            0 OCEAN 32 0 0 0 0
  4536   418  2386   374  1700  -127   127            0 OCEAN 32 0 0 0 0
  4537   792  2760   224  1326  -127   127            0 OCEAN 32 0 0 0 0
@@ -594,13 +581,13 @@ version 64207
  4540  1976  3680   712   166  -127   127            0 OCEAN 32 0 0 0 0
  4541  2234  2032   330   368  -127   127            0 OCEAN 32 0 0 0 0
  4542  2576  2032   112   314  -127   127            0 OCEAN 32 0 0 0 0
- 4543  1031  3084   102   142  -127   127            0 FORESTNOTNEARTOWN_DRAGON 27 0 0 0 0 Dragon Isle
+ 4543  1031  3084   102   142  -127   127            0 ZOO_FOREST_NOTNEARTOWN_DRAGON 27 0 0 0 0 Dragon Isle
  4550  1178  3224    24    20  -127   127            0 RUINS_20 0 0 0 0 0
- 4560  2098  3876   118   148  -127   127            0 JUNGLE_AMOEBA 29 0 0 0 0 Amoeba Island
- 4570  2382  3866   172   192  -127   127            0 JUNGLE_VALOR 29 0 0 0 0 Valor Island
+ 4560  2098  3876   118   148  -127   127            0 ZOO_JUNGLE_AMOEBA 29 0 0 0 0 Amoeba Island
+ 4570  2382  3866   172   192  -127   127            0 ZOO_JUNGLE_VALOR 29 0 0 0 0 Valor Island
  4580  2487  3926    10    10  -127   127            0 NONE_VALOR 0 0 0 0 0 Valor Shrine
- 4590  2302  3372   110   172  -127   127            0 JUNGLE_BALD 29 0 0 0 0 Bald Isle
- 4600  2436  3534   121   131  -127   127            0 JUNGLE_MARBLE 29 0 0 0 0 Marble Island
+ 4590  2302  3372   110   172  -127   127            0 ZOO_JUNGLE_BALD 29 0 0 0 0 Bald Isle
+ 4600  2436  3534   121   131  -127   127            0 ZOO_JUNGLE_MARBLE 29 0 0 0 0 Marble Island
  4610  2688     0  1160  4096  -127   127            0 BRITANNIA_5 0 0 0 0 0
  4620  2688     0   124   204  -127   127            0 NONE_NORTHMINES 0 0 0 0 0 north mines
  4630  2816   648   249   365  -127   127            0 JUSTICE_VESPER 0 0 0 0 0 Vesper
@@ -673,25 +660,25 @@ version 64207
  5098  2688  3640  1160   434  -127   127            0 OCEAN 32 0 0 0 0
  5099  3083  3318   765   322  -127   127            0 OCEAN 32 0 0 0 0
  5105  2882  1930   642   418  -127   127            0 OCEAN_2 32 0 0 0 0
- 5115  2918  2120    70   136  -127   127            0 FORESTNEARTOWN_SKULL 27 0 0 0 0 Skull Island
- 5125  2688   380   205   268  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
- 5126  2688   648   128   296  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
- 5127  2688  1001   128   139  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
+ 5115  2918  2120    70   136  -127   127            0 ZOO_FOREST_NEARTOWN_SKULL 27 0 0 0 0 Skull Island
+ 5125  2688   380   205   268  -127   127            0 ZOO_FOREST_NEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
+ 5126  2688   648   128   296  -127   127            0 ZOO_FOREST_NEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
+ 5127  2688  1001   128   139  -127   127            0 ZOO_FOREST_NEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
  5145  2728   840    56    56  -127   127            0 CEMETERY_VESPER 0 0 0 0 0 Vesper graveyard
  5155  2694   685    15    16  -127   127            0 JUSTICE_VESPER 0 0 0 0 0 Minoc Moongate
- 5165  2688   204   278   176  -127   127            0 DARKFOREST_WINDMERE_2 27 0 0 0 0 Windmere Woods
- 5166  2812    28   154   176  -127   127            0 DARKFOREST_WINDMERE_2 27 0 0 0 0 Windmere Woods
- 5180  3302   182   228   198  -127   127            0 DARKESTFOREST_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5165  2688   204   278   176  -127   127            0 ZOO_FOREST_DARK_WINDMERE_2 27 0 0 0 0 Windmere Woods
+ 5166  2812    28   154   176  -127   127            0 ZOO_FOREST_DARK_WINDMERE_2 27 0 0 0 0 Windmere Woods
+ 5180  3302   182   228   198  -127   127            0 ZOO_FOREST_DARKEST_WINDMERE 27 0 0 0 0 Windmere Woods
  5190  3344   278    23    24  -127   127            0 NONE_SACRIFICE 0 0 0 0 0 Sacrifice Shrine
- 5200  3066   380   419   116  -127   127            0 DARKFOREST_WINDMERE_1 27 0 0 0 0 Windmere Woods
- 5210  3064   182   238   198  -127   127            0 DARKERFOREST_WINDMERE 27 0 0 0 0 Windmere Woods
- 5220  3064    16   426   166  -127   127            0 PLAINS_WINDMERE 31 0 0 0 0 Windmere Woods
- 5221  2966    60    98   320  -127   127            0 PLAINS_WINDMERE 31 0 0 0 0 Windmere Woods
- 5235  3264   496   225   248  -127   127            0 FORESTNOTNEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5200  3066   380   419   116  -127   127            0 ZOO_FOREST_DARK_WINDMERE_1 27 0 0 0 0 Windmere Woods
+ 5210  3064   182   238   198  -127   127            0 ZOO_FOREST_DARKER_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5220  3064    16   426   166  -127   127            0 ZOO_PLAINS_WINDMERE 31 0 0 0 0 Windmere Woods
+ 5221  2966    60    98   320  -127   127            0 ZOO_PLAINS_WINDMERE 31 0 0 0 0 Windmere Woods
+ 5235  3264   496   225   248  -127   127            0 ZOO_FOREST_NOTNEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
  5245  3333   547    19    52  -127   127            0 RANGER_WINDMERE 0 0 0 0 0 ranger huts in Windmere Woods
- 5255  2893   380   121   218  -127   127            0 FORESTNEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
- 5256  3064   648   200   174  -127   127            0 FORESTNEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
- 5257  3014   496   250   152  -127   127            0 FORESTNEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5255  2893   380   121   218  -127   127            0 ZOO_FOREST_NEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5256  3064   648   200   174  -127   127            0 ZOO_FOREST_NEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
+ 5257  3014   496   250   152  -127   127            0 ZOO_FOREST_NEARTOWN_WINDMERE 27 0 0 0 0 Windmere Woods
  5275  3476  1000   360   434  -127   127            0 NONE_NUJELM 0 0 0 0 0 Nujel'm
  5285  3486  1098    80    70  -127   127            0 NONE_NUJELM_1 0 0 0 0 0 Nujel'm Cemetery
  5295  3502  1122    51    40  -127   127            0 CEMETERY_NUJELM 0 0 0 0 0
@@ -746,9 +733,9 @@ version 64207
  5680  2728  2184     8     8  -127   127            0 BANK_BUCDEN 0 0 0 0 0 Buccaneer's Den Bank
  5690  2728  2248    16     8  -127   127            0 PROVISIONER_BUCDEN 0 0 0 0 0 Pirates Provisioner in Buccaneer's Den
  5700  2728  2256     8     8  -127   127            0 THIEF_BUCDEN 0 0 0 0 0
- 5710  2691  1935   111   125     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
- 5711  2784  2095    65    52     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
- 5712  2766  2212   114   133     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
+ 5710  2691  1935   111   125     0   127            0 ZOO_JUNGLE_BUCDEN_2 29 0 0 0 0
+ 5711  2784  2095    65    52     0   127            0 ZOO_JUNGLE_BUCDEN_2 29 0 0 0 0
+ 5712  2766  2212   114   133     0   127            0 ZOO_JUNGLE_BUCDEN_2 29 0 0 0 0
  5730  3524  2018   291   288  -127   127            0 NONE_MAGINCIA 0 0 0 0 0 Isle of Magincia
  5740  3653  2045   151    49  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia
  5741  3652  2094   160   180  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia
@@ -780,7 +767,7 @@ version 64207
  5945  3680  2248    16     8  -127   127            0 PROVISIONER_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
  5955  3696  2240    16    12     0    39            0 MERCHANTGUILD_MAGINCIA 0 0 0 0 0 Merchants' Guild in Magincia
  5965  3652  2261    44    40  -127   127            0 DOCKS_MAGINCIA 0 0 0 0 0 docks in Magincia
- 5975  3528  2098    97    96  -127   127            0 JUNGLE_MAGINCIA 29 0 0 0 0
+ 5975  3528  2098    97    96  -127   127            0 ZOO_JUNGLE_MAGINCIA 29 0 0 0 0
  5985  3554  2132    18    18  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia Moongate
  5995  2760  3318   322   322  -127   127            0 NONE_ISLE_OF_DEEDS 0 0 0 0 0 Isle of Deeds
  6005  2868  3324   205   195  -127   127            0 JUSTICE_SERPHOLD 0 0 0 0 0 Serpents Hold
@@ -810,11 +797,11 @@ version 64207
  6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
  6245  2872  3496    16    16  -127   127            0 CLOTHIER_SERPHOLD 0 0 0 0 0 Silver Serpent Tailors in Serpents Hold
- 6250  2765  3434   103   128  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
- 6251  2967  3566    79    62  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
+ 6250  2765  3434   103   128  -127   127            0 ZOO_JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
+ 6251  2967  3566    79    62  -127   127            0 ZOO_JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
  6265  3330  2348   480   582  -127   127            0 NONE_OCLLO_ISLAND 0 0 0 0 0 Ocllo Island
- 6275  3338  2390   244   329  -127   127            0 FORESTNEARTOWN_OCLLO 27 0 0 0 0
- 6285  3344  2745   486   163  -127   127            0 FORESTNEARTOWN_OCLLO_2 27 0 0 0 0
+ 6275  3338  2390   244   329  -127   127            0 ZOO_FOREST_NEARTOWN_OCLLO 27 0 0 0 0
+ 6285  3344  2745   486   163  -127   127            0 ZOO_FOREST_NEARTOWN_OCLLO_2 27 0 0 0 0
  6295  3590  2460   117   225    -5   100            0 JUSTICE_OCLLO 0 0 0 0 0 Ocllo
  6305  3613  2648    26    12    -3    17            0 DOCKS_OCLLO_1 0 0 0 0 0 docks in Ocllo
  6315  3663  2607    17    17     0    20            0 INN_OCLLO 0 0 0 0 0 The Bountiful Harvest in Ocllo
@@ -877,13 +864,7 @@ version 64207
  6793  4660  3044   220   260  -127   127            0 OCEAN 32 0 0 0 0
  6794  4746   764   372   800  -127   127            0 OCEAN 32 0 0 0 0
  6800  3848   164   454   600  -127   127            0 NONE_DAGGER 0 0 0 0 0 Dagger Isle
- 6810  3864   174   186   146  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6811  3890   320   102   174  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6812  4050   296   147   119  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6813  4139   415   121   234  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6814  3945   495    86   135  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6815  4166   649   127   107  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
- 6816  4031   496   108   154  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
+ 6810  3864   174   429   582  -127   127            0 ARCTIC_DAGGER 0 0 0 0 0
  6830  4198   540    38    58  -127   127            0 NONE_HONESTY 0 0 0 0 0 Honesty Shrine
  6840  4066   428    58    56  -127   127            0 HOUSING_NO_DAGGER_1 0 0 0 0 0 Deceit Entrance
  6841  4041   469    40    25  -127   127            0 HOUSING_NO_DAGGER_1 0 0 0 0 0 Deceit Entrance
@@ -977,22 +958,12 @@ version 64207
  7398  4680  1415     8     8  -127   127            0 MAGE_MOONGLOW_3 0 0 0 0 0 Sorcerer's Guild in Moonglow
  7410  4459  1276    16    16  -127   127            0 JUSTICE_MOONGLOW_1 0 0 0 0 0 Moonglow Moongate
  7420  4527  1296    31    40  -127   127            0 CEMETERY_MOONGLOW 0 0 0 0 0 Moonglow Cemetery
- 7435  4277  1021    89   193  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7436  4429  1250    96   100  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7437  4432  1407   207    64  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7438  4559  1282    57   124  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7439  4450   966   125    71  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7440  4503  1080   147   109  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
- 7450  4366  3077   215   135  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7451  4374  3414   180   118  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7452  4123  3649   328   146  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7453  4452  3546   103   238  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7454  4402  3212   244   112  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7455  4555  3349   175   196  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7456  4638  3546   119   216  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7457  4556  3635    82   133  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7458  4757  3487    80   374  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
- 7459  4436  3806   247   137  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
+ 7435  4277  1021    89   193  -127   127            0 ZOO_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 7436  4429  1250   230   225  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
+ 7439  4450   966   125    71  -127   127            0 ZOO_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 7440  4503  1080   147   109  -127   127            0 ZOO_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 7450  4360  3077   480   866  -127   127            0 JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
+ 7452  4123  3649   328   146  -127   127            0 ZOO_JUNGLE_AVATAR 29 0 0 0 0 Isle of the Avatar
  7465  4266  3693    12     9  -127   127            0 NONE_HUMILITY 0 0 0 0 0 Humility Shrine
  7475  4577  3549    38    76     0   127            0 DRAGON_1 0 0 0 0 0 Fire Temple
  7485  4582  3562    26    20    75   127            0 DAEMON_1 0 0 0 0 0 Fire Temple
@@ -2051,3 +2022,113 @@ version 64207
  9483  5500  1799    55    20  -127   127            0 GHOSTSMALL_DUNGN_COVETOUS 0 0 0 0 0
  9484  5500  1799    55    20  -127   127            0 SKELETALKNIGHT_DUNGN_COVETOUS 0 0 0 0 0
  9485  5500  1799    55    20  -127   127            0 SKELETALMAGE_DUNGN_COVETOUS 0 0 0 0 0
+ 9486  1349   728   203   120  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_2 0 0 0 0 0 northern territories
+ 9487   842   923   451   338  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_3 0 0 0 0 0 forest east of Yew
+ 9488  1154   444   244   249  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_4 0 0 0 0 0
+ 9489  1552   781   260   499  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_1 0 0 0 0 0
+ 9490  1812   977   141   303  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_2 0 0 0 0 0
+ 9491  2288   739   399   541  -127   127            0 WANDHEAL_FOREST_VESPER 0 0 0 0 0 forest between Minoc, Cove and Vesper
+ 9492  1815  1280   226   128  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_1 0 0 0 0 0
+ 9493  1923  1408   118   164  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_1 0 0 0 0 0
+ 9494   704  1603   363   176  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_2 0 0 0 0 0
+ 9495  1173  1908   403   124  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
+ 9496  1416  1837   187    70  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_2 0 0 0 0 0 Forest near Britain
+ 9497  1178  1408   238   128  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 9498  1416  1408    52    90  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 9499  1595  1408   319    86  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 9500  1743  1495   171    92  -127   127            0 WANDHEAL_PLAINS_NEWBIE_BRITAIN_1 0 0 0 0 0 Forest near Britain
+ 9501  1034  2032   508   127  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_0 0 0 0 0 0 forest south of Britain
+ 9502  1034  2304   757   561  -127   127            0 WANDHEAL_FOREST_TRINSIC 0 0 0 0 0 forest between Skara Brae and Trinsic
+ 9503   910  2561   317   190  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_4 0 0 0 0 0 forest near Destard
+ 9504  1542  2032   249   207  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_1 0 0 0 0 0 forest south of Britain
+ 9505  2005  2050   208   162  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_HORSESHOE 0 0 0 0 0 Horseshoe Island
+ 9506  1542  2239   263   202  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_2 0 0 0 0 0 forest north of Trinsic
+ 9507  1031  3084   102   142  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_DRAGON 0 0 0 0 0 Dragon Isle
+ 9508  3264   496   225   248  -127   127            0 WANDHEAL_FOREST_NOTNEARTOWN_WINDMERE 0 0 0 0 0 Windmere Woods
+ 9509  4277  1021    89   193  -127   127            0 WANDHEAL_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 9510  4450   966   125    71  -127   127            0 WANDHEAL_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 9511  4503  1080   147   109  -127   127            0 WANDHEAL_PLAINS_NEWBIE_VERITY 0 0 0 0 0
+ 9512   800   896   352   256  -127   127            0 ORCLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9513  1120   144   432   336  -127   127            0 TROLLLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9514  1120   144   432   336  -127   127            0 OGRELARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9515  1120   144   432   336  -127   127            0 SKELETONLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9516  1120   144   432   336  -127   127            0 GHOSTLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9517  1120   144   432   336  -127   127            0 CORPSERLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9518  1120   144   432   336  -127   127            0 REAPERLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9519  1120   144   432   336  -127   127            0 GARGOYLESMALL_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9520  1072   592   240   304  -127   127            0 ETTINLARGE_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9521  1072   592   240   304  -127   127            0 TROLLLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9522  1072   592   240   304  -127   127            0 OGRELARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9523  1072   592   240   304  -127   127            0 SKELETONLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9524  1072   592   240   304  -127   127            0 GHOSTLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9525  1072   592   240   304  -127   127            0 CORPSERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9526  1072   592   240   304  -127   127            0 REAPERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9527   336   784   400   480  -127   127            0 DOEMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9528   336   784   400   480  -127   127            0 BSTAGMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9529   336   784   400   480  -127   127            0 LLAMAMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9530   336   784   400   480  -127   127            0 BIGPIGMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9531   336   784   400   480  -127   127            0 GOATMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9532   336   784   400   480  -127   127            0 EAGLEMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9533   336   784   400   480  -127   127            0 BROWNBEARMEDIUM_S06 0 0 0 0 0 Site 6: City of Yew
+ 9534   392  1584   152   128  -127   127            0 ETTINLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9535   392  1584   152   128  -127   127            0 TROLLLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9536   392  1584   152   128  -127   127            0 ORCLARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9537   392  1584   152   128  -127   127            0 GARGOYLELARGE_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9538   392  1584   152   128  -127   127            0 HARPYMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9539   392  1584   152   128  -127   127            0 CORPSERMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9540   392  1584   152   128  -127   127            0 REAPERMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9541   392  1584   152   128  -127   127            0 DIREWOLFMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9542   392  1584   152   128  -127   127            0 DOEMEDIUM_S09 0 0 0 0 0 Site 9: Outside Shame entrance
+ 9546   796  1600    88   112  -127   127            0 ORCSMALL_S12 0 0 0 0 0 Site 12: Brigand camp, Britain to Yew road
+ 9547  1080  2032   272   128  -127   127            0 ORCSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9548  1080  2032   272   128  -127   127            0 TROLLSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9549  1080  2032   272   128  -127   127            0 MONGBATSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9550  1080  2032   272   128  -127   127            0 GIANTSPIDERSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9551  1080  2032   272   128  -127   127            0 WISPSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9552  1080  2032   272   128  -127   127            0 DOESMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9553  1080  2032   272   128  -127   127            0 RABBITSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9554  1096  2752   168   296  -127   127            0 RATMANSMALL_S18 0 0 0 0 0 Site 18: Swamp S of Destard
+ 9555  1096  2752   168   296  -127   127            0 SNAKESMALL_S18 0 0 0 0 0 Site 18: Swamp S of Destard
+ 9556  1096  2752   168   296  -127   127            0 ALLIGATORSMALL_S18 0 0 0 0 0 Site 18: Swamp S of Destard
+ 9557  2300  3376   106   170  -127   127            0 GORILLALARGE_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9558  2388  3878   152   174  -127   127            0 ALLIGATORSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9559  2388  3878   152   174  -127   127            0 WISPSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9560  2388  3878   152   174  -127   127            0 SNAKESMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9561  2388  3878   152   174  -127   127            0 SSERPENTSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9562  2106  3888    94   132  -127   127            0 LIZARDMANSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9563  2106  3888    94   132  -127   127            0 ALLIGATORSMALL_S20_2 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9564  2106  3888    94   132  -127   127            0 WISPSMALL_S20_2 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9565  2106  3888    94   132  -127   127            0 SNAKESMALL_S20_2 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9566  2106  3888    94   132  -127   127            0 SSERPENTSMALL_S20_2 0 0 0 0 0 Site 20: Valor Island and surrounding islands
+ 9567  1392  1880   208   151  -127   127            0 DOEMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9568  1392  1880   208   151  -127   127            0 RABBITMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9569  1192  1280   264   200  -127   127            0 DOELARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9570  1192  1280   264   200  -127   127            0 COWLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9571  1192  1280   264   200  -127   127            0 SHEEP_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9572  1192  1280   264   200  -127   127            0 GOATLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9573  1192  1280   264   200  -127   127            0 BIGPIGLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9574  1192  1280   264   200  -127   127            0 BULLLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9575  1712  1280   200   288  -127   127            0 DOELARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9576  1712  1280   200   288  -127   127            0 RABBITLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9577  1712  1280   200   288  -127   127            0 ORCLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9578  1912  1280   104    72  -127   127            0 ORCSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9579  1952  1336    72   232  -127   127            0 ORCLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9580  1952  1336    72   232  -127   127            0 DOELARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9581  1952  1336    72   232  -127   127            0 RABBITLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
+ 9582  1976   944   120   128  -127   127            0 LIZARDMANLARGE_S30 0 0 0 0 0 Site 30: Swamp E of Britain, road to Vesper
+ 9583  1976   944   120   128  -127   127            0 ALLIGATORLARGE_S30 0 0 0 0 0 Site 30: Swamp E of Britain, road to Vesper
+ 9584  1976   944   120   128  -127   127            0 SNAKELARGE_S30 0 0 0 0 0 Site 30: Swamp E of Britain, road to Vesper
+ 9585  1584   384   312   368  -127   127            0 ORCSMALL_S32 0 0 0 0 0 Site 32: Forests N of Desert, S of Wrong
+ 9586  1848   152   176   120  -127   127            0 TROLLSMALL_S34 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9587  1848   152   176   120  -127   127            0 RABBITSMALL_S34 0 0 0 0 0 Site 34: Peninsula N of Wrong
+ 9588  1922    34    92   100  -127   127            0 TROLLSMALL_S35 0 0 0 0 0 Site 35: Between peninsulas N of Wrong
+ 9589  2448    64   192   192  -127   127            0 BSTAGMEDIUM_S38 0 0 0 0 0 Site 38: N of Minoc, enclosed by mountains
+ 9590  3320   176   200   264  -127   127            0 TROLLLARGE_S39 0 0 0 0 0 Site 39: Forests around Shrine of Sacrifice
+ 9591  3120   568   152   232  -127   127            0 ORCSMALL_S40 0 0 0 0 0 Site 40: Forests E of Vesper
+ 9592  2440   984   247   286  -127   127            0 RABBITLARGE_S43 0 0 0 0 0 Site 43: Forest between Vesper and Cove
+ 9593  3352  2472   160   336  -127   127            0 ORCSMALL_S46 0 0 0 0 0 Site 46: Western Ocllo Island
+ 9594  2952  3568    96    64  -127   127            0 SSERPENTSMALL_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9595  2952  3568    96    64  -127   127            0 SNAKESMALL_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9596  2952  3568    96    64  -127   127            0 ALLIGATORSMALL_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9598  2952  3568    96    64  -127   127            0 LIZARDMANCAMP_S47 0 0 0 0 0 Site 47: SE peninsula of Serpents Hold
+ 9599  4552  1344   104   152  -127   127            0 DOELARGE_S51 0 0 0 0 0 Site 51: E of Moonglow Zoo (Hind Valley)
