@@ -46,9 +46,9 @@ version 64207
   300   600   808    24    24     0    19            0 INN_YEW 0 0 0 0 0 Empath Abbey in Yew
   310   648   808    24    24     0    19            0 BANK_YEW 0 0 0 0 0 Empath Abbey in Yew
   320   639   922    53    36  -127   127            0 FARM_YEW_1 0 0 0 0 0 A Farm in Yew
-  330   664   928    22    22  -127   127            0 SHEEPSMALL_1 0 0 0 0 0 A Field of Sheep in Yew
+  330   664   928    22    22  -127   127            0 SHEEP_YEW_1 0 0 0 0 0 A Field of Sheep in Yew
   340   661  1164    34    57  -127   127            0 FARM_YEW_2 0 0 0 0 0 A Farm in Yew
-  350   664  1168    22    22  -127   127            0 SHEEPSMALL_2 0 0 0 0 0 A Field of Sheep in Yew
+  350   664  1168    22    22  -127   127            0 SHEEP_YEW_2 0 0 0 0 0 A Field of Sheep in Yew
   360   557  1085    34    54  -127   127            0 FARM_YEW_3 0 0 0 0 0 A Farm in Yew
   370   560  1088    22    22  -127   127            0 LIVESTK_YEW_1 0 0 0 0 0
   380   506   955    83    69  -127   127            0 CITY_YEW 24 0 0 0 0 Yew
@@ -726,7 +726,7 @@ version 64207
  5670  2738  2154    24    26  -127   127            0 DOCKS_BUCDEN 0 0 0 0 0 docks in Buccaneer's Den
  5680  2728  2184     8     8  -127   127            0 BANK_BUCDEN 0 0 0 0 0 Buccaneer's Den Bank
  5690  2728  2248    16     8  -127   127            0 PROVISIONER_BUCDEN 0 0 0 0 0 Pirates Provisioner in Buccaneer's Den
- 5700  2728  2256     8     8  -127   127            0 THIEFGUILD_BUCDEN 0 0 0 0 0
+ 5700  2728  2256     8     8  -127   127            0 THIEF_BUCDEN 0 0 0 0 0
  5710  2691  1935   111   125     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
  5711  2784  2095    65    52     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
  5712  2766  2212   114   133     0   127            0 JUNGLE_BUCDEN_2 29 0 0 0 0
