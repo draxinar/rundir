@@ -15,10 +15,10 @@ trigger speech("*") {
 	loc myLoc = getLocation(this);
 	int dx = getX(speakerLoc) - getX(myLoc);
 	int dy = getY(speakerLoc) - getY(myLoc);
-	if (dx > range || dx < (0x00 - range)) {
+	if ((dx > range) || (dx < (0x00 - range))) {
 		return(0x01);
 	}
-	if (dy > range || dy < (0x00 - range)) {
+	if ((dy > range) || (dy < (0x00 - range))) {
 		return(0x01);
 	}
 	teleport(speaker, toLocation);
