@@ -162,7 +162,7 @@ version 64207
  1240  2528   553     8     8  -127   127            0 PROVISIONER_MINOC_2 0 0 0 0 0 The Survival Shop in Minoc
  1241  2520   545    16     8  -127   127            0 PROVISIONER_MINOC_2 0 0 0 0 0 The Survival Shop in Minoc
  1255  2496   544    16    16  -127   127            0 BANK_MINOC 0 0 0 0 0 Bank of Minoc
- 1265  2522   571     8     8  -127   127            0 ARMORER_MINOC 0 0 0 0 0 Warriors' Battle Gear in Minoc
+ 1265  2522   571     8     8  -127   127            0 ARMORER_MINOC_2 0 0 0 0 0 Warriors' Battle Gear in Minoc
  1275  2530   571     8    16  -127   127            0 BLACKSMITH_MINOC_3 0 0 0 0 0 Warriors' Battle Gear in Minoc
  1285  2504   632    55    54  -127   127            0 GYPSYLARGE_MINOC 0 0 0 0 0 gypsy camp near Minoc
  1295  2562   513    39    30  -127   127            0 MINER_MINOC 0 0 0 0 0 a mining camp near Minoc
@@ -298,8 +298,8 @@ version 64207
  2281  1568  1713     8     8    35    45            0 SCRIBE_BRITAIN_1 0 0 0 0 0 Sage Advice
  2295  1600  1704     8    17    20    30            0 PROVISIONER_BRITAIN_2 0 0 0 0 0 Profuse Provisions
  2296  1608  1704     7     9    20    30            0 PROVISIONER_BRITAIN_2 0 0 0 0 0 Profuse Provisions
- 2310  1632  1688     8    25    37    47            0 ARMORER_BRITAIN_2 0 0 0 0 0 Artistic Armor
- 2311  1640  1696     8     9    37    47            0 ARMORER_BRITAIN_2 0 0 0 0 0 Artistic Armor
+ 2310  1632  1688     8    25    36    47            0 ARMORER_BRITAIN_3 0 0 0 0 0 Artistic Armor
+ 2311  1640  1696     8     9    36    47            0 ARMORER_BRITAIN_3 0 0 0 0 0 Artistic Armor
  2325  1559  1736    25    17  -127   127            0 TOWNRATLARGE_BRITAIN 0 0 0 0 0 a warehouse
  2335  1537  1736    14    15    15    45            0 GUARD_BRITAIN 0 0 0 0 0 A guard post in Britain
  2336  1616  1759     7     8    60   110            0 GUARD_BRITAIN 0 0 0 0 0 A guard post in Britain
@@ -752,8 +752,8 @@ version 64207
  5890  3660  2228    12    12  -127   127            0 CLOTHIER_MAGINCIA 0 0 0 0 0 Stitchin' Time in Magincia
  5900  3664  2248     8    14  -127   127            0 SHIPWRIGHT_MAGINCIA 0 0 0 0 0 The Furled Sail in Magincia
  5910  3680  2256     8     6  -127   127            0 FISHERGUILD_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
- 5920  3752  2216    16     8  -127   127            0 BAKER_MAGINCIA 0 0 0 0 0 Baker's Dozen in Magincia
- 5921  3752  2224     8     8  -127   127            0 BAKER_MAGINCIA 0 0 0 0 0 Baker's Dozen in Magincia
+ 5920  3752  2216    16     8  -127   127            0 BAKER_MAGINCIA_2 0 0 0 0 0 Baker's Dozen in Magincia
+ 5921  3752  2224     8     8  -127   127            0 BAKER_MAGINCIA_2 0 0 0 0 0 Baker's Dozen in Magincia
  5935  3779  2240    29    31     0    49            0 PARLIAMENT_MAGINCIA 0 0 0 0 0 Magincia Parliament
  5945  3680  2248    16     8  -127   127            0 PROVISIONER_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
  5955  3696  2240    16    12     0    39            0 MERCHANTGUILD_MAGINCIA 0 0 0 0 0 Merchants' Guild in Magincia
@@ -785,7 +785,7 @@ version 64207
  6210  3048  3384    16    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
  6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
- 6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
+ 6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
  6250  2765  3434   103   128  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
  6251  2967  3566    79    62  -127   127            0 JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
  6265  3330  2348   480   582  -127   127            0 NONE_OCLLO_ISLAND 0 0 0 0 0 Ocllo Island
