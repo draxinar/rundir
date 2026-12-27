@@ -102,7 +102,7 @@ version 64207
   780  1552   781   260   499  -127   127            0 FORESTNOTNEARTOWN_1 27 0 0 0 0
   790  1812   977   141   303  -127   127            0 FORESTNOTNEARTOWN_2 27 0 0 0 0
   800  1922  1141    21    17  -127   127            0 GUARD_9 0 0 0 0 0 a guard post
-  810  2288   739   401   291  -127   127            0 FORESTNOTNEARTOWN_3 27 0 0 0 0 forest near Minoc
+  810  2288   739   399   291  -127   127            0 FORESTNOTNEARTOWN_3 27 0 0 0 0 forest near Minoc
   820  2433   846   128   128  -127   127            0 HOUSING_NO_COVETOUS 0 0 0 0 0 Covetous Entrance
   830  2601  1030    87   250  -127   127            0 FORESTNEARTOWN_VESPER 27 0 0 0 0 forest near Vesper
   840  2387  1030   214   250  -127   127            0 DARKFOREST_5 27 0 0 0 0 forest near Cove
@@ -1218,7 +1218,7 @@ version 64207
  8610  5573  1997    40    40  -127   127            0 HEADLESSSMALL_DUNGN_COVETOUS_3 0 0 0 0 0
  8611  5538  2005    40    40  -127   127            0 HEADLESSSMALL_DUNGN_COVETOUS_4 0 0 0 0 0
  8612  5468  1968    60    60  -127   127            0 HARPYMEDIUM_DUNGN_COVETOUS_2 0 0 0 0 0
- 8613  5449  2010    50    50  -127   127            0 GIANTSPIDERSMALL_DUNGN_COVETOUS 0 0 0 0 0
+ 8613  5449  2010    50    37  -127   127            0 GIANTSPIDERSMALL_DUNGN_COVETOUS 0 0 0 0 0
  8614  5444  1994    50    50  -127   127            0 SLIMESMALL_DUNGN_COVETOUS 0 0 0 0 0
  8615  5430  2015    30    30  -127   127            0 WATERELEMENTALSMALL_DUNGN_COVETOUS 0 0 0 0 0
  8616  5415  1998    50    50  -127   127            0 GIANTSPIDERSMALL_DUNGN_COVETOUS_2 0 0 0 0 0
@@ -1420,17 +1420,17 @@ version 64207
  8824  5649  2874   150   150  -127   127            0 HELLHOUNDMEDIUM_LOSTLANDS 0 0 0 0 0
  8825  5649  2874   150   150  -127   127            0 LAVASERPENTMEDIUM_LOSTLANDS 0 0 0 0 0
  8826  5838  2445    50    50  -127   127            0 WYVERNLARGE_LOSTLANDS 0 0 0 0 0
- 8827  5426  2286   150   150  -127   127            0 ICESERPENTSMALL_LOSTLANDS 0 0 0 0 0
- 8828  5426  2286   150   150  -127   127            0 PBEARSMALL_LOSTLANDS 0 0 0 0 0
- 8829  5276  2284   150   150  -127   127            0 ICESERPENTSMALL_LOSTLANDS_2 0 0 0 0 0
- 8830  5276  2284   150   150  -127   127            0 PBEARSMALL_LOSTLANDS_2 0 0 0 0 0
+ 8827  5426  2304   150   132  -127   127            0 ICESERPENTSMALL_LOSTLANDS 0 0 0 0 0
+ 8828  5426  2304   150   132  -127   127            0 PBEARSMALL_LOSTLANDS 0 0 0 0 0
+ 8829  5276  2304   150   130  -127   127            0 ICESERPENTSMALL_LOSTLANDS_2 0 0 0 0 0
+ 8830  5276  2304   150   130  -127   127            0 PBEARSMALL_LOSTLANDS_2 0 0 0 0 0
  8831  5123  2318   100   100  -127   127            0 ICESERPENTSMALL_LOSTLANDS_3 0 0 0 0 0
  8832  5123  2318   100   100  -127   127            0 PBEARSMALL_LOSTLANDS_3 0 0 0 0 0
  8833  6031  2319   113   120  -127   127            0 ICESERPENTMEDIUM_LOSTLANDS 0 0 0 0 0
- 8834  5892  2295   150   150  -127   127            0 ICESERPENTMEDIUM_LOSTLANDS_2 0 0 0 0 0
- 8835  5892  2295   150   150  -127   127            0 PBEARSMALL_LOSTLANDS_4 0 0 0 0 0
- 8836  5742  2292   150   150  -127   127            0 ICESERPENTMEDIUM_LOSTLANDS_3 0 0 0 0 0
- 8837  5742  2292   150   150  -127   127            0 PBEARSMALL_LOSTLANDS_5 0 0 0 0 0
+ 8834  5892  2304   150   141  -127   127            0 ICESERPENTMEDIUM_LOSTLANDS_2 0 0 0 0 0
+ 8835  5892  2304   150   141  -127   127            0 PBEARSMALL_LOSTLANDS_4 0 0 0 0 0
+ 8836  5742  2304   150   138  -127   127            0 ICESERPENTMEDIUM_LOSTLANDS_3 0 0 0 0 0
+ 8837  5742  2304   150   138  -127   127            0 PBEARSMALL_LOSTLANDS_5 0 0 0 0 0
  8838  5626  3323   260   260  -127   127            0 JUNGLE_LOSTLANDS 0 0 0 0 0
  8839  5891  3212   231   367  -127   127            0 BULLFROGLARGE_LOSTLANDS 0 0 0 0 0
  8840  5891  3212   231   367  -127   127            0 GIANTTOADLARGE_LOSTLANDS 0 0 0 0 0
@@ -1788,18 +1788,18 @@ version 64207
  9220  1120   144   432   336  -127   127            0 WISPLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
  9221  1120   144   432   336  -127   127            0 AIRELEMENTALSMALL_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
  9222  1120   144   432   336  -127   127            0 GAZERSMALL_S04 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9223   720  1152   384   144  -127   127            0 WARPARTYLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9224   720  1152   384   144  -127   127            0 ETTINLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9225   720  1152   384   144  -127   127            0 TROLLLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9226   720  1152   384   144  -127   127            0 OGRELARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9227   720  1152   384   144  -127   127            0 LIZARDMANLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9228   720  1152   384   144  -127   127            0 GIANTSPIDERLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9229   720  1152   384   144  -127   127            0 ZOMBIELARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9230   720  1152   384   144  -127   127            0 SKELETONLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9231   720  1152   384   144  -127   127            0 GHOSTLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9232   720  1152   384   144  -127   127            0 CORPSERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9233   720  1152   384   144  -127   127            0 REAPERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
- 9234   720  1152   384   144  -127   127            0 WISPLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9223   720  1152   384   127  -127   127            0 WARPARTYLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9224   720  1152   384   127  -127   127            0 ETTINLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9225   720  1152   384   127  -127   127            0 TROLLLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9226   720  1152   384   127  -127   127            0 OGRELARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9227   720  1152   384   127  -127   127            0 LIZARDMANLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9228   720  1152   384   127  -127   127            0 GIANTSPIDERLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9229   720  1152   384   127  -127   127            0 ZOMBIELARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9230   720  1152   384   127  -127   127            0 SKELETONLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9231   720  1152   384   127  -127   127            0 GHOSTLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9232   720  1152   384   127  -127   127            0 CORPSERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9233   720  1152   384   127  -127   127            0 REAPERLARGE_S04_2 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
+ 9234   720  1152   384   127  -127   127            0 WISPLARGE_S04_3 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
  9235  1072   592   240   304  -127   127            0 WARPARTYLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
  9236  1072   592   240   304  -127   127            0 LIZARDMANLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
  9237  1072   592   240   304  -127   127            0 GIANTSPIDERLARGE_S04_4 0 0 0 0 0 Site 4: S and E of Yew, Justice peninsula
@@ -1868,9 +1868,9 @@ version 64207
  9300  1016  1912    88    80  -127   127            0 HARPYSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
  9301  1016  1912    88    80  -127   127            0 GIANTSPIDERSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
  9302  1016  1912    88    80  -127   127            0 SKELETONSMALL_S14 0 0 0 0 0 Site 14: Outside Britain western pass
- 9303   904  1936    96   120  -127   127            0 DOELARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
- 9304   904  1936    96   120  -127   127            0 RABBITLARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
- 9305  1080  2016   272   144  -127   127            0 ETTINSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
+ 9303   904  1936    96    95  -127   127            0 DOELARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
+ 9304   904  1936    96    95  -127   127            0 RABBITLARGE_S15 0 0 0 0 0 Site 15: Pond NE of Skara Brae
+ 9305  1080  2032   272   128  -127   127            0 ETTINSMALL_S16 0 0 0 0 0 Site 16: W of Britain moongate, N of Hedge Maze
  9306  1112  2206    62    62  -127   127            0 DOESMALL_S17 0 0 0 0 0 Site 17: Center of Hedge Maze
  9307  1112  2206    62    62  -127   127            0 RABBITSMALL_S17 0 0 0 0 0 Site 17: Center of Hedge Maze
  9308  1096  2752   168   296  -127   127            0 SLIMESMALL_S18 0 0 0 0 0 Site 18: Swamp S of Destard
@@ -1901,33 +1901,33 @@ version 64207
  9333  1992  2968   136    80  -127   127            0 DOESMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
  9334  1992  2968   136    80  -127   127            0 RABBITSMALL_S22 0 0 0 0 0 Site 22: Forests S of Trinsic
  9335  1800  2232   336   224  -127   127            0 SLIMELARGE_S23 0 0 0 0 0 Site 23: Swamp N of Trinsic
- 9336  1392  1880   208   208  -127   127            0 ORCMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
- 9337  1392  1880   208   208  -127   127            0 RATMANMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
- 9338  1392  1880   208   208  -127   127            0 TROLLMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
- 9339  1392  1880   208   208  -127   127            0 ETTINMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
- 9340  1392  1880   208   208  -127   127            0 MONGBATMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
- 9341  1192  1256   264   224  -127   127            0 LIZARDMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
- 9342  1192  1256   264   224  -127   127            0 HARPYLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
- 9343  1192  1256   264   224  -127   127            0 ORCLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
- 9344  1192  1256   264   224  -127   127            0 TROLLLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
- 9345  1192  1256   264   224  -127   127            0 RATMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9336  1392  1880   208   151  -127   127            0 ORCMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9337  1392  1880   208   151  -127   127            0 RATMANMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9338  1392  1880   208   151  -127   127            0 TROLLMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9339  1392  1880   208   151  -127   127            0 ETTINMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9340  1392  1880   208   151  -127   127            0 MONGBATMEDIUM_S24 0 0 0 0 0 Site 24: S of Britain, E of moongate
+ 9341  1192  1280   264   200  -127   127            0 LIZARDMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9342  1192  1280   264   200  -127   127            0 HARPYLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9343  1192  1280   264   200  -127   127            0 ORCLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9344  1192  1280   264   200  -127   127            0 TROLLLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
+ 9345  1192  1280   264   200  -127   127            0 RATMANLARGE_S26 0 0 0 0 0 Site 26: Forests NW of Britain
  9346  1308  1050    50    50  -127   127            0 TROLLSMALL_S27 0 0 0 0 0 Site 27: Outside Despise entrance
- 9347  1712  1264   200   304  -127   127            0 MONGBATLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9348  1712  1264   200   304  -127   127            0 ETTINLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9349  1712  1264   200   304  -127   127            0 TROLLLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9350  1712  1264   200   304  -127   127            0 DIREWOLFLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9351  1712  1264   200   304  -127   127            0 OGRELARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9352  1712  1264   200   304  -127   127            0 REAPERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9353  1712  1264   200   304  -127   127            0 CORPSERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9354  1712  1264   200   304  -127   127            0 SKELETONLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9355  1712  1264   200   304  -127   127            0 GARGOYLESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9356  1712  1264   200   304  -127   127            0 GAZERSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9357  1912  1216   104   136  -127   127            0 MONGBATSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9358  1912  1216   104   136  -127   127            0 ETTINSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9359  1912  1216   104   136  -127   127            0 TROLLSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9360  1912  1216   104   136  -127   127            0 OGRESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9361  1912  1216   104   136  -127   127            0 SKELETONSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
- 9362  1912  1216   104   136  -127   127            0 DIREWOLFSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9347  1712  1280   200   288  -127   127            0 MONGBATLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9348  1712  1280   200   288  -127   127            0 ETTINLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9349  1712  1280   200   288  -127   127            0 TROLLLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9350  1712  1280   200   288  -127   127            0 DIREWOLFLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9351  1712  1280   200   288  -127   127            0 OGRELARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9352  1712  1280   200   288  -127   127            0 REAPERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9353  1712  1280   200   288  -127   127            0 CORPSERLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9354  1712  1280   200   288  -127   127            0 SKELETONLARGE_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9355  1712  1280   200   288  -127   127            0 GARGOYLESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9356  1712  1280   200   288  -127   127            0 GAZERSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9357  1912  1280   104    72  -127   127            0 MONGBATSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9358  1912  1280   104    72  -127   127            0 ETTINSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9359  1912  1280   104    72  -127   127            0 TROLLSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9360  1912  1280   104    72  -127   127            0 OGRESMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9361  1912  1280   104    72  -127   127            0 SKELETONSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
+ 9362  1912  1280   104    72  -127   127            0 DIREWOLFSMALL_S28 0 0 0 0 0 Site 28: Forests E and NE of Britain
  9363  1952  1336    72   232  -127   127            0 GARGOYLELARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
  9364  1952  1336    72   232  -127   127            0 WATERELEMENTALLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
  9365  1952  1336    72   232  -127   127            0 ETTINLARGE_S29 0 0 0 0 0 Site 29: Peninsula E of Britain (Tamers Delight)
