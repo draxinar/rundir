@@ -143,6 +143,7 @@ version 64207
  1066  2448   432     8     8  -127   127            0 PROVISIONER_MINOC_1 0 0 0 0 0 The Old Miners' Supplies in Minoc
  1080  2472   424    16     9  -127   127            0 FIGHTERGUILD_MINOC 0 0 0 0 0 The New World Order in Minoc
  1081  2480   433     8     8  -127   127            0 FIGHTERGUILD_MINOC 0 0 0 0 0 The New World Order in Minoc
+ 1082  2472   424    16     9  -127   127            0 FIGHTER_MINOC 0 0 0 0 0 The New World Order in Minoc
  1095  2496   423    16    17     0    34            0 MINERSGUILD_MINOC 0 0 0 0 0 The Golden Pickaxe in Minoc
  1105  2458   458     8     8  -127   127            0 TINKER_MINOC 0 0 0 0 0 Gears and Gadgets in Minoc
  1106  2450   450    24     8  -127   127            0 TINKER_MINOC 0 0 0 0 0 Gears and Gadgets in Minoc
@@ -211,10 +212,12 @@ version 64207
  1635  1311  1799    16    32  -127   127            0 LIVESTK_BRITAIN 0 0 0 0 0
  1645  1287  1751    20    32    10    30            0 STABLES_BRITAIN_2 0 0 0 0 0 Sosarian Steeds in Britain
  1655  1336  1726    16    16    20   100            0 FIGHTERGUILD_BRITAIN_1 0 0 0 0 0 Warriors' Guild in Britain
+ 1656  1336  1726    16    16    20   100            0 FIGHTER_BRITAIN_1 0 0 0 0 0 Warriors' Guild in Britain
  1665  1344  1768    16    22    15    35            0 BLACKSMITH_BRITAIN_2 0 0 0 0 0 Britain's Blacksmith Guild
  1675  1383  1800    26    26     0    20            0 PEASANTMEDIUM_BRITAIN_1 0 0 0 0 0 Britain
  1685  1419  1510   262   268   -10   127            0 CITY_BRITAIN 9 0 0 0 0 Britain
  1700  1435  1547    41    21    30    69            0 BARDGUILD_BRITAIN 0 0 0 0 0 Lord British's Conservatory of Music
+ 1701  1435  1547    41    21    30    69            0 BARD_BRITAIN 0 0 0 0 0 Lord British's Conservatory of Music
  1710  1468  1752    34    20    -5    25            0 DOCKS_BRITAIN_2 0 0 0 0 0 docks in Britain
  1711  1481  1745    18     7    -5    25            0 DOCKS_BRITAIN_2 0 0 0 0 0 docks in Britain
  1725  1434  1754    22    22    -5    25            0 DOCKS_BRITAIN_1 0 0 0 0 0 docks in Britain
@@ -229,6 +232,7 @@ version 64207
  1800  1544  1760    16    16    10    30            0 TAVERN_BRITAIN_4 34 0 0 0 0 The Unicorn's Horn in Britain
  1801  1560  1760     8     8    10    30            0 TAVERN_BRITAIN_4 34 0 0 0 0 The Unicorn's Horn in Britain
  1815  1422  1647    10    20    10    30            0 TINKERGUILD_BRITAIN 0 0 0 0 0 The Tinkers' Guild in Britain
+ 1816  1422  1647    10    20    10    30            0 TINKER_BRITAIN 0 0 0 0 0 The Tinkers' Guild in Britain
  1825  1423  1674     9    19     0    10            0 BANK_BRITAIN_1 0 0 0 0 0 The First Bank of Britain
  1826  1432  1682    10    11     0    10            0 BANK_BRITAIN_1 0 0 0 0 0 The First Bank of Britain
  1840  1505  1564    13    13    20    40            0 VET_BRITAIN 0 0 0 0 0 Britannia Animal Care
@@ -284,6 +288,7 @@ version 64207
  2181  1537  1703    16    18    20    30            0 NOBLE_BRITAIN_1 0 0 0 0 0 a home in Britain
  2182  1575  1551    18    18    20    30            0 FIGHTERGUILD_BRITAIN_2 0 0 0 0 0 Cavalry Guild in Britain
  2183  1593  1551     8    10    20    30            0 FIGHTERGUILD_BRITAIN_2 0 0 0 0 0 Cavalry Guild in Britain
+ 2184  1575  1551    18    18    20    30            0 FIGHTER_BRITAIN_2 0 0 0 0 0 Cavalry Guild in Britain
  2190  1536  1583    16    33  -127   127            0 NONE_BRITAIN_3 0 0 0 0 0 The Chamber of Virtue
  2191  1552  1591     8    17    10    20            0 NONE_BRITAIN_3 0 0 0 0 0 The Chamber of Virtue
  2205  1647  1599    10    18    20    30            0 BANK_BRITAIN_2 0 0 0 0 0 east Britain bank
@@ -461,6 +466,7 @@ version 64207
  3605  1923  2786    12    22  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
  3606  1935  2786     7    14  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
  3620  1838  2672    24    16     0    39            0 TINKERGUILD_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
+ 3621  1838  2672    24    16     0    39            0 TINKER_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
  3630  1884  2645    24    14  -127   127            0 ARMORER_TRINSIC 0 0 0 0 0 Shining Path Armory in Trinsic
  3640  1836  2700    16    20  -127   127            0 MAGE_TRINSIC 0 0 0 0 0 Encyclopedia Magicka in Trinsic
  3650  1880  2680    24    16    10    50            0 BANK_TRINSIC_1 0 0 0 0 0 Trinsic Royal Bank
@@ -477,8 +483,10 @@ version 64207
  3685  1932  2743    12    10  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
  3686  1935  2735     8     8  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
  3687  1932  2722    12    13  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
+ 3688  1932  2722    12    13  -127   127            0 FIGHTER_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
  3705  1928  2768    12     8  -127   127            0 WEAPONRY_TRINSIC 0 0 0 0 0 Honorable Arms in Trinsic
  3715  1934  2758    16    10  -127   127            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
+ 3716  1934  2758    16    10  -127   127            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3726  1995  2724    16     4  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3740  1844  2786    18    14  -127   127            0 PROVISIONER_TRINSIC 0 0 0 0 0 Britannia Provisions in Trinsic
@@ -490,6 +498,8 @@ version 64207
  3800  1986  2838     5     7    15    34            0 CLOTHIER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
  3810  2020  2832    16    24     0    49            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3811  2020  2856    12    14  -127   127            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
+ 3812  2020  2832    16    24     0    49            0 FISHER_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
+ 3813  2020  2856    12    14  -127   127            0 FISHER_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3825  1985  2858    12    18    20    39            0 TANNER_TRINSIC 0 0 0 0 0 Trinsic Fine Skins
  3835  1984  2878    16    14     5    24            0 BUTCHER_TRINSIC 0 0 0 0 0 The Trinsic Cut
  3836  1984  2892    10    10  -127   127            0 BUTCHER_TRINSIC 0 0 0 0 0 The Trinsic Cut
@@ -518,6 +528,7 @@ version 64207
  4026  1490  3680    28    32  -127   127            0 DOCKS_JHELOM 0 0 0 0 0 docks in Jhelom
  4027  1499  3980    24    20  -127   127            0 DOCKS_JHELOM 0 0 0 0 0 docks in Jhelom
  4045  1352  3696    24    16  -127   127            0 FIGHTERGUILD_JHELOM_1 0 0 0 0 0 Brothers in Arms in Jhelom
+ 4046  1352  3696    24    16  -127   127            0 FIGHTER_JHELOM_1 0 0 0 0 0 Brothers in Arms in Jhelom
  4055  1384  3704    16     8  -127   127            0 BLACKSMITH_JHELOM_1 0 0 0 0 0 First Defense in Jhelom
  4056  1392  3712     8     8  -127   127            0 BLACKSMITH_JHELOM_1 0 0 0 0 0 First Defense in Jhelom
  4070  1408  3696    16    24  -127   127            0 NONE_JHELOM_0 0 0 0 0 0 Counselor's Guild in Jhelom
@@ -555,6 +566,7 @@ version 64207
  4336  1472  3864     8     8  -127   127            0 WEAPONRY_JHELOM_2 0 0 0 0 0 Call to Arms in Jhelom
  4350  1432  3864     8     8  -127   127            0 FIGHTERGUILD_JHELOM_2 0 0 0 0 0 Hand of Death in Jhelom
  4351  1424  3872    24    16  -127   127            0 FIGHTERGUILD_JHELOM_2 0 0 0 0 0 Hand of Death in Jhelom
+ 4352  1424  3872    24    16  -127   127            0 FIGHTER_JHELOM_2 0 0 0 0 0 Hand of Death in Jhelom
  4365  1424  3960    16     8  -127   127            0 PEASANT_JHELOM 0 0 0 0 0
  4366  1392  4008     8    16  -127   127            0 PEASANT_JHELOM 0 0 0 0 0
  4367  1392  4032    16     8  -127   127            0 PEASANT_JHELOM 0 0 0 0 0
@@ -609,6 +621,7 @@ version 64207
  4745  2848   728    16    16  -127   127            0 MINERSGUILD_VESPER 0 0 0 0 0 The Ore of Vesper
  4755  2880   736    16    16  -127   127            0 BARDGUILD_VESPER 0 0 0 0 0 The Musician's Hall in Vesper
  4756  2896   736     8     8  -127   127            0 BARDGUILD_VESPER 0 0 0 0 0 The Musician's Hall in Vesper
+ 4757  2880   736    16    16  -127   127            0 BARD_VESPER 0 0 0 0 0 The Musician's Hall in Vesper
  4770  2952   704    16     8  -127   127            0 BEEKEEPER_VESPER 0 0 0 0 0 The Busy Bees in Vesper
  4780  2992   760    16     8  -127   127            0 BAKER_VESPER 0 0 0 0 0 The Twisted Oven in Vesper
  4790  3016   760    16     8  -127   127            0 VEGGIESTALL_VESPER 0 0 0 0 0 Farmer's Market in Vesper
@@ -620,9 +633,12 @@ version 64207
  4845  2832   808    16     8  -127   127            0 ARMORER_VESPER_1 0 0 0 0 0 The Warrior's Companion in Vesper
  4855  2854   800    16    16  -127   127            0 BOWYER_VESPER_1 0 0 0 0 0 The Ranger's Tool in Vesper
  4865  2896   784     8    16  -127   127            0 TINKERGUILD_VESPER 0 0 0 0 0 The Gadget's Corner in Vesper
+ 4866  2896   784     8    16  -127   127            0 TINKER_VESPER 0 0 0 0 0 The Gadget's Corner in Vesper
  4875  2912   792     8    16  -127   127            0 CARPENTER_VESPER 0 0 0 0 0 The Hammer and Nail in Vesper
  4885  2952   808    16    16  -127   127            0 FISHERGUILD_VESPER 0 0 0 0 0 The Fishermen's Guild in Vesper
  4886  2968   816     8     8  -127   127            0 FISHERGUILD_VESPER 0 0 0 0 0 The Fishermen's Guild in Vesper
+ 4887  2952   808    16    16  -127   127            0 FISHER_VESPER_2 0 0 0 0 0 The Fishermen's Guild in Vesper
+ 4888  2968   816     8     8  -127   127            0 FISHER_VESPER_2 0 0 0 0 0 The Fishermen's Guild in Vesper
  4900  2992   808     8    16  -127   127            0 SHIPWRIGHT_VESPER 0 0 0 0 0 The Majestic Boat in Vesper
  4910  2992   832     8    16  -127   127            0 HERBALIST_VESPER 0 0 0 0 0 The Magician's Friend in Vesper
  4920  3008   816    40    24  -127   127            0 DOCKS_VESPER 0 0 0 0 0 Vesper docks
@@ -632,6 +648,7 @@ version 64207
  4960  2832   880    16     8  -127   127            0 CLOTHIER_VESPER_2 0 0 0 0 0 The Spinning Wheel in Vesper
  4970  2832   896    16    24  -127   127            0 FIGHTERGUILD_VESPER 0 0 0 0 0 The Champions of Light in Vesper
  4971  2848   904     8     8  -127   127            0 FIGHTERGUILD_VESPER 0 0 0 0 0 The Champions of Light in Vesper
+ 4972  2832   896    16    24  -127   127            0 FIGHTER_VESPER 0 0 0 0 0 The Champions of Light in Vesper
  4985  2892   900    16    20  -127   127            0 TAVERN_VESPER_1 34 0 0 0 0 The Marsh Hall in Vesper
  4986  2908   904     8     8  -127   127            0 TAVERN_VESPER_1 34 0 0 0 0 The Marsh Hall in Vesper
  5000  2952   864    16    32  -127   127            0 INN_VESPER_1 0 0 0 0 0 Vesper Youth Hostel
@@ -698,6 +715,7 @@ version 64207
  5430  3719  1351    20    20  -127   127            0 NONE_NUJELM_4 0 0 0 0 0 Chessboard in Nujelm
  5440  3696  1208     8    16  -127   127            0 SHIPWRIGHT_NUJELM 0 0 0 0 0 Seaborne Ships in Nujelm
  5450  3728  1184    24    24  -127   127            0 BARDGUILD_NUJELM 0 0 0 0 0 Bardic Guild in Nujel'm
+ 5451  3728  1184    24    24  -127   127            0 BARD_NUJELM 0 0 0 0 0 Bardic Guild in Nujel'm
  5460  3760  1184    24    24  -127   127            0 NONE_NUJELM_5 0 0 0 0 0 Counselor's Guild in Nujel'm
  5470  3760  1216    11    23     0    19            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
  5471  3760  1224    24     8  -127   127            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
@@ -751,10 +769,12 @@ version 64207
  5855  3688  2208     8    22    20    29            0 HEALER_MAGINCIA 0 0 0 0 0 Healer of Magincia
  5856  3680  2224     8     6    20    29            0 HEALER_MAGINCIA 0 0 0 0 0 Healer of Magincia
  5870  3696  2208    16    24    20    59            0 MAGEGUILD_MAGINCIA 0 0 0 0 0 Magincia's Magicka
+ 5871  3696  2208    16    24    20    59            0 MAGE_MAGINCIA 0 0 0 0 0 Magincia's Magicka
  5880  3720  2216    16    16  -127   127            0 TAVERN_MAGINCIA 34 0 0 0 0 Great Horns Tavern in Magincia
  5890  3660  2228    12    12  -127   127            0 CLOTHIER_MAGINCIA 0 0 0 0 0 Stitchin' Time in Magincia
  5900  3664  2248     8    14  -127   127            0 SHIPWRIGHT_MAGINCIA 0 0 0 0 0 The Furled Sail in Magincia
  5910  3680  2256     8     6  -127   127            0 FISHERGUILD_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
+ 5911  3680  2256     8     6  -127   127            0 FISHER_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
  5920  3752  2216    16     8  -127   127            0 BAKER_MAGINCIA_2 0 0 0 0 0 Baker's Dozen in Magincia
  5921  3752  2224     8     8  -127   127            0 BAKER_MAGINCIA_2 0 0 0 0 0 Baker's Dozen in Magincia
  5935  3779  2240    29    31     0    49            0 PARLIAMENT_MAGINCIA 0 0 0 0 0 Magincia Parliament
@@ -786,6 +806,7 @@ version 64207
  6190  3008  3450    12    14  -127   127            0 TAVERN_SERPHOLD 34 0 0 0 0 Fisherman's Brew in Serpents Hold
  6200  2932  3394    20    22  -127   127            0 DOCKS_SERPHOLD_2 0 0 0 0 0 docks in Serpents Hold
  6210  3048  3384    16    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
+ 6211  3048  3384    16    24    15    37            0 FIGHTER_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Serpent Warrior's in Serpents Hold
  6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
@@ -801,6 +822,7 @@ version 64207
  6325  3671  2471    25     9     0    20            0 BARD_OCLLO 0 0 0 0 0 First Academy of Music in Ocllo
  6335  3663  2575     9    25     0    20            0 CLOTHIER_OCLLO_1 0 0 0 0 0 A Stitch in Time in Ocllo
  6345  3654  2527    25     9     0    20            0 BARDGUILD_OCLLO_1 0 0 0 0 0 Bardic Guild in Ocllo
+ 6346  3654  2527    25     9     0    20            0 BARD_OCLLO_2 0 0 0 0 0 Bardic Guild in Ocllo
  6355  3631  2560     9    24     0    20            0 PROVISIONER_OCLLO_1 0 0 0 0 0 Last Chance Provisioners in Ocllo
  6365  3654  2584    26     8     0    20            0 CLOTHIER_OCLLO_2 0 0 0 0 0 A Stitch in Time in Ocllo
  6375  3606  2463    11    17     0    20            0 LIBRARY_OCLLO_1 0 0 0 0 0 Ocllo Public Library
@@ -808,6 +830,7 @@ version 64207
  6395  3599  2607     9    17     0    20            0 TANNER_OCLLO_2 0 0 0 0 0 Better Leather Tannery in Ocllo
  6405  3631  2591    17     9     0    20            0 BLACKSMITH_OCLLO_1 0 0 0 0 0 Hammer & Steel Smithy in Ocllo
  6415  3623  2527    17     9     0    20            0 MAGEGUILD_OCLLO_1 0 0 0 0 0 Sorcerer's Guild in Ocllo
+ 6416  3623  2527    17     9     0    20            0 MAGE_OCLLO 0 0 0 0 0 Sorcerer's Guild in Ocllo
  6425  3623  2631    17     9     0    20            0 SHIPWRIGHT_OCLLO_1 0 0 0 0 0 Anchors Aweigh in Ocllo
  6435  3663  2639     9    17     0    20            0 TAVERN_OCLLO_1 34 0 0 0 0 The Albatross in Ocllo
  6445  3599  2567     9    17     0    20            0 BAKER_OCLLO_1 0 0 0 0 0 Now You're Cookin' in Ocllo
@@ -902,6 +925,7 @@ version 64207
  7120  4462  1152     6    16     0    19            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7121  4468  1156     8    19  -127   127            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7135  4476  1152     4    14     0    19            0 TINKERGUILD_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
+ 7136  4476  1152     4    14     0    19            0 TINKER_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7145  4278   915    54    19     0   127            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
  7146  4283   944    53    73     0   127            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
  7160  4377  1015    59    37   -10   127            0 JUSTICE_DOCKS_MOONGLOW 0 0 0 0 0 docks in Moonglow
@@ -942,10 +966,16 @@ version 64207
  7351  4520  1056     8    16  -127   127            0 ARTISAN_MOONGLOW 0 0 0 0 0 Moonglow Academy of Arts
  7365  4616  1200    16     8     0    19            0 MAGEGUILD_MOONGLOW_2 0 0 0 0 0 Illusionist's Guild in Moonglow
  7366  4624  1200     8    16     0    19            0 MAGEGUILD_MOONGLOW_2 0 0 0 0 0 Illusionist's Guild in Moonglow
+ 7367  4616  1200    16     8     0    19            0 MAGE_MOONGLOW_2 0 0 0 0 0 Illusionist's Guild in Moonglow
+ 7368  4624  1200     8    16     0    19            0 MAGE_MOONGLOW_2 0 0 0 0 0 Illusionist's Guild in Moonglow
  7380  4542   848     8    24  -127   127            0 MAGEGUILD_MOONGLOW_1 0 0 0 0 0 Encyclopedia Magicka in Moonglow
  7381  4534   856    24     8  -127   127            0 MAGEGUILD_MOONGLOW_1 0 0 0 0 0 Encyclopedia Magicka in Moonglow
+ 7382  4542   848     8    24  -127   127            0 MAGE_MOONGLOW_1 0 0 0 0 0 Encyclopedia Magicka in Moonglow
+ 7383  4534   856    24     8  -127   127            0 MAGE_MOONGLOW_1 0 0 0 0 0 Encyclopedia Magicka in Moonglow
  7395  4672  1407    24     8     0     5            0 MAGEGUILD_MOONGLOW_3 0 0 0 0 0 Sorcerer's Guild in Moonglow
  7396  4680  1415     8     8  -127   127            0 MAGEGUILD_MOONGLOW_3 0 0 0 0 0 Sorcerer's Guild in Moonglow
+ 7397  4672  1407    24     8     0     5            0 MAGE_MOONGLOW_3 0 0 0 0 0 Sorcerer's Guild in Moonglow
+ 7398  4680  1415     8     8  -127   127            0 MAGE_MOONGLOW_3 0 0 0 0 0 Sorcerer's Guild in Moonglow
  7410  4459  1276    16    16  -127   127            0 JUSTICE_MOONGLOW_1 0 0 0 0 0 Moonglow Moongate
  7420  4527  1296    31    40  -127   127            0 CEMETERY_MOONGLOW 0 0 0 0 0 Moonglow Cemetery
  7435  4277  1021    89   193  -127   127            0 NEWBIE_VERITY 0 0 0 0 0
@@ -1045,6 +1075,7 @@ version 64207
  7985  5632     8   256   128  -127   127            0 SHAME 26 0 0 0 0 Shame
  7986  5888     8   256   256  -127   127            0 HYTHLOTH 26 0 0 0 0 Hythloth
  7987  5632   512   256   160  -127   127            0 WRONG 26 0 0 0 0 Wrong
+ 7989  2654  2189    10    10  -127   127            0 THIEVES_BUCDEN 0 0 0 0 0 Thieves Guild in Buccaneer's Den
  7990  2654  2189    10    10  -127   127            0 THIEVESGUILD_BUCDEN 0 0 0 0 0 Thieves Guild in Buccaneer's Den
  7991  5303   735    26    26  -127   127            0 ELDERLICHE_DUNGN_DECEIT 0 0 0 0 0
  7992  5154   196    14    21  -127   127            0 ELDERLICHE_WIND 0 0 0 0 0
@@ -1556,6 +1587,7 @@ version 64207
  9003  5186  3984    10    10  -127   127            0 HEALER_DELUCIA 0 0 0 0 0
  9004  5281  3976    10    10  -127   127            0 MAGIC_DELUCIA 0 0 0 0 0
  9005  5626  3111   200   200  -127   127            0 EAGLESMALL_PAPUA 0 0 0 0 0
+ 9006  5726  3187    10    10     2    20            0 MAGE_PAPUA 0 0 0 0 0
  9007  5664  3126    10    10  -127   127            0 BANK_PAPUA 0 0 0 0 0
  9008  5726  3187    10    10     2    20            0 MAGEGUILD_PAPUA 0 0 0 0 0
  9009  5721  3238    10    10  -127   127            0 TINKERGUILD_PAPUA 0 0 0 0 0
@@ -2013,3 +2045,4 @@ version 64207
  9461  1056  3392   136   168  -127   127            0 LIZARDMANSMALL_S19 0 0 0 0 0 Site 19: Jungles N Jhelom Island
  9462  2382  3866   172   192  -127   127            0 LIZARDMANSMALL_S20 0 0 0 0 0 Site 20: Valor Island and surrounding islands
  9463  5535  1836   100    90  -127   127            0 GHOSTMEDIUM_DUNGN_COVETOUS 0 0 0 0 0
+ 9464  5721  3238    10    10  -127   127            0 TINKER_PAPUA 0 0 0 0 0
