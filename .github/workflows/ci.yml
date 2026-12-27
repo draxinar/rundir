@@ -12,7 +12,7 @@ jobs:
     container: fedora:latest
     steps:
       - name: Install toolchain
-        run: dnf install -y git gcc make diffutils
+        run: dnf install -y git gcc make diffutils python3
 
       - uses: actions/checkout@v6
 
@@ -26,3 +26,6 @@ jobs:
 
       - name: Verify scripts rebuild and round-trip
         run: ci/check-scripts.sh uotools/wombat
+
+      - name: Check the table of regions
+        run: ci/check-regions.py
