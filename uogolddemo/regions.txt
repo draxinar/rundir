@@ -188,7 +188,7 @@ version 64207
  1401  1507  1421    14    35     0    25            0 BLACKTHORN_BRITAIN 44 0 0 0 0 Lord Blackthorn's Castle
  1415  1521  1458     6     5    15    25            0 BLACKTHORNGUARD_BRITAIN 0 0 0 0 0
  1425  1296  1560   112   136    30    90            0 LBCASTLE_BRITAIN 13 0 0 0 0 Lord British's Castle
- 1435  1360  1591    15     8    30    50            0 BLACKSMITH_BRITAIN_3 0 0 0 0 0 The Lord's Arms in Britain
+ 1435  1360  1572    15     7    30    50            0 BLACKSMITH_BRITAIN_3 0 0 0 0 0 The Lord's Arms in Britain
  1445  1383  1639    12    43    30    50            0 STABLES_BRITAIN_3 0 0 0 0 0 Stables in Britain
  1455  1384  1595     8    12    30    50            0 CLOTHIER_BRITAIN_3 0 0 0 0 0 The Lord's Clothes in Britain
  1465  1103  1605    62    38  -127   127            0 FARM_BRITAIN_2 0 0 0 0 0 a farm in Britain
