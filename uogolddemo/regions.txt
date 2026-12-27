@@ -753,8 +753,7 @@ version 64207
  5740  3653  2045   151    49  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia
  5741  3652  2094   160   180  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia
  5742  3649  2256    54    47  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia
- 5744  3652  2094   160   180  -127   127            0 CITY_MAGINCIA 15 0 0 0 0 Magincia
- 5745  3649  2256    54    47  -127   127            0 CITY_MAGINCIA 15 0 0 0 0 Magincia
+ 5744  3649  2094   163   209  -127   127            0 CITY_MAGINCIA 15 0 0 0 0 Magincia
  5760  3684  2064    20     8  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
  5761  3692  2056    12    24  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
  5775  3656  2136    16     8  -127   127            0 MINERSGUILD_MAGINCIA 0 0 0 0 0 Magincia Miner's Guild
@@ -1043,10 +1042,7 @@ version 64207
  7780  5185   146    12    12  -127   127            0 DAEMON_WIND 0 0 0 0 0
  7790  5134   138     8     8  -127   127            0 WATERELEMENTAL_WIND 0 0 0 0 0
  7795  5299    87    11     6    15    34            0 ALCHEMIST_WIND 0 0 0 0 0 The Alchemist of Wind
- 7800  5376   516   256   128  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
- 7801  5376   644   256   128  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
- 7802  5376   772   128   256  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
- 7803  5504   772   128   256  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
+ 7800  5376   516   256   512  -127   127            0 DUNGN_DESPISE 26 0 0 0 0 Despise
  7805  5430   670    24    24  -127   127            0 LIZARDMANSMALL_DUNGN_DESPISE_2 0 0 0 0 0
  7815  5448   520    16     8  -127   127            0 GIANTSPIDER_DUNGN_DESPISE_1 0 0 0 0 0
  7825  5382   656    32    16  -127   127            0 RATMAN_DUNGN_DESPISE_2 0 0 0 0 0
@@ -1069,8 +1065,7 @@ version 64207
  7970  5632   512   256   160  -127   127            0 DUNGN_WRONG 26 0 0 0 0 Wrong
  7980  5376   516   256   128  -127   127            0 DESPISE 26 0 0 0 0 Despise
  7981  5376   644   256   128  -127   127            0 DESPISE 26 0 0 0 0 Despise
- 7982  5376   772   128   256  -127   127            0 DESPISE 26 0 0 0 0 Despise
- 7983  5504   772   128   256  -127   127            0 DESPISE 26 0 0 0 0 Despise
+ 7982  5376   772   256   256  -127   127            0 DESPISE 26 0 0 0 0 Despise
  7984  5376     8   256   256  -127   127            0 SHAME 26 0 0 0 0 Shame
  7985  5632     8   256   128  -127   127            0 SHAME 26 0 0 0 0 Shame
  7986  5888     8   256   256  -127   127            0 HYTHLOTH 26 0 0 0 0 Hythloth
@@ -1113,17 +1108,8 @@ version 64207
  8041  5139   806    60    60  -127   127            0 DAEMON_DUNGN_DESTARD 0 0 0 0 0
  8050  5131   958    20    20  -127   127            0 FIREELEMENTAL_DUNGN_DESTARD 0 0 0 0 0
  8055  5131   958    20    20  -127   127            0 ELDERWYRM_DUNGN_DESTARD 0 0 0 0 0
- 8100  5168   584    39    47  -127   127            0 CRYPT_DUNGN_DECEIT_1 0 0 0 0 0
- 8101  5176   536    15    27  -127   127            0 CRYPT_DUNGN_DECEIT_2 0 0 0 0 0
- 8102  5160   560    15    15  -127   127            0 CRYPT_DUNGN_DECEIT_3 0 0 0 0 0
- 8103  5143   538    25    22  -127   127            0 CRYPT_DUNGN_DECEIT_4 0 0 0 0 0
- 8104  5137   577    19    51  -127   127            0 CRYPT_DUNGN_DECEIT_5 0 0 0 0 0
- 8107  5216   529    15    62  -127   127            0 CRYPT_DUNGN_DECEIT_8 0 0 0 0 0
- 8110  5280   536    55    15  -127   127            0 CRYPT_DUNGN_DECEIT_11 0 0 0 0 0
- 8112  5280   552    31    39  -127   127            0 CRYPT_DUNGN_DECEIT_13 0 0 0 0 0
- 8113  5312   568    15    47  -127   127            0 CRYPT_DUNGN_DECEIT_14 0 0 0 0 0
- 8114  5288   592    23    23  -127   127            0 CRYPT_DUNGN_DECEIT_15 0 0 0 0 0
- 8115  5304   616    39    15  -127   127            0 CRYPT_DUNGN_DECEIT_16 0 0 0 0 0
+ 8100  5136   528    96   112  -127   127            0 CRYPT_DUNGN_DECEIT_1 0 0 0 0 0
+ 8110  5279   527    73   105  -127   127            0 CRYPT_DUNGN_DECEIT_2 0 0 0 0 0
  8116  5184   648    23    15  -127   127            0 LICHSMALL_DUNGN_DECEIT_1 0 0 0 0 0
  8117  5144   712    15    15  -127   127            0 LICHMEDIUM_DUNGN_DECEIT_2 0 0 0 0 0
  8118  5209   721    22    30  -127   127            0 LICHMEDIUM_DUNGN_DECEIT_3 0 0 0 0 0
@@ -1218,8 +1204,7 @@ version 64207
  8506  1014   819     4     4  -127   127            0 LICH_2 0 0 0 0 0
  8507  2431  1081    22    39  -127   127            0 LICH_3 0 0 0 0 0
  8508  4535  1296    23    40  -127   127            0 LICH_4 0 0 0 0 0
- 8510  3590  2460   117   225    -5   100            0 CITY_OCLLO 17 0 0 0 0 Ocllo
- 8511  3695  2558    65   153    -5   100            0 CITY_OCLLO 17 0 0 0 0 Ocllo
+ 8510  3590  2460   170   251    -5   100            0 CITY_OCLLO 17 0 0 0 0 Ocllo
  8600  5383  1794   244   247  -127   127            0 DUNGN_COVETOUS 26 0 0 0 0 Covetous
  8601  5447  1852    50    50  -127   127            0 HARPYMEDIUM_DUNGN_COVETOUS 0 0 0 0 0
  8602  5428  1880    50    50  -127   127            0 HEADLESSSMALL_DUNGN_COVETOUS 0 0 0 0 0
@@ -1572,12 +1557,11 @@ version 64207
  8987  5714   553    21    22  -127   127            0 OGRESMALL_DUNGN_WRONG 0 0 0 0 0
  8988  5672   520    38    22  -127   127            0 OGRESMALL_DUNGN_WRONG_2 0 0 0 0 0
  8990  5150  3950   160   120  -127   127            0 JUSTICE_DELUCIA 0 0 0 0 0 Delucia
- 8991  5150  3950   160   120  -127   127            0 CITY_DELUCIA 28 0 0 0 0 Delucia
+ 8991  5150  3950   160   123  -127   127            0 CITY_DELUCIA 28 0 0 0 0 Delucia
  8992  5640  3100   210   210  -127   127            0 JUSTICE_PAPUA 0 0 0 0 0 Papua
  8993  5640  3100   210   210  -127   127            0 CITY_PAPUA 28 0 0 0 0 Papua
  8994  5175  3920   160   160  -127   127            0 EAGLESMALL_DELUCIA 0 0 0 0 0
  8995  5252  4002    28    20  -127   127            0 CHICKENSMALL_DELUCIA 0 0 0 0 0
- 8996  5168  3971   136   102  -127   127            0 CITY_DELUCIA 28 0 0 0 0
  8997  5213  4007    11    11  -127   127            0 PROVISIONER_DELUCIA 0 0 0 0 0
  8998  5270  3971     7    17  -127   127            0 BANK_DELUCIA 0 0 0 0 0
  8999  5223  4002     9     6  -127   127            0 BLACKSMITH_DELUCIA 0 0 0 0 0
