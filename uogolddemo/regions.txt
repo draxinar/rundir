@@ -36,7 +36,7 @@ version 64207
   250  1296   628    10    15  -127   127            0 NONE_JUSTICE 0 0 0 0 0 justice shrine
   260  1259   512    28    44  -127   127            0 ISLAND_JUSTICE 0 0 0 0 0 justice island
   270   761   741    19    21     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew Moongate
-  271    92   656   349   225     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew
+  271    92   656   349   225  -127    39            0 JUSTICE_YEW 0 0 0 0 0 Yew
   272   441   746   216   135     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew
   273   258   881   399   380     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew
   274   657   922    42   307     0    39            0 JUSTICE_YEW 0 0 0 0 0 Yew
@@ -1594,3 +1594,10 @@ version 64207
  9020  5732  3217    10    10  -127   127            0 HEALER_PAPUA 0 0 0 0 0
  9021  5686  3204    10    10  -127   127            0 ARCHITECT_PAPUA 0 0 0 0 0
  9022  5731  3258    10    10  -127   127            0 COBBLER_PAPUA 0 0 0 0 0
+ 9023  2396   197    11    23  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 cave north of Minoc
+ 9024  6085  3674    23    24  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 clearing far east of Delucia
+ 9025  1945  2055    50    25  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 marble hall south of Britain
+ 9026  5120  3138    20    12  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 cave west of Terathan Keep
+ 9027  2480  3564    30    40  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple isle south of Trinsic
+ 9028  5897  4060    20    19  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple east of Delucia
+ 9029  5662  2384    32    26  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 lighthouse north of the desert
