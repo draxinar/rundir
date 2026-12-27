@@ -199,7 +199,7 @@ version 64207
  1505  1224  1592    16    24  -127   127            0 CARROT_BRITAIN_1 0 0 0 0 0 A Carrot Field in Britain
  1515  1170  1657    38    67  -127   127            0 FARM_BRITAIN_4 0 0 0 0 0 a farm in Britain
  1525  1176  1672    16    23  -127   127            0 CABBAGE_BRITAIN_1 0 0 0 0 0 A Cabbage Field in Britain
- 1535  1192  1672    16    24  -127   127            0 CABBAGE_BRITAIN_1 0 0 0 0 0 A Turnip Field in Britain
+ 1535  1192  1672    16    24  -127   127            0 TURNIP_BRITAIN_2 0 0 0 0 0 A Turnip Field in Britain
  1545  1208  1694    51    48  -127   127            0 FARM_BRITAIN_5 0 0 0 0 0 a farm in Britain
  1555  1208  1712    16    24  -127   127            0 CARROT_BRITAIN_2 0 0 0 0 0 A Carrot Field in Britain
  1565  1224  1712    16    24  -127   127            0 ONION_BRITAIN_1 0 0 0 0 0 An Onion Field in Britain
