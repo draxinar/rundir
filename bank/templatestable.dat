@@ -10830,6 +10830,1394 @@
 <friends 559>
 <friends 582>
 <@@@ END @@@>
+<606>
+# Wyvern
+<type           NORMAL { 60 1 61 1 }>
+<frequency      50>
+<region         { WYVERN 0 WYVERNSMALL 0 WYVERNMEDIUM 0 WYVERNLARGE 0 } >
+<regionlimit    { WYVERN 1 WYVERNSMALL 2 WYVERNMEDIUM 4 WYVERNLARGE 6 } >
+<hue            { 1810 1810 1 }>
+<sex            OTHER>
+<realname       "a wyvern">
+<corpsename     "wyvern">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       MT_FLYING>
+<objvar         int poison_hit_strength 4>
+<script         poiscreature>
+<script         monster>
+<sfxnotice      monster_dragon1>
+<sfxidle        monster_dragon2>
+<sfxhit         monster_dragon3>
+<sfxwashit      monster_dragon4>
+<sfxdie         monster_dragon5>
+<strength       1d39+201>
+<intelligence   1d40+50>
+<dexterity      1d20+152>
+<hp             1d28+207>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d12+7>
+<naturalac      20>
+<sk             skill_poisoning 1d200+600>
+<sk             skill_magic_defense 1d150+650>
+<sk             skill_melee 1d250+650>
+<sk             skill_weapon_hand 1d150+650>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             poison_potion 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production  50  0    CARNIVOREMEAT>
+<resource       production  20  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<607>
+# ForestOstard
+<type           NORMAL { 219 1 }>
+<frequency      100>
+<region         { FOSTARD 0 FOSTARDSMALL 0 FOSTARDMEDIUM 0 FOSTARDLARGE 0 } >
+<regionlimit    { FOSTARD 1 FOSTARDSMALL 3 FOSTARDMEDIUM 8 FOSTARDLARGE 15 } >
+<partialhue     slime_colors>
+<sex            OTHER>
+<realname       "a forest ostard">
+<corpsename     "ostard">
+<alignment      NEUTRAL>
+<objvar         int petCanTame 45>
+<objvar         int petAckSfx 624>
+<objvar         int petRefuseSfx 627>
+<script         monster>
+<sfxnotice      624>
+<sfxidle        625>
+<sfxhit         626>
+<sfxwashit      627>
+<sfxdie         628>
+<strength       1d77+93>
+<intelligence   1d5+5>
+<dexterity      1d20+55>
+<hp             1d29+117>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+7>
+<sk             skill_magic_defense 1d50+270>
+<sk             skill_melee 1d148+292>
+<sk             skill_weapon_hand 1d148+292>
+<resource       food        55  1    CROPS>
+<resource       food        55  1    FRUIT>
+<resource       food        55  1    GRAIN>
+<resource       food        55  1    HAY>
+<resource       shelter    576  1    FOREST>
+<resource       production  15  0    MEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<609>
+# Imp
+<type           NORMAL { 39 1 }>
+<frequency      100>
+<region         { IMP 0 IMPSMALL 0 IMPMEDIUM 0 IMPLARGE 0 } >
+<regionlimit    { IMP 1 IMPSMALL 5 IMPMEDIUM 10 IMPLARGE 15 } >
+<hue            { 1652 1652 1 }>
+<sex            OTHER>
+<realname       "an imp">
+<corpsename     "imp">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       MT_FLYING>
+<objvar         int petCanTame 90>
+<objvar         int petAckSfx 422>
+<objvar         int petRefuseSfx 425>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      422>
+<sfxidle        423>
+<sfxhit         424>
+<sfxwashit      425>
+<sfxdie         426>
+<strength       1d25+90>
+<intelligence   1d20+85>
+<dexterity      1d20+60>
+<hp             1d26+90>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d5+9>
+<naturalac      15>
+<sk             skill_evaluate 1d100+200>
+<sk             skill_magic 1d100+900>
+<sk             skill_magic_defense 1d200+300>
+<sk             skill_melee 1d80+420>
+<sk             skill_weapon_hand 1d40+400>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       shelter     64  1    SPOOKINESS>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       production   6  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<611>
+# FrenziedOstard
+<type           NORMAL { 218 1 }>
+<frequency      50>
+<region         { FRENZIEDOSTARD 0 FRENZIEDOSTARDSMALL 0 FRENZIEDOSTARDMEDIUM 0 FRENZIEDOSTARDLARGE 0 } >
+<regionlimit    { FRENZIEDOSTARD 1 FRENZIEDOSTARDSMALL 2 FRENZIEDOSTARDMEDIUM 5 FRENZIEDOSTARDLARGE 8 } >
+<partialhue     all_hair_colors>
+<sex            OTHER>
+<realname       "a frenzied ostard">
+<corpsename     "ostard">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 85>
+<objvar         int petAckSfx 629>
+<objvar         int petRefuseSfx 632>
+<script         monster>
+<sfxnotice      629>
+<sfxidle        630>
+<sfxhit         631>
+<sfxwashit      632>
+<sfxdie         633>
+<strength       1d77+93>
+<intelligence   1d5+5>
+<dexterity      1d20+95>
+<hp             1d66+117>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+10>
+<sk             skill_magic_defense 1d50+750>
+<sk             skill_melee 1d148+792>
+<sk             skill_weapon_hand 1d148+792>
+<resource       food        15  3    MEAT>
+<resource       food         5  1    FISH>
+<resource       food        55  1    CROPS>
+<resource       food        55  1    FRUIT>
+<resource       shelter    576  1    FOREST>
+<resource       production  15  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<614>
+# Efreet
+<type           NORMAL { 13 1 }>
+<frequency      50>
+<region         { EFREET 0 EFREETSMALL 0 EFREETMEDIUM 0 EFREETLARGE 0 } >
+<regionlimit    { EFREET 1 EFREETSMALL 2 EFREETMEDIUM 4 EFREETLARGE 6 } >
+<hue            { 1654 1654 1 }>
+<sex            OTHER>
+<realname       "an efreet">
+<corpsename     "efreet">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d2+4>
+<script         spellai>
+<script         monster>
+<sfxnotice      elementl_airelem1>
+<sfxidle        elementl_airelem2>
+<sfxhit         elementl_airelem3>
+<sfxwashit      elementl_airelem4>
+<sfxdie         elementl_airelem5>
+<strength       1d30+325>
+<intelligence   1d25+170>
+<dexterity      1d20+265>
+<hp             1d30+325>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d3+10>
+<naturalac      28>
+<sk             skill_evaluate 1d150+600>
+<sk             skill_magic 1d150+600>
+<sk             skill_magic_defense 1d150+600>
+<sk             skill_melee 1d200+600>
+<sk             skill_weapon_hand 1d200+600>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<resource       shelter    576  1    DESERT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    HUMANS>
+<@@@ END @@@>
+<615>
+# HellCat
+<type           NORMAL { 201 1 }>
+<frequency      100>
+<region         { HELLCAT 0 HELLCATSMALL 0 HELLCATMEDIUM 0 HELLCATLARGE 0 } >
+<regionlimit    { HELLCAT 1 HELLCATSMALL 3 HELLCATMEDIUM 6 HELLCATLARGE 10 } >
+<hue            { 1607 1607 1 1616 1616 1 1625 1625 1 1634 1634 1 1643 1643 1 1652 1652 1 }>
+<sex            OTHER>
+<realname       "a hell cat">
+<corpsename     "hell cat">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 80>
+<objvar         int petAckSfx 105>
+<objvar         int petRefuseSfx 108>
+<script         dragonai>
+<script         monster>
+<sfxnotice      105>
+<sfxidle        106>
+<sfxhit         107>
+<sfxwashit      108>
+<sfxdie         109>
+<strength       1d50+50>
+<intelligence   1d73+12>
+<dexterity      1d99+51>
+<hp             1d32+79>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+5>
+<naturalac      15>
+<sk             skill_magic_defense 1d150+450>
+<sk             skill_melee 1d150+400>
+<sk             skill_weapon_hand 1d100+300>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    128  1    LAVA>
+<resource       production  10  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<617>
+# StoneHarpy
+<type           NORMAL { 30 1 }>
+<frequency      100>
+<region         { STONEHARPY 0 STONEHARPYSMALL 0 STONEHARPYMEDIUM 0 STONEHARPYLARGE 0 } >
+<regionlimit    { STONEHARPY 1 STONEHARPYSMALL 2 STONEHARPYMEDIUM 4 STONEHARPYLARGE 6 } >
+<hue            { 1402 1402 1 }>
+<sex            OTHER>
+<realname       "a stone harpy">
+<corpsename     "stone harpy">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       MT_FLYING>
+<script         monster>
+<sfxnotice      monster_harpy1>
+<sfxidle        monster_harpy2>
+<sfxhit         monster_harpy3>
+<sfxwashit      monster_harpy4>
+<sfxdie         monster_harpy5>
+<strength       1d25+295>
+<intelligence   1d25+50>
+<dexterity      1d25+85>
+<hp             1d25+295>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d9+7>
+<naturalac      25>
+<sk             skill_magic_defense 1d150+500>
+<sk             skill_melee 1d300+700>
+<sk             skill_weapon_hand 1d300+700>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       production  50  0    FEATHERS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<620>
+# TerathanDrone
+<type           NORMAL { 71 1 }>
+<frequency      100>
+<region         { TERATHAN 0 TERATHANSMALL 0 TERATHANMEDIUM 0 TERATHANLARGE 0 } >
+<regionlimit    { TERATHAN 1 TERATHANSMALL 3 TERATHANMEDIUM 6 TERATHANLARGE 10 } >
+<sex            OTHER>
+<realname       "a terathan drone">
+<corpsename     "terathan drone">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      594>
+<sfxidle        595>
+<sfxhit         596>
+<sfxwashit      597>
+<sfxdie         598>
+<strength       1d30+35>
+<intelligence   1d25+20>
+<dexterity      1d50+95>
+<hp             1d30+35>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+5>
+<naturalac      12>
+<sk             skill_poisoning 1d200+400>
+<sk             skill_magic_defense 1d150+300>
+<sk             skill_melee 1d200+300>
+<sk             skill_weapon_hand 1d100+400>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             spider_silk_reagent 0 0 2 SELFCONTAINED>
+<friends        { 621 0 622 0 623 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    JUNGLE>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<621>
+# TerathanWarrior
+<type           NORMAL { 70 1 }>
+<frequency      100>
+<region         { TERATHAN 0 TERATHANSMALL 0 TERATHANMEDIUM 0 TERATHANLARGE 0 } >
+<regionlimit    { TERATHAN 1 TERATHANSMALL 2 TERATHANMEDIUM 5 TERATHANLARGE 10 } >
+<sex            OTHER>
+<realname       "a terathan warrior">
+<corpsename     "terathan warrior">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      589>
+<sfxidle        590>
+<sfxhit         591>
+<sfxwashit      592>
+<sfxdie         593>
+<strength       1d50+165>
+<intelligence   1d25+40>
+<dexterity      1d50+95>
+<hp             1d50+165>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d11+6>
+<naturalac      15>
+<sk             skill_poisoning 1d200+600>
+<sk             skill_magic_defense 1d150+600>
+<sk             skill_melee 1d200+800>
+<sk             skill_weapon_hand 1d100+800>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<friends        { 620 0 622 0 623 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    JUNGLE>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<622>
+# TerathanMatriarch
+<type           NORMAL { 72 1 }>
+<frequency      15>
+<region         { TERATHANMEDIUM 0 TERATHANLARGE 0 } >
+<regionlimit    { TERATHANMEDIUM 1 TERATHANLARGE 2 } >
+<sex            OTHER>
+<realname       "a terathan matriarch">
+<corpsename     "terathan matriarch">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      599>
+<sfxidle        600>
+<sfxhit         601>
+<sfxwashit      602>
+<sfxdie         603>
+<strength       1d90+315>
+<intelligence   1d90+365>
+<dexterity      1d20+95>
+<hp             1d90+315>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d4+10>
+<sk             skill_evaluate 1d100+900>
+<sk             skill_magic 1d100+900>
+<sk             skill_magic_defense 1d100+900>
+<sk             skill_melee 1d200+500>
+<sk             skill_weapon_hand 1d200+600>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_potion 0 0 1 SELFCONTAINED>
+<eq             spider_silk_reagent 0 0 5 SELFCONTAINED>
+<friends        { 620 0 621 0 623 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    JUNGLE>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<623>
+# TerathanAvenger
+<type           NORMAL { 70 1 }>
+<frequency      50>
+<region         { TERATHANSMALL 0 TERATHANMEDIUM 0 TERATHANLARGE 0 } >
+<regionlimit    { TERATHANSMALL 1 TERATHANMEDIUM 2 TERATHANLARGE 4 } >
+<hue            { 1653 1653 1 }>
+<sex            OTHER>
+<realname       "a terathan avenger">
+<corpsename     "terathan avenger">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int poison_hit_strength 4>
+<script         poiscreature>
+<objvar         int spellCastersLevel 1d3+5>
+<script         spellai>
+<script         monster>
+<sfxnotice      589>
+<sfxidle        590>
+<sfxhit         591>
+<sfxwashit      592>
+<sfxdie         593>
+<strength       1d179+466>
+<intelligence   1d25+125>
+<dexterity      1d19+76>
+<hp             1d128+492>
+<mana           1d25+45>
+<stamina        DEX>
+<naturalwc      1d5+17>
+<naturalac      25>
+<sk             skill_evaluate 1d298+702>
+<sk             skill_magic 1d298+702>
+<sk             skill_poisoning 1d200+600>
+<sk             skill_magic_defense 1d150+650>
+<sk             skill_melee 1d100+900>
+<sk             skill_weapon_hand 1d100+900>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1 SELFCONTAINED>
+<friends        { 620 0 621 0 622 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    JUNGLE>
+<resource       production  10  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<624>
+# OphidianWarrior
+<type           NORMAL { 86 1 }>
+<frequency      100>
+<region         { OPHIDIAN 0 OPHIDIANSMALL 0 OPHIDIANMEDIUM 0 OPHIDIANLARGE 0 } >
+<regionlimit    { OPHIDIAN 1 OPHIDIANSMALL 2 OPHIDIANMEDIUM 5 OPHIDIANLARGE 10 } >
+<sex            OTHER>
+<name           624>
+<corpsename     "ophidian">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      634>
+<sfxidle        635>
+<sfxhit         636>
+<sfxwashit      637>
+<sfxdie         638>
+<strength       1d171+149>
+<intelligence   1d97+63>
+<dexterity      1d97+93>
+<hp             1d46+212>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+4>
+<naturalac      18>
+<sk             skill_magic_defense 1d150+700>
+<sk             skill_weapon_slashing 1d250+600>
+<sk             skill_melee 1d150+750>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<friends        { 625 0 626 0 627 0 628 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<625>
+# OphidianMage
+<type           NORMAL { 85 1 }>
+<frequency      100>
+<region         { OPHIDIAN 0 OPHIDIANSMALL 0 OPHIDIANMEDIUM 0 OPHIDIANLARGE 0 } >
+<regionlimit    { OPHIDIAN 1 OPHIDIANSMALL 2 OPHIDIANMEDIUM 4 OPHIDIANLARGE 6 } >
+<sex            OTHER>
+<name           625>
+<corpsename     "ophidian">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      639>
+<sfxidle        640>
+<sfxhit         641>
+<sfxwashit      642>
+<sfxdie         643>
+<strength       1d25+180>
+<intelligence   1d25+95>
+<dexterity      1d25+190>
+<hp             1d25+180>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d6+4>
+<naturalac      15>
+<sk             skill_evaluate 1d150+850>
+<sk             skill_magic 1d150+850>
+<sk             skill_magic_defense 1d226+749>
+<sk             skill_melee 1d226+649>
+<sk             skill_weapon_hand 1d399+201>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { random_first_circle 1 random_second_circle 1 random_third_circle 1 } 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_potion 0 0 1 SELFCONTAINED>
+<eq             random_reagent 0 0 10 SELFCONTAINED>
+<friends        { 624 0 626 0 627 0 628 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<626>
+# OphidianKnight
+<type           NORMAL { 86 1 }>
+<frequency      50>
+<region         { OPHIDIANSMALL 0 OPHIDIANMEDIUM 0 OPHIDIANLARGE 0 } >
+<regionlimit    { OPHIDIANSMALL 1 OPHIDIANMEDIUM 2 OPHIDIANLARGE 4 } >
+<sex            OTHER>
+<name           626>
+<corpsename     "ophidian">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int poison_hit_strength 5>
+<script         poiscreature>
+<script         monster>
+<sfxnotice      634>
+<sfxidle        635>
+<sfxhit         636>
+<sfxwashit      637>
+<sfxdie         638>
+<strength       1d179+416>
+<intelligence   1d25+45>
+<dexterity      1d10+165>
+<hp             1d128+442>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d4+15>
+<naturalac      20>
+<sk             skill_poisoning 1d200+600>
+<sk             skill_magic_defense 1d150+650>
+<sk             skill_melee 1d100+900>
+<sk             skill_weapon_hand 1d100+900>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1 SELFCONTAINED>
+<eq             poison_potion 0 0 1 SELFCONTAINED>
+<friends        { 624 0 625 0 627 0 628 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       production  10  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<627>
+# OphidianArchmage
+<type           NORMAL { 85 1 }>
+<frequency      50>
+<region         { OPHIDIANMEDIUM 0 OPHIDIANLARGE 0 } >
+<regionlimit    { OPHIDIANMEDIUM 1 OPHIDIANLARGE 3 } >
+<sex            OTHER>
+<name           627>
+<corpsename     "ophidian">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 8>
+<script         spellai>
+<script         monster>
+<sfxnotice      639>
+<sfxidle        640>
+<sfxhit         641>
+<sfxwashit      642>
+<sfxdie         643>
+<strength       1d25+280>
+<intelligence   1d25+225>
+<dexterity      1d25+190>
+<hp             1d25+280>
+<mana           INT>
+<stamina        1d10+35>
+<naturalwc      1d6+4>
+<naturalac      22>
+<sk             skill_evaluate 1d50+950>
+<sk             skill_magic 1d50+950>
+<sk             skill_magic_defense 1d226+749>
+<sk             skill_melee 1d226+649>
+<sk             skill_weapon_hand 1d399+201>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_reagent 0 0 1d11+4 SELFCONTAINED>
+<friends        { 624 0 625 0 626 0 628 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<628>
+# OphidianMatriarch
+<type           NORMAL { 87 1 }>
+<frequency      15>
+<region         { OPHIDIANMEDIUM 0 OPHIDIANLARGE 0 } >
+<regionlimit    { OPHIDIANMEDIUM 1 OPHIDIANLARGE 2 } >
+<sex            OTHER>
+<realname       "an ophidian matriarch">
+<corpsename     "ophidian">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      644>
+<sfxidle        645>
+<sfxhit         646>
+<sfxwashit      647>
+<sfxdie         648>
+<strength       1d90+415>
+<intelligence   1d90+365>
+<dexterity      1d20+95>
+<hp             1d90+415>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d3+10>
+<naturalac      25>
+<sk             skill_evaluate 1d100+900>
+<sk             skill_magic 1d100+900>
+<sk             skill_magic_defense 1d100+900>
+<sk             skill_melee 1d200+500>
+<sk             skill_weapon_hand 1d200+600>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<friends        { 624 0 625 0 626 0 627 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<629>
+# FrostOoze
+<type           NORMAL { 51 1 }>
+<frequency      100>
+<region         { FROSTOOZE 0 FROSTOOZESMALL 0 FROSTOOZEMEDIUM 0 FROSTOOZELARGE 0 } >
+<regionlimit    { FROSTOOZE 1 FROSTOOZESMALL 3 FROSTOOZEMEDIUM 6 FROSTOOZELARGE 10 } >
+<hue            { 1152 1152 1 }>
+<sex            OTHER>
+<realname       "a frost ooze">
+<corpsename     "frost ooze">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      456>
+<sfxidle        457>
+<sfxhit         458>
+<sfxwashit      459>
+<sfxdie         460>
+<strength       1d13+17>
+<intelligence   1d5+15>
+<dexterity      1d6+15>
+<hp             1d8+20>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+2>
+<naturalac      19>
+<sk             skill_magic_defense 1d50+50>
+<sk             skill_melee 1d148+192>
+<sk             skill_weapon_hand 1d148+252>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<630>
+# IceSnake
+<type           NORMAL { 52 1 }>
+<frequency      100>
+<region         { ICESNAKE 0 ICESNAKESMALL 0 ICESNAKEMEDIUM 0 ICESNAKELARGE 0 } >
+<regionlimit    { ICESNAKE 1 ICESNAKESMALL 5 ICESNAKEMEDIUM 10 ICESNAKELARGE 15 } >
+<hue            { 1152 1152 1 }>
+<sex            OTHER>
+<realname       "an ice snake">
+<corpsename     "ice snake">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      219>
+<sfxidle        220>
+<sfxhit         221>
+<sfxwashit      222>
+<sfxdie         223>
+<strength       1d13+41>
+<intelligence   1d5+25>
+<dexterity      1d10+35>
+<hp             STR>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d9+3>
+<naturalac      15>
+<sk             skill_magic_defense 1d50+150>
+<sk             skill_melee 1d148+392>
+<sk             skill_weapon_hand 1d148+392>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<631>
+# FrostSpider
+<type           NORMAL { 28 1 }>
+<frequency      100>
+<region         { FROSTSPIDER 0 FROSTSPIDERSMALL 0 FROSTSPIDERMEDIUM 0 FROSTSPIDERLARGE 0 } >
+<regionlimit    { FROSTSPIDER 1 FROSTSPIDERSMALL 4 FROSTSPIDERMEDIUM 8 FROSTSPIDERLARGE 12 } >
+<hue            { 1153 1153 1 }>
+<sex            OTHER>
+<realname       "a frost spider">
+<corpsename     "frost spider">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 83>
+<objvar         int petAckSfx 904>
+<objvar         int petRefuseSfx 907>
+<script         monster>
+<sfxnotice      monster_gispidr1>
+<sfxidle        monster_gispidr2>
+<sfxhit         monster_gispidr3>
+<sfxwashit      monster_gispidr4>
+<sfxdie         monster_gispidr5>
+<strength       1d25+75>
+<intelligence   1d25+35>
+<dexterity      1d20+125>
+<hp             1d25+75>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d11+5>
+<naturalac      14>
+<sk             skill_magic_defense 1d150+250>
+<sk             skill_melee 1d150+350>
+<sk             skill_weapon_hand 1d150+500>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             spider_silk_reagent 0 0 7 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter      1  1    WEB>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SNOW>
+<@@@ END @@@>
+<632>
+# FrostTroll
+<type           NORMAL { 53 1 54 1 }>
+<frequency      100>
+<region         { FROSTTROLL 0 FROSTTROLLSMALL 0 FROSTTROLLMEDIUM 0 FROSTTROLLLARGE 0 } >
+<regionlimit    { FROSTTROLL 1 FROSTTROLLSMALL 3 FROSTTROLLMEDIUM 6 FROSTTROLLLARGE 9 } >
+<hue            { 1154 1154 1 }>
+<sex            OTHER>
+<realname       "a frost troll">
+<corpsename     "frost troll">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      461>
+<sfxidle        462>
+<sfxhit         463>
+<sfxwashit      464>
+<sfxdie         465>
+<strength       1d39+226>
+<intelligence   1d25+45>
+<dexterity      1d20+65>
+<hp             1d28+232>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+13>
+<naturalac      25>
+<sk             skill_magic_defense 1d150+650>
+<sk             skill_melee 1d200+800>
+<sk             skill_weapon_hand 1d200+800>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             3915 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production  10  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<633>
+# IceSerpent
+<type           NORMAL { 21 1 }>
+<frequency      100>
+<region         { ICESERPENT 0 ICESERPENTSMALL 0 ICESERPENTMEDIUM 0 ICESERPENTLARGE 0 } >
+<regionlimit    { ICESERPENT 1 ICESERPENTSMALL 3 ICESERPENTMEDIUM 6 ICESERPENTLARGE 9 } >
+<hue            { 1152 1152 1 }>
+<sex            OTHER>
+<realname       "a giant ice serpent">
+<corpsename     "ice serpent">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      219>
+<sfxidle        220>
+<sfxhit         221>
+<sfxwashit      222>
+<sfxdie         223>
+<strength       1d30+215>
+<intelligence   1d20+65>
+<dexterity      1d25+25>
+<hp             1d30+215>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d11+6>
+<naturalac      16>
+<sk             skill_anatomy 1d226+274>
+<sk             skill_magic_defense 1d150+250>
+<sk             skill_melee 1d50+750>
+<sk             skill_weapon_hand 1d200+600>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             { random_weapon 4 random_shield 1 random_chest_armor 1 random_leg_armor 1 random_arm_armor 1 random_head_armor 1 } 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    DUNGEONS>
+<resource       shelter    576  1    SNOW>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       production  15  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    MEAT>
+<@@@ END @@@>
+<634>
+# IceElemental
+<type           NORMAL { 14 1 }>
+<frequency      100>
+<region         { ICEELEMENTAL 0 ICEELEMENTALSMALL 0 ICEELEMENTALMEDIUM 0 ICEELEMENTALLARGE 0 } >
+<regionlimit    { ICEELEMENTAL 1 ICEELEMENTALSMALL 2 ICEELEMENTALMEDIUM 4 ICEELEMENTALLARGE 6 } >
+<hue            { 1152 1152 1 }>
+<sex            OTHER>
+<realname       "an ice elemental">
+<corpsename     "ice elemental">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d4+1>
+<script         spellai>
+<script         monster>
+<sfxnotice      268>
+<sfxidle        269>
+<sfxhit         270>
+<sfxwashit      271>
+<sfxdie         272>
+<strength       1d30+155>
+<intelligence   1d22+170>
+<dexterity      1d20+95>
+<hp             1d30+155>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d12+9>
+<naturalac      20>
+<sk             skill_evaluate 1d496+104>
+<sk             skill_magic 1d496+104>
+<sk             skill_magic_defense 1d500+300>
+<sk             skill_melee 1d300+700>
+<sk             skill_weapon_hand 1d400+600>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             random_reagent 0 0 3 SELFCONTAINED>
+<eq             black_pearl_reagent 0 0 1 SELFCONTAINED>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SNOW>
+<@@@ END @@@>
+<635>
+# SnowElemental
+<type           NORMAL { 13 1 }>
+<frequency      100>
+<region         { SNOWELEMENTAL 0 SNOWELEMENTALSMALL 0 SNOWELEMENTALMEDIUM 0 SNOWELEMENTALLARGE 0 } >
+<regionlimit    { SNOWELEMENTAL 1 SNOWELEMENTALSMALL 2 SNOWELEMENTALMEDIUM 4 SNOWELEMENTALLARGE 6 } >
+<hue            { 1153 1153 1 }>
+<sex            OTHER>
+<realname       "a snow elemental">
+<corpsename     "snow elemental">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      263>
+<sfxidle        264>
+<sfxhit         265>
+<sfxwashit      266>
+<sfxdie         267>
+<strength       1d30+325>
+<intelligence   1d25+70>
+<dexterity      1d20+165>
+<hp             1d30+325>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+10>
+<naturalac      25>
+<sk             skill_magic_defense 1d150+500>
+<sk             skill_melee 1d200+800>
+<sk             skill_weapon_hand 1d200+800>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             black_pearl_reagent 0 0 3 SELFCONTAINED>
+<eq             6584 0 0 3 SELFCONTAINED>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SNOW>
+<@@@ END @@@>
+<636>
+# IceFiend
+<type           NORMAL { 9 1 }>
+<frequency      15>
+<region         { ICEFIEND 0 } >
+<regionlimit    { ICEFIEND 1 } >
+<hue            { 1152 1152 1 }>
+<sex            OTHER>
+<realname       "an ice fiend">
+<corpsename     "ice fiend">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       MT_FLYING>
+<objvar         int spellCastersLevel 7>
+<script         spellai>
+<script         monster>
+<sfxnotice      357>
+<sfxidle        358>
+<sfxhit         359>
+<sfxwashit      360>
+<sfxdie         361>
+<strength       1d30+375>
+<intelligence   1d25+200>
+<dexterity      1d20+175>
+<hp             1d30+375>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d12+7>
+<naturalac      30>
+<sk             skill_evaluate 1d100+800>
+<sk             skill_magic 1d100+800>
+<sk             skill_magic_defense 1d100+750>
+<sk             skill_melee 1d100+800>
+<sk             skill_weapon_hand 1d200+800>
+<eq             filthyrich_backpack 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<637>
+# WhiteWyrm
+<type           NORMAL { 59 1 12 1 }>
+<frequency      15>
+<region         { WHITEWYRM 0 } >
+<regionlimit    { WHITEWYRM 1 } >
+<hue            { 1153 1153 1 }>
+<sex            OTHER>
+<realname       "a white wyrm">
+<corpsename     "white wyrm">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       MT_FLYING>
+<objvar         int petCanTame 101>
+<objvar         int petAckSfx 362>
+<objvar         int petRefuseSfx 365>
+<objvar         int spellCastersLevel 8>
+<script         spellai>
+<script         monster>
+<sfxnotice      362>
+<sfxidle        363>
+<sfxhit         364>
+<sfxwashit      365>
+<sfxdie         366>
+<strength       1d40+720>
+<intelligence   1d40+385>
+<dexterity      1d30+100>
+<hp             1d40+720>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d9+16>
+<naturalac      32>
+<sk             skill_evaluate 1d10+990>
+<sk             skill_magic 1d10+990>
+<sk             skill_magic_defense 1d10+990>
+<sk             skill_melee 1d25+975>
+<sk             skill_weapon_hand 1d100+900>
+<eq             filthyrich_backpack 0 0 1>
+<eq             filthyrich_backpack 0 0 1 SELFCONTAINED>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       shelter    288  1    DUNGEONS>
+<resource       production  95  0    CARNIVOREMEAT>
+<resource       production  20  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<639>
+# Cyclops
+<type           NORMAL { 75 1 }>
+<frequency      100>
+<region         { CYCLOPS 0 CYCLOPSSMALL 0 CYCLOPSMEDIUM 0 CYCLOPSLARGE 0 } >
+<regionlimit    { CYCLOPS 1 CYCLOPSSMALL 3 CYCLOPSMEDIUM 5 CYCLOPSLARGE 10 } >
+<sex            OTHER>
+<realname       "a cyclopean warrior">
+<corpsename     "cyclopean">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      604>
+<sfxidle        605>
+<sfxhit         606>
+<sfxwashit      607>
+<sfxdie         608>
+<strength       1d50+335>
+<intelligence   1d25+30>
+<dexterity      1d20+95>
+<hp             1d50+335>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d17+6>
+<naturalac      24>
+<sk             skill_magic_defense 1d448+602>
+<sk             skill_melee 1d200+800>
+<sk             skill_weapon_hand 1d100+800>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<friends        { 640 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    FOREST>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<640>
+# Titan
+<type           NORMAL { 76 1 }>
+<frequency      50>
+<region         { CYCLOPSSMALL 0 CYCLOPSMEDIUM 0 CYCLOPSLARGE 0 } >
+<regionlimit    { CYCLOPSSMALL 1 CYCLOPSMEDIUM 3 CYCLOPSLARGE 5 } >
+<sex            OTHER>
+<realname       "a titan">
+<corpsename     "titans">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      609>
+<sfxidle        610>
+<sfxhit         611>
+<sfxwashit      612>
+<sfxdie         613>
+<strength       1d50+535>
+<intelligence   1d25+280>
+<dexterity      1d20+125>
+<hp             1d50+535>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d4+12>
+<naturalac      20>
+<sk             skill_evaluate 1d150+850>
+<sk             skill_magic 1d150+850>
+<sk             skill_magic_defense 1d299+801>
+<sk             skill_melee 1d200+600>
+<sk             skill_weapon_hand 1d100+400>
+<eq             filthyrich_backpack 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             random_upper_scroll 0 0 1 SELFCONTAINED>
+<friends        { 639 0 } >
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    FOREST>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<642>
+# GiantToad
+<type           NORMAL { 80 1 }>
+<frequency      100>
+<region         { GIANTTOAD 0 GIANTTOADSMALL 0 GIANTTOADMEDIUM 0 GIANTTOADLARGE 0 } >
+<regionlimit    { GIANTTOAD 1 GIANTTOADSMALL 4 GIANTTOADMEDIUM 8 GIANTTOADLARGE 12 } >
+<sex            OTHER>
+<realname       "a giant toad">
+<corpsename     "giant toad">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 85>
+<objvar         int petAckSfx 619>
+<objvar         int petRefuseSfx 622>
+<script         monster>
+<sfxnotice      619>
+<sfxidle        620>
+<sfxhit         621>
+<sfxwashit      622>
+<sfxdie         623>
+<strength       1d25+75>
+<intelligence   1d10+10>
+<dexterity      1d20+5>
+<hp             1d25+75>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d13+4>
+<naturalac      12>
+<sk             skill_magic_defense 1d150+250>
+<sk             skill_melee 1d200+400>
+<sk             skill_weapon_hand 1d200+400>
+<resource       food        15  3    MEAT>
+<resource       food         5  1    FISH>
+<resource       shelter    576  1    SWAMP>
+<resource       shelter    576  1    WATER>
+<resource       shelter    288  1    CAVES>
+<resource       production  12  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<643>
+# DesertOstard
+<type           NORMAL { 210 1 }>
+<frequency      100>
+<region         { DOSTARD 0 DOSTARDSMALL 0 DOSTARDMEDIUM 0 DOSTARDLARGE 0 } >
+<regionlimit    { DOSTARD 1 DOSTARDSMALL 3 DOSTARDMEDIUM 8 DOSTARDLARGE 15 } >
+<sex            OTHER>
+<realname       "a desert ostard">
+<corpsename     "ostard">
+<alignment      NEUTRAL>
+<objvar         int petCanTame 45>
+<objvar         int petAckSfx 624>
+<objvar         int petRefuseSfx 627>
+<script         monster>
+<sfxnotice      624>
+<sfxidle        625>
+<sfxhit         626>
+<sfxwashit      627>
+<sfxdie         628>
+<strength       1d77+93>
+<intelligence   1d5+5>
+<dexterity      1d20+55>
+<hp             1d29+117>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+4>
+<sk             skill_magic_defense 1d50+250>
+<sk             skill_melee 1d148+252>
+<sk             skill_weapon_hand 1d148+292>
+<resource       food        55  1    CROPS>
+<resource       food        55  1    FRUIT>
+<resource       food        55  1    GRAIN>
+<resource       food        55  1    HAY>
+<resource       shelter    576  1    DESERT>
+<resource       production  15  0    MEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<644>
+# BullFrog
+<type           NORMAL { 81 1 }>
+<frequency      100>
+<region         { BULLFROG 0 BULLFROGSMALL 0 BULLFROGMEDIUM 0 BULLFROGLARGE 0 } >
+<regionlimit    { BULLFROG 5 BULLFROGSMALL 8 BULLFROGMEDIUM 15 BULLFROGLARGE 25 } >
+<hue            { 1452 1452 1 1443 1443 1 1434 1434 1 1425 1425 1 1416 1416 1 1407 1407 1 }>
+<sex            OTHER>
+<realname       "a bull frog">
+<corpsename     "bull frog">
+<alignment      NEUTRAL>
+<objvar         int petCanTame 40>
+<objvar         int petAckSfx 614>
+<objvar         int petRefuseSfx 617>
+<script         monster>
+<sfxnotice      614>
+<sfxidle        615>
+<sfxhit         616>
+<sfxwashit      617>
+<sfxdie         618>
+<strength       1d25+45>
+<intelligence   1d10+10>
+<dexterity      1d20+5>
+<hp             1d25+45>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d2+0>
+<naturalac      3>
+<sk             skill_magic_defense 1d150+250>
+<sk             skill_melee 1d200+400>
+<sk             skill_weapon_hand 1d200+400>
+<resource       food        15  3    MEAT>
+<resource       food         5  1    FISH>
+<resource       shelter    576  1    SWAMP>
+<resource       shelter    576  1    WATER>
+<resource       shelter    288  1    CAVES>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       production   4  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<645>
+# SwampTentacle
+<type           NORMAL { 8 1 }>
+<frequency      100>
+<region         { TENTACLE 0 TENTACLESMALL 0 TENTACLEMEDIUM 0 TENTACLELARGE 0 } >
+<regionlimit    { TENTACLE 1 TENTACLESMALL 2 TENTACLEMEDIUM 5 TENTACLELARGE 8 } >
+<hue            { 61 61 1 }>
+<sex            OTHER>
+<realname       "a swamp tentacle">
+<corpsename     "swamp tentacle">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      352>
+<sfxidle        353>
+<sfxhit         354>
+<sfxwashit      355>
+<sfxdie         356>
+<strength       1d25+95>
+<intelligence   1d15+15>
+<dexterity      1d20+65>
+<hp             1d25+95>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d7+5>
+<naturalac      14>
+<sk             skill_magic_defense 1d50+150>
+<sk             skill_melee 1d150+650>
+<sk             skill_weapon_hand 1d150+650>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             random_reagent 0 0 3 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    SWAMP>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    MEAT>
+<@@@ END @@@>
+<648>
+# LavaLizard
+<type           NORMAL { 206 1 }>
+<frequency      100>
+<region         { LAVALIZARD 0 LAVALIZARDSMALL 0 LAVALIZARDMEDIUM 0 LAVALIZARDLARGE 0 } >
+<regionlimit    { LAVALIZARD 1 LAVALIZARDSMALL 3 LAVALIZARDMEDIUM 6 LAVALIZARDLARGE 10 } >
+<hue            { 1607 1607 1 1616 1616 1 1625 1625 1 1634 1634 1 1643 1643 1 1652 1652 1 }>
+<sex            OTHER>
+<realname       "a lava lizard">
+<corpsename     "lava lizard">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 88>
+<objvar         int petAckSfx 90>
+<objvar         int petRefuseSfx 93>
+<script         dragonai>
+<script         monster>
+<sfxnotice      90>
+<sfxidle        91>
+<sfxhit         92>
+<sfxwashit      93>
+<sfxdie         94>
+<strength       1d25+125>
+<intelligence   1d10+10>
+<dexterity      1d20+55>
+<hp             1d25+125>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d19+5>
+<naturalac      20>
+<sk             skill_magic_defense 1d150+550>
+<sk             skill_melee 1d200+600>
+<sk             skill_weapon_hand 1d200+600>
+<eq             random_coin_purse 0 0 1 SELFCONTAINED>
+<eq             sulfurous_ash_reagent 0 0 1d10+3 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    128  1    LAVA>
+<resource       production  12  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    LAVA>
+<@@@ END @@@>
+<649>
+# LavaSnake
+<type           NORMAL { 52 1 }>
+<frequency      100>
+<region         { LAVASNAKE 0 LAVASNAKESMALL 0 LAVASNAKEMEDIUM 0 LAVASNAKELARGE 0 } >
+<regionlimit    { LAVASNAKE 1 LAVASNAKESMALL 5 LAVASNAKEMEDIUM 10 LAVASNAKELARGE 15 } >
+<hue            { 1607 1607 1 1616 1616 1 1625 1625 1 1634 1634 1 1643 1643 1 1652 1652 1 }>
+<sex            OTHER>
+<realname       "a lava snake">
+<corpsename     "lava snake">
+<alignment      EVIL>
+<notoriety      -125>
+<script         dragonai>
+<script         monster>
+<sfxnotice      219>
+<sfxidle        220>
+<sfxhit         221>
+<sfxwashit      222>
+<sfxdie         223>
+<strength       1d13+42>
+<intelligence   1d5+5>
+<dexterity      1d10+15>
+<hp             1d8+45>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d8+0>
+<naturalac      12>
+<sk             skill_magic_defense 1d50+150>
+<sk             skill_melee 1d148+192>
+<sk             skill_weapon_hand 1d148+192>
+<eq             sulfurous_ash_reagent 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    128  1    LAVA>
+<resource       production   5  0    CARNIVOREMEAT>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    LAVA>
+<@@@ END @@@>
 <650>
 # orc War Party   Difficulty 10
 <type           NORMAL ORC_CAP>
@@ -11447,6 +12835,299 @@
 <sk             skill_weapon_hand    2d50+190>
 <naturalwc      3d2>
 <naturalac      9>
+<@@@ END @@@>
+<671>
+# StoneGargoyle
+<type           NORMAL { 4 1 }>
+<frequency      50>
+<region         { STONEGARGOYLE 0 STONEGARGOYLESMALL 0 STONEGARGOYLEMEDIUM 0 STONEGARGOYLELARGE 0 } >
+<regionlimit    { STONEGARGOYLE 1 STONEGARGOYLESMALL 2 STONEGARGOYLEMEDIUM 4 STONEGARGOYLELARGE 6 } >
+<hue            { 1401 1401 1 }>
+<sex            OTHER>
+<realname       "a stone gargoyle">
+<corpsename     "gargoyle">
+<alignment      EVIL>
+<notoriety      -125>
+<script         monster>
+<sfxnotice      372>
+<sfxidle        373>
+<sfxhit         374>
+<sfxwashit      375>
+<sfxdie         376>
+<strength       1d30+245>
+<intelligence   1d25+80>
+<dexterity      1d20+75>
+<hp             1d30+245>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+10>
+<naturalac      25>
+<sk             skill_magic_defense 1d150+850>
+<sk             skill_melee 1d200+800>
+<sk             skill_weapon_hand 1d400+600>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             random_potion 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    DESERT>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<672>
+# PredatorHellCat
+<type           NORMAL { 214 1 }>
+<frequency      50>
+<region         { HELLCATSMALL 0 HELLCATMEDIUM 0 HELLCATLARGE 0 } >
+<regionlimit    { HELLCATSMALL 1 HELLCATMEDIUM 2 HELLCATLARGE 3 } >
+<hue            { 1652 1652 1 }>
+<sex            OTHER>
+<realname       "a hell cat">
+<corpsename     "hell cat">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 95>
+<objvar         int petAckSfx 186>
+<objvar         int petRefuseSfx 189>
+<script         dragonai>
+<script         monster>
+<sfxnotice      186>
+<sfxidle        187>
+<sfxhit         188>
+<sfxwashit      189>
+<sfxdie         190>
+<strength       1d25+160>
+<intelligence   1d25+75>
+<dexterity      1d20+95>
+<hp             1d58+160>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d13+4>
+<naturalac      15>
+<sk             skill_magic_defense 1d150+750>
+<sk             skill_melee 1d150+500>
+<sk             skill_weapon_hand 1d150+500>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    CAVES>
+<resource       production  10  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SELF>
+<@@@ END @@@>
+<673>
+# Kraken
+<type           NORMAL { 8 1 }>
+<frequency      10>
+<region         { OCEAN 0 } >
+<regionlimit    { OCEAN 1 } >
+<hue            { 91 91 1 }>
+<sex            OTHER>
+<realname       "a kraken">
+<corpsename     "krakens">
+<alignment      EVIL>
+<notoriety      -125>
+<movetype       3>
+<script         monster>
+<sfxnotice      353>
+<sfxidle        354>
+<sfxhit         355>
+<sfxwashit      356>
+<sfxdie         357>
+<strength       1d25+755>
+<intelligence   1d15+25>
+<dexterity      1d20+225>
+<hp             1d25+755>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d15+18>
+<naturalac      25>
+<sk             skill_magic_defense 1d50+150>
+<sk             skill_melee 1d150+450>
+<sk             skill_weapon_hand 1d150+450>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<resource       food        15  3    MEAT>
+<resource       shelter    576  1    WATER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    SHIPS>
+<@@@ END @@@>
+<674>
+# Mummy
+<type           NORMAL { 3 1 }>
+<frequency      50>
+<region         { MUMMY 0 MUMMYSMALL 0 MUMMYMEDIUM 0 MUMMYLARGE 0 } >
+<regionlimit    { MUMMY 1 MUMMYSMALL 2 MUMMYMEDIUM 4 MUMMYLARGE 6 } >
+<hue            { 1402 1402 1 }>
+<sex            OTHER>
+<realname       "a mummy">
+<corpsename     "mummy">
+<alignment      EVIL>
+<notoriety      -125>
+<fleeval        255>
+<script         monster>
+<sfxnotice      471>
+<sfxidle        472>
+<sfxhit         473>
+<sfxwashit      474>
+<sfxdie         475>
+<strength       1d25+345>
+<intelligence   1d15+25>
+<dexterity      1d20+70>
+<hp             1d25+345>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d11+12>
+<naturalac      25>
+<sk             skill_magic_defense 1d250+150>
+<sk             skill_melee 1d150+350>
+<sk             skill_weapon_hand 1d150+350>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { random_jewel 1 0 1 } 0 0 1 SELFCONTAINED>
+<eq             random_potion 0 0 1 SELFCONTAINED>
+<resource       shelter    576  1    DESERT>
+<resource       shelter     64  1    SPOOKINESS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<675>
+# Nightmare
+<type           NORMAL { 200 1 }>
+<frequency      5>
+<region         { NIGHTMARE 0 } >
+<regionlimit    { NIGHTMARE 1 } >
+<hue            { 1109 1109 1 }>
+<sex            OTHER>
+<realname       "a nightmare">
+<corpsename     "nightmare">
+<alignment      EVIL>
+<notoriety      -125>
+<objvar         int petCanTame 100>
+<objvar         int petAckSfx 362>
+<objvar         int petRefuseSfx 365>
+<objvar         int spellCastersLevel 1d3+1>
+<script         spellai>
+<script         dragonai>
+<script         monster>
+<sfxnotice      362>
+<sfxidle        363>
+<sfxhit         364>
+<sfxwashit      365>
+<sfxdie         366>
+<strength       1d30+495>
+<intelligence   1d40+85>
+<dexterity      1d20+85>
+<hp             1d30+495>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      1d7+15>
+<naturalac      30>
+<sk             skill_evaluate 1d397+103>
+<sk             skill_magic 1d397+103>
+<sk             skill_magic_defense 1d148+852>
+<sk             skill_melee 1d25+975>
+<sk             skill_weapon_hand 1d121+804>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1 SELFCONTAINED>
+<eq             { random_first_circle 1 random_second_circle 1 random_third_circle 1 } 0 0 1 SELFCONTAINED>
+<eq             random_potion 0 0 1 SELFCONTAINED>
+<eq             sulfurous_ash_reagent 0 0 1d3+2 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    288  1    DUNGEONS>
+<resource       shelter    128  1    LAVA>
+<resource       production  25  0    CARNIVOREMEAT>
+<resource       production  10  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    GOLD>
+<@@@ END @@@>
+<676>
+# Phoenix
+<type           NORMAL { 5 1 }>
+<frequency      5>
+<region         { PHOENIX 0 } >
+<regionlimit    { PHOENIX 1 } >
+<hue            { 1652 1652 1 }>
+<sex            OTHER>
+<realname       "a phoenix">
+<corpsename     "phoenix">
+<alignment      NEUTRAL>
+<movetype       MT_FLYING>
+<objvar         int spellCastersLevel 1d2+6>
+<script         spellai>
+<script         monster>
+<sfxnotice      143>
+<sfxidle        144>
+<sfxhit         145>
+<sfxwashit      146>
+<sfxdie         147>
+<strength       1d197+503>
+<intelligence   1d197+503>
+<dexterity      1d99+201>
+<hp             1d73+565>
+<mana           INT>
+<stamina        DEX>
+<naturalwc      25>
+<naturalac      30>
+<sk             skill_evaluate 1d99+901>
+<sk             skill_magic 1d99+901>
+<sk             skill_magic_defense 1d491+859>
+<sk             skill_melee 1d100+800>
+<sk             skill_weapon_hand 1d100+900>
+<eq             filthyrich_backpack 0 0 1>
+<eq             { rich_backpack 1 filthyrich_backpack 3 } 0 0 1 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    128  1    LAVA>
+<resource       shelter    576  1    MOUNTAINS>
+<resource       production   5  0    MEAT>
+<resource       production  36  0    FEATHERS>
+<resource       desire       1 -3    DANGER>
+<resource       desire       5  1    LAVA>
+<@@@ END @@@>
+<677>
+# LavaSerpent
+<type           NORMAL { 21 1 }>
+<frequency      100>
+<region         { LAVASERPENT 0 LAVASERPENTSMALL 0 LAVASERPENTMEDIUM 0 LAVASERPENTLARGE 0 } >
+<regionlimit    { LAVASERPENT 1 LAVASERPENTSMALL 2 LAVASERPENTMEDIUM 5 LAVASERPENTLARGE 8 } >
+<hue            { 1653 1653 1 }>
+<sex            OTHER>
+<realname       "a lava serpent">
+<corpsename     "lava serpent">
+<alignment      EVIL>
+<notoriety      -125>
+<script         dragonai>
+<script         monster>
+<sfxnotice      219>
+<sfxidle        220>
+<sfxhit         221>
+<sfxwashit      222>
+<sfxdie         223>
+<strength       1d30+385>
+<intelligence   1d20+65>
+<dexterity      1d25+55>
+<hp             1d30+385>
+<mana           0>
+<stamina        DEX>
+<naturalwc      1d13+9>
+<naturalac      20>
+<sk             skill_magic_defense 1d448+252>
+<sk             skill_melee 1d50+650>
+<sk             skill_weapon_hand 1d200+600>
+<eq             { rich_backpack 3 filthyrich_backpack 1 } 0 0 1>
+<eq             bone_item 0 0 1 SELFCONTAINED>
+<eq             sulfurous_ash_reagent 0 0 3 SELFCONTAINED>
+<resource       food        15  3    MEAT>
+<resource       shelter    128  1    LAVA>
+<resource       production  20  0    CARNIVOREMEAT>
+<resource       production  15  0    LEATHER>
+<resource       desire       1 -3    DANGER>
+<resource       desire       1 -3    HOUSES>
+<resource       desire       5  1    LAVA>
 <@@@ END @@@>
 <995>
 # GM included template
