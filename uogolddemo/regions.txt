@@ -223,6 +223,7 @@ version 64207
  1755  1508  1539    21    14    40    60            0 NONE_BRITAIN_1 0 0 0 0 0 Britain Counselor's Guild
  1765  1416  1544    13    16    30    50            0 BLACKSMITH_BRITAIN_1 0 0 0 0 0 The Hammer and Anvil in Britain
  1775  1484  1544    16    16    30    90            0 MAGEGUILD_BRITAIN 0 0 0 0 0 The Sorcerer's Delight in Britain
+ 1776  1484  1544    16    16    30    89            0 MAGE_BRITAIN_2 0 0 0 0 0 The Sorcerer's Delight in Britain
  1785  1456  1512    16    16    20    40            0 INN_BRITAIN_6 0 0 0 0 0 The North Side Inn in Britain
  1786  1472  1512     8     8    20    40            0 INN_BRITAIN_6 0 0 0 0 0 The North Side Inn in Britain
  1800  1544  1760    16    16    10    30            0 TAVERN_BRITAIN_4 34 0 0 0 0 The Unicorn's Horn in Britain
