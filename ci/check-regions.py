@@ -5,13 +5,14 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Five rules hold:
-  1. Tag:    each row has a tag, unless its first word is in QUIET.
-  2. Longer: the first tag is the longest one, unless the row is in HIDDEN.
-  3. Bank:   the box lies in one resource bank of resregions.txt. The server
+Six rules hold:
+  1. Map:    the box lies on the map.
+  2. Tag:    each row has a tag, unless its first word is in QUIET.
+  3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
+  4. Bank:   the box lies in one resource bank of resregions.txt. The server
              cuts it at the border and gives each part all the creatures.
-  4. Once:   a box appears once for each tag.
-  5. Room:   a box has a free tile for each of its people.
+  5. Once:   a box appears once for each tag.
+  6. Room:   a box has a free tile for each of its people.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -28,7 +29,7 @@ LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT WEAVER ZOO""".split())
 # Rows of Origin's own, where a shorter tag comes first in Origin's table too.
 HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
 
-MAP_HEIGHT = 512  # blocks of 8 x 8 tiles
+MAP_WIDTH, MAP_HEIGHT = 6144, 4096  # tiles, in blocks of 8 x 8
 LAND_GROUP = 4 + 32 * 26
 ITEM_GROUP = 4 + 32 * 37
 IMPASSABLE, SURFACE, BRIDGE = 0x40, 0x200, 0x400
@@ -77,11 +78,11 @@ class World:
         self.tiles = (rundir / "tiledata.mul").read_bytes()
 
     def land(self, x, y):
-        block = x // 8 * MAP_HEIGHT + y // 8
+        block = x // 8 * (MAP_HEIGHT // 8) + y // 8
         return struct.unpack_from("<Hb", self.map, 196 * block + 4 + 3 * (y % 8 * 8 + x % 8))
 
     def items(self, x, y):
-        block = x // 8 * MAP_HEIGHT + y // 8
+        block = x // 8 * (MAP_HEIGHT // 8) + y // 8
         start, size, _ = struct.unpack_from("<iiI", self.index, 12 * block)
         if start < 0:
             return
@@ -97,7 +98,8 @@ class World:
         solid, floors = [], []
         tile, _ = self.land(x, y)
         if tile not in NOTHING:
-            a, b, c, d = (self.land(x + dx, y + dy)[1] for dx, dy in ((0, 0), (1, 1), (0, 1), (1, 0)))
+            east, south = min(x + 1, MAP_WIDTH - 1), min(y + 1, MAP_HEIGHT - 1)
+            a, b, c, d = (self.land(*at)[1] for at in ((x, y), (east, south), (x, south), (east, y)))
             level = (a + b) // 2 if abs(a - b) <= abs(c - d) else (c + d) // 2
             solid.append((min(a, b, c, d), level))
             flags = struct.unpack_from("<I", self.tiles, tile // 32 * LAND_GROUP + 4 + tile % 32 * 26)[0]
@@ -151,6 +153,10 @@ def check(rundir):
     seen = {}
     for number, box, name in read_rows(rundir / "uogolddemo/regions.txt"):
         row = f"row {number} {name}"
+        x, y, width, height = box[:4]
+        if x < 0 or y < 0 or x + width > MAP_WIDTH or y + height > MAP_HEIGHT:
+            yield f"{row}: the box leaves the map"
+            continue
         fit = [tag for tag in tags if begins(tag, name.upper())]
         if not fit:
             if name.upper().split("_")[0] not in QUIET:
