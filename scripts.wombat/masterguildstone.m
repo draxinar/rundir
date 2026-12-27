@@ -50,7 +50,7 @@ trigger creation {
 trigger objectloaded {
 	int Q5T8 = numInList(guilds);
 	for (int i = 0x00; i < Q5T8; i = i) {
-		if (numInList(oprlist(guilds, i)) < 0x04) {
+		if ((numInList(oprlist(guilds, i)) < 0x04) || (oprlist(guilds[i], 0x00) == NULL())) {
 			removeItem(guilds, i);
 			Q5T8--;
 		} else {

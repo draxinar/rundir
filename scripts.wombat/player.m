@@ -254,6 +254,7 @@ trigger textentry(0x21) {
 }
 
 trigger online {
+	Q4TI(this);
 	if (isDead(this)) {
 		shortCallback(this, 0x14, 0x8C);
 	}

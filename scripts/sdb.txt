@@ -9077,3 +9077,228 @@ numInContainer
 "Emptying the trashcan!"
 "3703"
 "a trash barrel"
+"There is already a guild with that name on this shard."
+open
+id
+page
+members
+names
+titles
+lords
+candidates
+candidateNames
+accepted
+others
+otherNames
+challenged
+challengers
+guildmaster
+chosen
+mover
+charter
+website
+indexOf
+things
+thing
+report
+news
+registry
+abbreviation
+request
+what
+wish
+tell
+kind
+all
+update
+belongs
+title
+enemies
+stone
+updateAll
+lordOf
+self
+lord
+at
+elect
+best
+votes
+seen
+most
+winner
+" leads the guild now."
+join
+nobody
+"You are now a member of "
+strike
+settle
+forgetGone
+learn
+old
+"The guild "
+" is now called "
+nameOf
+tellOfWar
+"Your guild is now at war with "
+may
+line
+layout
+texts
+"{ text "
+" 0 "
+" }"
+option
+"{ button 40 "
+" 2117 2118 1 0 "
+show
+bottom
+frame
+"{ resizepic 0 0 5170 620 "
+window
+"{ button 420 "
+" 247 248 1 0 1 }"
+"{ button 490 "
+" 241 242 1 0 0 }"
+choose
+nothing
+rows
+row
+"{ radio 40 "
+" 208 209 0 "
+"Next page"
+"Previous page"
+picked
+closeId
+pick
+look
+ask
+question
+" characters max):"
+takes
+strlen
+" is too long."
+" is disallowed."
+rosterRows
+warRows
+"We have declared war on "
+"We are at war with "
+" has declared war on us"
+enemyRows
+mainMenu
+"Recruit someone into the guild."
+"View the current roster."
+"View the guild's charter."
+"Declare your fealty. You are currently loyal to: "
+"Guild abbreviation always displayed to unguilded people."
+"Turn off showing your guild's abbreviation in your name to unguilded people."
+"Turn on showing your guild's abbreviation in your name to unguilded people."
+"Resign from the guild."
+"View list of candidates who have been sponsored to the guild."
+"View list of guilds you are at war with."
+"Access guildmaster functions."
+soon
+" CURRENTLY NOT AVAILABLE."
+masterMenu
+"Standard"
+"Order"
+"Chaos"
+"GUILDMASTER FUNCTIONS"
+"Set the guild name."
+"Set the guild's abbreviation."
+"Change the type of guild. Current guild type: "
+"Set the guild's charter."
+"Dismiss a member."
+"Declare war."
+"Declare peace."
+"Accept a candidate seeking membership."
+"Refuse a candidate seeking membership."
+"Set the guildmaster's title."
+"Grant a title to another member."
+"Move this guildstone."
+"Return to the main menu."
+charterWindow
+"No charter has been defined."
+"GUILD CHARTER"
+"Visit the guild website:"
+"http://"
+typeMenu
+order
+"Order guild"
+chaos
+"Chaos guild"
+" (Ineligible)"
+"Please select the type of guild you would like to change to"
+"Standard guild"
+"Roster"
+"Declare your fealty"
+"Candidates"
+"There are currently no candidates for membership."
+"WARFARE STATUS"
+"There are no current wars."
+"Whom do you wish to dismiss?"
+"Select the guild you wish to declare war on."
+"There are no other guilds."
+"Select the guild you wish to declare peace with."
+"Grant a title to a guild member."
+leaveHouse
+home
+takeMover
+giveMover
+"a guildstone teleporter"
+"guildmover"
+"Use the teleporting object placed in your backpack to move this guildstone."
+objection
+"You may only recruit players into the guild."
+"Only the living may be recruited."
+"They are already a guildmember!"
+"They have already been accepted for membership, and merely need to use the Guildstone to gain full membership."
+"They are already a candidate."
+"You can only recruit candidates who are not already in a guild."
+"That person does not meet the requirements of this guild."
+"There are already a dozen candidates awaiting a decision. You cannot submit a candidate at this time."
+"Guildmaster"
+"www.ultimaonline.com"
+"Your guildmaster is in the process of moving your stone"
+"You are not a member of this guild! To join, ask a current member to invite you into the guild."
+"If you wish to join this guild, you must first resign from your current one."
+"You do not meet the requirements of this guild."
+"You are the first member of this guild."
+"Target the player whom you wish to recruit into the guild."
+"Members of virtue guilds must always display their affiliation."
+none
+"You cannot change the name of this guild that frequently!"
+"Enter new guild name"
+"You cannot change the abbreviation for this guild that frequently!"
+"Enter new guild abbreviation"
+"Enter the new guild charter"
+"Enter new guildmaster title"
+"You can only teleport a guildstone once a week."
+"You are now loyal only to yourself."
+"You have already declared war against that guild."
+"warDeclared"
+"Your guild has declared war on "
+"peaceDeclared"
+"Your guild has declared peace with "
+"You have been accepted into "
+". Use its guildstone to become a member."
+"Enter the new title for this guild member or 'none' to remove a title"
+"Your guild is already of that type."
+"You don't meet the requirements to change to that type of guild."
+"abbreviation"
+"charter"
+"Enter the new website for the guild"
+"website"
+"title"
+" has been sponsored for membership."
+"You have been sponsored for membership in "
+"There is already a guild with that abbreviation on this shard."
+" has been disbanded."
+" has declared war on your guild."
+" has declared peace with your guild."
+"moveHere"
+"This teleporting object cannot determine what guildstone to teleport"
+"You are not the guildmaster."
+moved
+"moverGone"
+fits
+"Invalid location. Guildstones may only be placed in a house that you own and which has no other guildstones in it."

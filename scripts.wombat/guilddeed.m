@@ -53,12 +53,7 @@ trigger textentry(0x1B) {
 }
 
 trigger message("cannotChangeName") {
-	list Q4E0;
-	copyList(Q4E0, args);
-	string Q58D;
-	string Q5C2 = Q4E0[0x01];
-	Q58D = "There is already a guild named " + Q5C2 + " on this shard.";
-	barkTo(Q4QV, Q4QV, Q58D);
+	barkTo(Q4QV, Q4QV, "There is already a guild with that name on this shard.");
 	return(0x01);
 }
 
