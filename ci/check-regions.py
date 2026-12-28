@@ -24,7 +24,7 @@ from pathlib import Path
 
 # Rows for rules of the land, for places alone, and for further rooms of a shop.
 QUIET = set("""BRITANNIA COOK COUNCIL DUNGEONS HOUSING ISLAND JUSTICE KHALDUN
-LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT WEAVER ZOO""".split())
+LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT TOWN WEAVER ZOO""".split())
 
 # Rows of Origin's own, where a shorter tag comes first in Origin's table too.
 HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}

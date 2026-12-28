@@ -1190,7 +1190,8 @@ version 64207
  8506  1014   819     4     4  -127   127            0 LICH_2 0 0 0 0 0
  8507  2431  1081    22    39  -127   127            0 LICH_3 0 0 0 0 0
  8508  4535  1296    23    40  -127   127            0 LICH_4 0 0 0 0 0
- 8510  3590  2460   170   251    -5   100            0 CITY_OCLLO 17 0 0 0 0 Ocllo
+ 8510  3590  2460   117   225    -5   100            0 CITY_OCLLO 17 0 0 0 0 Ocllo
+ 8511  3695  2558    65   153    -5   100            0 TOWN_Ocllo 17 0 0 0 0 Ocllo
  8600  5383  1794   244   247  -127   127            0 DUNGN_COVETOUS 26 0 0 0 0 Covetous
  8601  5447  1852    50    50  -127   127            0 HARPYMEDIUM_DUNGN_COVETOUS 0 0 0 0 0
  8602  5428  1880    50    50  -127   127            0 HEADLESSSMALL_DUNGN_COVETOUS 0 0 0 0 0
