@@ -2008,7 +2008,7 @@ version 64207
  9453  2952  3568    96    64  -127   127            0 RATMENCAMP_S47 0 0 0 0 0
  9454  4528  3104   232   424  -127   127            0 ORCSMALL_S49 0 0 0 0 0
  9455  4440  3088    38    36  -127   127            0 ORC_S50 0 0 0 0 0
- 9456  4432  1352   104   128  -127   127            0 TIMBERWOLFLARGE_S52 0 0 0 0 0
+ 9456  4432  1352    47   128  -127   127            0 TIMBERWOLFLARGE_S52 0 0 0 0 0
  9457  1140  2234    12    10    15    25            0 MAZEPUZZLE 0 0 0 0 0 Relvinian's puzzle in the hedge maze
  9458  5640  1300    60    60  -127   127            0 ORCCAPSMALL_DUNGN_FIRE 0 0 0 0 0
  9459   956   696    67   136  -127    -1            0 SKELETONSMALL_S03 0 0 0 0 0
