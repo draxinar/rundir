@@ -273,7 +273,7 @@ version 64207
  2135  1407  1587    13    25    30    49            0 LIBRARY_BRITAIN_1 0 0 0 0 0 Britain Public Library
  2136  1407  1592    13    20    50    60            0 LIBRARY_BRITAIN_1 0 0 0 0 0 Britain Public Library
  2150  1412  1744    12    16    10    30            0 SHIPWRIGHT_BRITAIN 0 0 0 0 0 The Oaken Oar in Britain
- 2160  1415  1575    17     9    30    50            0 MINERSGUILD_BRITAIN 0 0 0 0 0 The Miners' Guild in Britain
+ 2160  1415  1575    17     9    30    49            0 MINERSGUILD_BRITAIN 0 0 0 0 0 The Miners' Guild in Britain
  2170  1591  1511    26    10    40    50            0 NOBLE_BRITAIN_1 0 0 0 0 0 a home in Britain
  2171  1599  1521    10     8    40    50            0 NOBLE_BRITAIN_1 0 0 0 0 0 a home in Britain
  2172  1615  1559    10    10    20    60            0 NOBLE_BRITAIN_1 0 0 0 0 0 a home in Britain
@@ -462,7 +462,7 @@ version 64207
  3587  2024  2806    16     7  -127   127            0 INN_TRINSIC_2 0 0 0 0 0 The Rusty Anchor in Trinsic
  3605  1923  2786    12    22  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
  3606  1935  2786     7    14  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
- 3620  1838  2672    24    16     0    39            0 TINKERGUILD_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
+ 3620  1838  2672    24    16     0    19            0 TINKERGUILD_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
  3621  1838  2672    24    16     0    39            0 TINKER_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
  3630  1884  2645    24    14  -127   127            0 ARMORER_TRINSIC 0 0 0 0 0 Shining Path Armory in Trinsic
  3640  1836  2700    16    20  -127   127            0 MAGE_TRINSIC 0 0 0 0 0 Encyclopedia Magicka in Trinsic
@@ -478,11 +478,11 @@ version 64207
  3677  1803  2799    16    18  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3678  1932  2674    36    42     0    49            0 PALADIN_TRINSIC_2 0 0 0 0 0 Barracks in Trinsic
  3685  1932  2743    12    10  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
- 3686  1935  2735     8     8  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
- 3687  1932  2722    12    13  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
- 3688  1932  2722    12    13  -127   127            0 FIGHTER_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
+ 3686  1935  2735     8     8     0    29            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
+ 3687  1932  2722    12    13     0    29            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
+ 3688  1932  2722    12    13     0    29            0 FIGHTER_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
  3705  1928  2768    12     8  -127   127            0 WEAPONRY_TRINSIC 0 0 0 0 0 Honorable Arms in Trinsic
- 3715  1934  2758    16    10  -127   127            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
+ 3715  1934  2758    16    10     0    29            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3716  1934  2758    16    10     0    29            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3717  2016  2744    23     7    30    49            0 WEAPONTRAINER_TRINSIC 0 0 0 0 0 Trinsic Training Hall
  3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
@@ -495,8 +495,8 @@ version 64207
  3780  1809  2819     9    19     0    19            0 BANK_TRINSIC_2 0 0 0 0 0 Bank of Britannia in Trinsic
  3790  1976  2829     9    16    15    34            0 WEAVER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
  3800  1986  2838     5     7    15    34            0 CLOTHIER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
- 3810  2020  2832    16    24     0    49            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
- 3811  2020  2856    12    14  -127   127            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
+ 3810  2020  2832    16    24     0    19            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
+ 3811  2020  2856    12    14     0    19            0 FISHERGUILD_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3812  2020  2832    16    24     0    49            0 FISHER_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3813  2020  2856    12    14  -127   127            0 FISHER_TRINSIC 0 0 0 0 0 Sons of the Sea in Trinsic
  3825  1985  2858    12    18    20    39            0 TANNER_TRINSIC 0 0 0 0 0 Trinsic Fine Skins
@@ -918,7 +918,7 @@ version 64207
  7100  4432  1160    16     8  -127   127            0 ARMORER_MOONGLOW 0 0 0 0 0 Second Defense Armory in Moonglow
  7110  4436  1152     8     8  -127   127            0 BLACKSMITH_MOONGLOW 0 0 0 0 0 Second Defense Armory in Moonglow
  7120  4462  1152     6    16     0    19            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
- 7121  4468  1156     8    19  -127   127            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
+ 7121  4468  1156     8    19     0    19            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7135  4476  1152     4    14     0    19            0 TINKERGUILD_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7136  4476  1152     4    14     0    19            0 TINKER_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7145  4278   915    54    19     0   127            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
