@@ -483,7 +483,7 @@ version 64207
  3688  1932  2722    12    13  -127   127            0 FIGHTER_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
  3705  1928  2768    12     8  -127   127            0 WEAPONRY_TRINSIC 0 0 0 0 0 Honorable Arms in Trinsic
  3715  1934  2758    16    10  -127   127            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
- 3716  1934  2758    16    10  -127   127            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
+ 3716  1934  2758    16    10     0    29            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3717  2016  2744    23     7    30    49            0 WEAPONTRAINER_TRINSIC 0 0 0 0 0 Trinsic Training Hall
  3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3726  1995  2724    16     4  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
