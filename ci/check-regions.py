@@ -5,7 +5,7 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Six rules hold:
+Seven rules hold:
   1. Map:    the box lies on the map.
   2. Tag:    each row has a tag, unless its first word is in QUIET.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
@@ -13,6 +13,7 @@ Six rules hold:
              cuts it at the border and gives each part all the creatures.
   5. Once:   a box appears once for each tag.
   6. Room:   a box has a free tile for each of its people.
+  7. Words:  the last column, which players read on a rune, is no number.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -55,10 +56,10 @@ def read_templates(path):
 
 
 def read_rows(path):
-    """Yield each row as its number, box (x, y, width, height, lowest, highest) and name."""
+    """Yield each row as its number, box (x, y, width, height, lowest, highest), name and last column."""
     for line in path.read_text(encoding="latin-1").splitlines()[1:]:
         fields = line.split()
-        yield int(fields[0]), tuple(map(int, fields[1:7])), fields[8]
+        yield int(fields[0]), tuple(map(int, fields[1:7])), fields[8], " ".join(fields[14:])
 
 
 def read_banks(path):
@@ -151,8 +152,10 @@ def check(rundir):
     banks = read_banks(rundir / "uogolddemo/resregions.txt")
     world = World(rundir)
     seen = {}
-    for number, box, name in read_rows(rundir / "uogolddemo/regions.txt"):
+    for number, box, name, words in read_rows(rundir / "uogolddemo/regions.txt"):
         row = f"row {number} {name}"
+        if words.isdigit():
+            yield f"{row}: the name for players is {words}"
         x, y, width, height = box[:4]
         if x < 0 or y < 0 or x + width > MAP_WIDTH or y + height > MAP_HEIGHT:
             yield f"{row}: the box leaves the map"
