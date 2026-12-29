@@ -811,7 +811,7 @@ version 64207
  6210  3048  3384    15    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6211  3048  3384    15    24    15    37            0 FIGHTER_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
- 6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Island Stables in Serpents Hold
+ 6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_1 0 0 0 0 0 Island Stables in Serpents Hold
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
  6245  2872  3496    16    16  -127   127            0 CLOTHIER_SERPHOLD 0 0 0 0 0 Silver Serpent Tailors in Serpents Hold
  6250  2765  3434   103   128  -127   127            0 ZOO_JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
