@@ -71,6 +71,10 @@ trigger objaccess(0x08) {
 	return(!refuses(usedon, user));
 }
 
+trigger give {
+	return(!refuses(this, giver));
+}
+
 trigger message("mayReach") {
 	obj it = args[0x00];
 	obj visitor = args[0x01];
