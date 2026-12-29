@@ -9338,3 +9338,4 @@ kinds
 isKept
 "You cannot cast this on a locked down item."
 "You cannot steal a locked down item."
+isNamedBy

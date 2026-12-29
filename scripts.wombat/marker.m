@@ -1,4 +1,4 @@
-inherits globals;
+inherits multistuff;
 
 function string Q42N(loc Q4D0, loc Q5K4) {
 	string desc;
@@ -42,7 +42,21 @@ function void Q430(obj Q4XN, obj user) {
 	return();
 }
 
+function int isNamedBy(obj user) {
+	obj top = getTopmostContainer(this);
+	if ((top != NULL()) && isMobile(top)) {
+		return(top == user);
+	}
+	if (isLockedDown(this)) {
+		return(Q4X6(multiAround(getLocation(this)), user));
+	}
+	return(getDistanceInTiles(getLocation(this), getLocation(user)) < 0x03);
+}
+
 trigger textentry(0x15) {
+	if (!isNamedBy(sender)) {
+		return(0x00);
+	}
 	if (!hasObjVar(this, "markLoc")) {
 		systemMessage(sender, "That rune is not yet marked.");
 		return(0x00);
@@ -59,6 +73,10 @@ trigger textentry(0x15) {
 }
 
 trigger use {
+	if (!isNamedBy(user)) {
+		systemMessage(user, "That is locked down.");
+		return(0x00);
+	}
 	Q430(this, user);
 	return(0x00);
 }
