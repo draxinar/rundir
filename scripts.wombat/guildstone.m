@@ -214,11 +214,20 @@ function void settle() {
 	return();
 }
 
+function void refuse(int i) {
+	removeItem(candidates, i);
+	removeItem(candidateNames, i);
+	return();
+}
+
 function void forgetGone() {
 	obj nobody = NULL();
 	int count = numInList(members);
 	while (indexOf(members, nobody) >= 0x00) {
 		strike(nobody);
+	}
+	while (indexOf(candidates, nobody) >= 0x00) {
+		refuse(indexOf(candidates, nobody));
 	}
 	while (isInList(challenged, nobody)) {
 		removeSpecificItem(challenged, nobody);
@@ -886,8 +895,7 @@ trigger genericgump(0x0B) {
 		return(0x00);
 	}
 	obj player = candidates[i];
-	removeItem(candidates, i);
-	removeItem(candidateNames, i);
+	refuse(i);
 	appendToList(accepted, player);
 	string name = getObjVar(this, "guildName");
 	systemMessage(player, "You have been accepted into " + name + ". Use its guildstone to become a member.");
@@ -900,8 +908,7 @@ trigger genericgump(0x0C) {
 	if (i < 0x00) {
 		return(0x00);
 	}
-	removeItem(candidates, i);
-	removeItem(candidateNames, i);
+	refuse(i);
 	open(user, 0x02, 0x00);
 	return(0x00);
 }

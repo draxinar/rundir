@@ -9303,3 +9303,4 @@ moved
 fits
 "Invalid location. Guildstones may only be placed in a house that you own and which has no other guildstones in it."
 "zoo_moonglow"
+refuse
