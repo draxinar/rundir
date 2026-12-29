@@ -5,7 +5,7 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Ten rules hold:
+Eleven rules hold:
   1. Map:    the box lies on the map.
   2. Tag:    each row has a tag, unless QUIET has the start of its name.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
@@ -20,6 +20,8 @@ Ten rules hold:
              of the Lost Lands is silent, for much of its boxes is land.
  10. Kept:   the number is new, and no side of the box is below 0. The server
              drops any other row. A name of 40 letters runs into its box.
+ 11. Dead:   a monster has a production. The server waits 17 minutes until it
+             makes a dead one again. One that produces nothing is soon back.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -37,6 +39,9 @@ LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT TOWN WEAVER ZOO_MOONGLOW""".spl
 # Rows of Origin's own, where a shorter tag comes first in Origin's table too.
 HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
 
+# Monsters of Origin's own that produce nothing: the ghosts.
+IDLE = {530}
+
 MUSIC = {"DUNGN": 26, "JUNGLE": 29, "OCEAN": 32, "SWAMP": 33, "TAVERN": 34}
 
 MAP_WIDTH, MAP_HEIGHT = 6144, 4096  # tiles, in blocks of 8 x 8
@@ -48,10 +53,16 @@ HEAD = 16  # the height of a person
 
 
 def read_templates(path):
-    """Return for each tag, in the server's order, its templates as {number: (limit, human)}."""
-    tags = {}
+    """Yield the number and the lines of each template."""
     text = path.read_text(encoding="latin-1")
     for number, body in re.findall(r"^<(\d+)>\n(.*?)^<@@@ END @@@>", text, re.M | re.S):
+        yield int(number), body
+
+
+def read_tags(templates):
+    """Return for each tag, in the server's order, its templates as {number: (limit, human)}."""
+    tags = {}
+    for number, body in templates:
         region = re.search(r"^<region\s+([^>]*)>", body, re.M)
         if not region:
             continue
@@ -60,7 +71,7 @@ def read_templates(path):
         limits = dict(zip(words[::2], map(int, words[1::2])))
         human = re.search(r"^<type\s+\w+\s+40[01]\b", body, re.M) is not None
         for tag in re.findall(r"[^\s{}]+", region[1].upper())[::2]:
-            tags.setdefault(tag, {})[int(number)] = max(limits.get(tag, 1), 1), human
+            tags.setdefault(tag, {})[number] = max(limits.get(tag, 1), 1), human
     return tags
 
 
@@ -177,12 +188,22 @@ def check_zoo(rows):
             yield f"row {row.number} {row.name}: the box reaches out of the boxes ZOO_MOONGLOW"
 
 
+def check_monsters(templates):
+    """Yield a line for each monster that a box can have and that produces nothing."""
+    for number, body in templates:
+        if (number not in IDLE and re.search(r"^<region\s", body, re.M) and re.search(r"^<script\s+monster>", body, re.M) and
+                not re.search(r"^<resource\s+production\s", body, re.M)):
+            yield f"template {number}: the monster has no production, and is soon back when it dies"
+
+
 def check(rundir):
     """Yield a line for each broken rule."""
-    tags = read_templates(rundir / "bank/templatestable.dat")
+    templates = list(read_templates(rundir / "bank/templatestable.dat"))
+    tags = read_tags(templates)
     banks = read_banks(rundir / "uogolddemo/resregions.txt")
     world = World(rundir)
     rows = list(read_rows(rundir / "uogolddemo/regions.txt"))
+    yield from check_monsters(templates)
     yield from check_zoo(rows)
     seen, numbers = {}, set()
     for number, box, name, music, words in rows:
