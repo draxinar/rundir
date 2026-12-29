@@ -741,6 +741,9 @@ trigger callback(0x43) {
 }
 
 trigger targetloc {
+	if (!Q4BD(this, user)) {
+		return(0x01);
+	}
 	if (!isInMap(place)) {
 		return(0x00);
 	}
@@ -755,6 +758,9 @@ trigger targetloc {
 }
 
 trigger targetobj {
+	if (!Q4BD(this, user)) {
+		return(0x01);
+	}
 	if (usedon == NULL()) {
 		removeObjVar(this, "petAttack");
 		removeObjVar(this, "petGuard");
