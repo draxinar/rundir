@@ -117,7 +117,8 @@ trigger message("requestChangeName") {
 		return(0x01);
 	}
 	Q55K = oprlist(guilds[Q4Y2], 0x02);
-	list Q5CZ = sender, Q5CU, Q55K;
+	int type = oprlist(guilds[Q4Y2], 0x03);
+	list Q5CZ = sender, Q5CU, Q55K, type;
 	removeItem(guilds, Q4Y2);
 	appendToList(guilds, Q5CZ);
 	Q66E(Q5CZ);
@@ -154,13 +155,14 @@ trigger message("requestChangeAbbr") {
 			Q4Y2 = i;
 		}
 		Q55K = oprlist(guilds[i], 0x02);
-		if (Q55K == Q5CH) {
+		if ((Q55K == Q5CH) && (Q5CH != "none")) {
 			multimessage(sender, "cannotChangeAbbr", Q663);
 			return(0x01);
 		}
 	}
 	Q55K = oprlist(guilds[Q4Y2], 0x01);
-	list Q5CZ = sender, Q55K, Q5CH, 0x00;
+	int type = oprlist(guilds[Q4Y2], 0x03);
+	list Q5CZ = sender, Q55K, Q5CH, type;
 	removeItem(guilds, Q4Y2);
 	appendToList(guilds, Q5CZ);
 	Q66E(Q5CZ);
