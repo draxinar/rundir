@@ -135,7 +135,6 @@ function void Q5QR() {
 }
 
 trigger typeselected(0x05) {
-	Q5C5 = objtype;
 	switch(objtype) {
 	case 0x0B5E
 	case 0x0A2A
@@ -165,6 +164,7 @@ trigger typeselected(0x05) {
 		return(0x00);
 		break;
 	}
+	Q5C5 = objtype;
 	if (Q697 + 0x01 > Q694) {
 		barkTo(Q62B, Q62D, "Not enough wood to make that.");
 		Q5QQ();
@@ -178,7 +178,6 @@ trigger typeselected(0x05) {
 }
 
 trigger typeselected(0x06) {
-	Q5C5 = objtype;
 	switch(objtype) {
 	case 0x0B34
 	case 0x0B4A
@@ -199,6 +198,7 @@ trigger typeselected(0x06) {
 		return(0x00);
 		break;
 	}
+	Q5C5 = objtype;
 	if (Q697 + 0x01 > Q694) {
 		barkTo(Q62B, Q62D, "Not enough wood to make that.");
 		Q5QS();
@@ -212,7 +212,6 @@ trigger typeselected(0x06) {
 }
 
 trigger typeselected(0x07) {
-	Q5C5 = objtype;
 	switch(objtype) {
 	case 0x1B7A
 	case 0x0E7D
@@ -244,6 +243,7 @@ trigger typeselected(0x07) {
 		return(0x00);
 		break;
 	}
+	Q5C5 = objtype;
 	if (Q697 + 0x01 > Q694) {
 		barkTo(Q62B, Q62D, "Not enough wood to make that.");
 		Q5QR();
