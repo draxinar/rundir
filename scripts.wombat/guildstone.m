@@ -2,6 +2,8 @@ inherits guildbase;
 
 forward void open(obj user, int id, int page);
 
+forward void takeMover();
+
 member list members;
 
 member list names;
@@ -218,6 +220,7 @@ function void elect() {
 	}
 	guildmaster = members[best];
 	string name = names[best];
+	takeMover();
 	tell("guildMessage", name + " leads the guild now.");
 	return();
 }
@@ -752,15 +755,10 @@ trigger decay {
 }
 
 trigger use {
-	if (mover != NULL()) {
-		if (user == guildmaster) {
-			giveMover(user);
-		} else {
+	if (isInList(members, user)) {
+		if (isValid(mover) && (user != guildmaster)) {
 			systemMessage(user, "Your guildmaster is in the process of moving your stone");
 		}
-		return(0x00);
-	}
-	if (isInList(members, user)) {
 		open(user, 0x01, 0x00);
 		return(0x00);
 	}
@@ -1195,7 +1193,7 @@ trigger message("moveHere") {
 	leaveHouse();
 	Q58I(house, this);
 	setObjVar(this, "myHome", house);
-	int moved = teleport(this, getLocation(user));
+	teleport(this, getLocation(user));
 	callback(this, 0x00093A80, 0x03);
 	takeMover();
 	return(0x00);
