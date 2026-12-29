@@ -159,14 +159,14 @@ trigger targetobj {
 		return(0x01);
 	}
 	if (action == 0x02) {
-		if (hasScript(usedon, "lockdown")) {
+		if (hasObjVar(usedon, "securedBy")) {
 			detachScript(usedon, "lockdown");
-			bark(usedon, "(no longer locked down)");
+			removeObjVar(usedon, "securedBy");
+			bark(usedon, "(no longer secure)");
 		} else {
-			if (hasObjVar(usedon, "securedBy")) {
+			if (hasScript(usedon, "lockdown")) {
 				detachScript(usedon, "lockdown");
-				removeObjVar(usedon, "securedBy");
-				bark(usedon, "(no longer secure)");
+				bark(usedon, "(no longer locked down)");
 			} else {
 				systemMessage(speaker, "This isn't locked down...");
 			}
@@ -174,7 +174,7 @@ trigger targetobj {
 		return(0x01);
 	}
 	if (action == 0x03) {
-		if (hasObjVar(usedon, "securedBy")) {
+		if (hasObjVar(usedon, "securedBy") && hasScript(usedon, "lockdown")) {
 			systemMessage(speaker, "This is already secure!");
 			return(0x01);
 		}
@@ -189,7 +189,6 @@ trigger targetobj {
 	}
 	if (action == 0x04) {
 		if (hasObjVar(usedon, "securedBy")) {
-			detachScript(usedon, "lockdown");
 			removeObjVar(usedon, "securedBy");
 			bark(usedon, "(no longer secure)");
 		} else {

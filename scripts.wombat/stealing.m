@@ -19,6 +19,17 @@ function int Q4ZF(obj item) {
 	return(0x00);
 }
 
+function int isInSecure(obj item) {
+	obj box = containedBy(item);
+	while (box != NULL()) {
+		if (isLockedDown(box) && hasObjVar(box, "securedBy")) {
+			return(0x01);
+		}
+		box = containedBy(box);
+	}
+	return(0x00);
+}
+
 trigger message("useSkill") {
 	callback(this, 0x0A, 0x4D);
 	int Q477;
@@ -105,6 +116,10 @@ trigger oortargetobj {
 	if (owner == NULL()) {
 		if (isLockedDown(usedon)) {
 			systemMessage(this, "You cannot steal a locked down item.");
+			return(0x00);
+		}
+		if (isInSecure(usedon)) {
+			systemMessage(this, "You cannot steal from a secure container.");
 			return(0x00);
 		}
 	}

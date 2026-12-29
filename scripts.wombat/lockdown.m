@@ -1,5 +1,24 @@
 inherits housestuff;
 
+function int isSecureFrom(obj it, obj user) {
+	while (it != NULL()) {
+		if (hasObjVar(it, "securedBy")) {
+			obj house = multiAround(getLocation(it));
+			return((house != NULL()) && !Q4X6(house, user) && !isEditing(user));
+		}
+		it = containedBy(it);
+	}
+	return(0x00);
+}
+
+function int refuses(obj it, obj user) {
+	if (isSecureFrom(it, user)) {
+		systemMessage(user, "That is secure.");
+		return(0x01);
+	}
+	return(0x00);
+}
+
 function int isHeld() {
 	obj top = getTopmostContainer(this);
 	if ((top != NULL()) && isMobile(top)) {
@@ -30,7 +49,10 @@ function int isKept(obj user) {
 }
 
 trigger use {
-	return(!isKept(user));
+	if (isKept(user)) {
+		return(0x00);
+	}
+	return(!refuses(this, user));
 }
 
 trigger targetobj {
@@ -39,6 +61,14 @@ trigger targetobj {
 
 trigger targetloc {
 	return(!isKept(user));
+}
+
+trigger objaccess(0x04) {
+	return(!refuses(usedon, user));
+}
+
+trigger objaccess(0x08) {
+	return(!refuses(usedon, user));
 }
 
 trigger wasgotten {

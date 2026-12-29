@@ -9339,3 +9339,10 @@ isKept
 "You cannot cast this on a locked down item."
 "You cannot steal a locked down item."
 isNamedBy
+isSecureFrom
+refuses
+"That is secure."
+"You cannot cast this on a secure item."
+isInSecure
+box
+"You cannot steal from a secure container."
