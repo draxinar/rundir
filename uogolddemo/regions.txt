@@ -488,7 +488,7 @@ version 64207
  3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3726  1995  2724    16     4  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3740  1844  2786    18    14  -127   127            0 PROVISIONER_TRINSIC 0 0 0 0 0 Britannia Provisions in Trinsic
- 3741  1847  2821    11    15    10    29            0 PROVISIONER_TRINSIC_2 0 0 0 0 0 Red's Curious Goods in Trinsic
+ 3741  1847  2821    11    15    10    26            0 PROVISIONER_TRINSIC_2 0 0 0 0 0 Red's Curious Goods in Trinsic
  3750  1877  2803    14    10    10    19            0 BAKER_TRINSIC 0 0 0 0 0 Baked Delights in Trinsic
  3760  1891  2802    15    12     0    19            0 JEWELER_TRINSIC 0 0 0 0 0 Pearl of Trinsic
  3770  1907  2803    16    10  -127   127            0 HEALER_TRINSIC_1 0 0 0 0 0 Trinsic Healer
