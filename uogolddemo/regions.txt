@@ -135,7 +135,7 @@ version 64207
  1020  2457   397    40     8  -127   127            0 INN_MINOC 0 0 0 0 0 The Barnacle in Minoc
  1021  2465   405     8     8  -127   127            0 INN_MINOC 0 0 0 0 0 The Barnacle in Minoc
  1022  2481   405     8     8  -127   127            0 INN_MINOC 0 0 0 0 0 The Barnacle in Minoc
- 1023  2457   397    40     8    15    34            0 TAVERN_MINOC 0 0 0 0 0 The Barnacle in Minoc
+ 1023  2457   397    40     8    15    34            0 TAVERN_MINOC 34 0 0 0 0 The Barnacle in Minoc
  1040  2516   372    24     8  -127   127            0 STABLES_MINOC 0 0 0 0 0 Minoc Stables
  1050  2432   409    16     8  -127   127            0 BUTCHER_MINOC 0 0 0 0 0 The Slaughtered Cow in Minoc
  1051  2432   400     9     9  -127   127            0 BUTCHER_MINOC 0 0 0 0 0 The Slaughtered Cow in Minoc
