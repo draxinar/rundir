@@ -32,11 +32,11 @@ trigger targetobj {
 }
 
 trigger targetloc {
-	setObjVar(this, "thrower", user);
 	if (!canSeeLoc(user, place)) {
 		systemMessage(user, "Target can not be seen.");
 		return(0x00);
 	}
+	setObjVar(this, "thrower", user);
 	setInvisible(user, 0x00);
 	int Q5Z4 = putObjContainer(this, user);
 	doMissile_Mob2Loc(user, place, 0x0F0D, 0x07, 0x00, 0x00);
