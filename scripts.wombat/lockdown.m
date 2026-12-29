@@ -72,7 +72,17 @@ trigger objaccess(0x08) {
 }
 
 trigger wasgotten {
+	if (hasScript(this, "lockdown") && !isHeld()) {
+		removeObjVar(this, "securedBy");
+		shortCallback(this, 0x00, 0x6C);
+		return(0x01);
+	}
 	systemMessage(getter, "That is locked down.");
+	return(0x00);
+}
+
+trigger callback(0x6C) {
+	detachScript(this, "lockdown");
 	return(0x00);
 }
 

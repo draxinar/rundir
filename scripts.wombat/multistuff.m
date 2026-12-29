@@ -274,6 +274,23 @@ function obj multiAround(loc place) {
 	return(NULL());
 }
 
+function int isNear(loc place, int flag) {
+	list near;
+	getObjectsInRange(near, place, 0x02);
+	int up;
+	for (int i = 0x00; i < numInList(near); i++) {
+		up = getZ(getLocation(near[i])) - getZ(place);
+		if ((getObjectFlags(near[i], flag) != 0x00) && (up > (0x00 - 0x08)) && (up < 0x08)) {
+			return(0x01);
+		}
+	}
+	return(0x00);
+}
+
+function int isAtDoorOrSteps(loc place) {
+	return(isNear(place, 0x20000000) || isNear(place, 0x0400));
+}
+
 function void Q4WQ(obj house, obj it) {
 	list Q5AV;
 	if (hasObjListVar(house, "vendors")) {

@@ -9346,3 +9346,12 @@ refuses
 isInSecure
 box
 "You cannot steal from a secure container."
+never
+"You must lockdown the container first!"
+isNear
+"You cannot lock this down near a door!"
+"You cannot lock down an item near stairs or steps."
+holdsLocked
+"This container has locked down items in it.  Release them first."
+flag
+up

@@ -72,17 +72,6 @@ trigger speech("*remove thyself*") {
 	return(0x01);
 }
 
-function int isAtDoorOrSteps(loc place) {
-	list near;
-	getObjectsInRange(near, place, 0x02);
-	for (int i = 0x00; i < numInList(near); i++) {
-		if ((getObjectFlags(near[i], 0x20000000) != 0x00) || (getObjectFlags(near[i], 0x0400) != 0x00)) {
-			return(0x01);
-		}
-	}
-	return(0x00);
-}
-
 trigger speech("*i wish to place a trash barrel*") {
 	obj multi = getMultiSlaveId(this);
 	if (!Q4X6(multi, speaker)) {
@@ -108,6 +97,35 @@ trigger speech("*i wish to place a trash barrel*") {
 	setObjVar(multi, "trashBarrel", barrel);
 	systemMessage(speaker, "You have a new trash barrel.  Three minutes after you put something in the barrel, the trash will be emptied.  Be forewarned, this is permanent!");
 	return(0x01);
+}
+
+function string objection(obj it, string never) {
+	obj top = getTopmostContainer(it);
+	if (isMultiComp(it) || isMobile(it) || (getObjType(it) == 0x2006) || ((top != NULL()) && isMobile(top))) {
+		return(never);
+	}
+	obj box = containedBy(it);
+	if ((box != NULL()) && !hasScript(box, "lockdown")) {
+		return("You must lockdown the container first!");
+	}
+	if (isNear(getLocation(it), 0x20000000)) {
+		return("You cannot lock this down near a door!");
+	}
+	if (isNear(getLocation(it), 0x0400)) {
+		return("You cannot lock down an item near stairs or steps.");
+	}
+	return("");
+}
+
+function int holdsLocked(obj box) {
+	list inside;
+	getContents(inside, box);
+	for (int i = 0x00; i < numInList(inside); i++) {
+		if (hasScript(inside[i], "lockdown")) {
+			return(0x01);
+		}
+	}
+	return(0x00);
 }
 
 trigger targetobj {
@@ -145,17 +163,23 @@ trigger targetobj {
 			return(0x01);
 		}
 	}
+	string text;
 	if (action == 0x01) {
 		if (hasScript(usedon, "lockdown")) {
 			systemMessage(speaker, "This is already locked down!");
 			return(0x01);
 		}
-		if (isMultiComp(usedon) || isMobile(usedon)) {
-			systemMessage(speaker, "You cannot lock that down!");
+		text = objection(usedon, "You cannot lock that down!");
+		if (text != "") {
+			systemMessage(speaker, text);
 			return(0x01);
 		}
 		attachScript(usedon, "lockdown");
 		systemMessage(speaker, "Locked down!");
+		return(0x01);
+	}
+	if ((action == 0x02) && holdsLocked(usedon)) {
+		systemMessage(speaker, "This container has locked down items in it.  Release them first.");
 		return(0x01);
 	}
 	if (action == 0x02) {
@@ -178,8 +202,9 @@ trigger targetobj {
 			systemMessage(speaker, "This is already secure!");
 			return(0x01);
 		}
-		if (isMultiComp(usedon) || isMobile(usedon)) {
-			systemMessage(speaker, "You may not secure this container!");
+		text = objection(usedon, "You may not secure this container!");
+		if (text != "") {
+			systemMessage(speaker, text);
 			return(0x01);
 		}
 		attachScript(usedon, "lockdown");
