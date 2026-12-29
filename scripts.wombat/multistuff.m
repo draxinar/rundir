@@ -259,19 +259,23 @@ function int isWithin(obj multi, loc place) {
 }
 
 function obj multiAround(loc place) {
+	obj nearest = NULL();
+	int least = 0x06;
 	list near;
-	getObjectsInRange(near, place, 0x06);
+	getObjectsInRange(near, place, least);
 	int num = numInList(near);
 	for (int i = 0x00; i < num; i++) {
 		obj it = near[i];
-		if (isMultiComp(it)) {
+		int away = getDistanceInTiles(getLocation(it), place);
+		if ((away < least) && isMultiComp(it)) {
 			obj multi = getMultiSlaveId(it);
 			if (isWithin(multi, place)) {
-				return(multi);
+				nearest = multi;
+				least = away;
 			}
 		}
 	}
-	return(NULL());
+	return(nearest);
 }
 
 function int isNear(loc place, int flag) {

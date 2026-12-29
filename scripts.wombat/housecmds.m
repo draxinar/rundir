@@ -172,7 +172,7 @@ trigger targetobj {
 		return(0x01);
 	}
 	loc place = getLocation(usedon);
-	int inside = isWithin(multi, place);
+	int inside = multiAround(place) == multi;
 	if (!inside) {
 		if ((action == 0x01) || (action == 0x03)) {
 			systemMessage(speaker, "You can only lock down an object in a house!");
