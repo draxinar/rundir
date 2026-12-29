@@ -23,8 +23,7 @@ trigger targetobj {
 	if (usedon == NULL()) {
 		return(0x00);
 	}
-	if (isAtHome(usedon)) {
-		systemMessage(user, "That belongs to someone else.");
+	if (isReserved(usedon, user, "That belongs to someone else.")) {
 		return(0x00);
 	}
 	int Q62A = getObjType(this);

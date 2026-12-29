@@ -102,6 +102,12 @@ trigger oortargetobj {
 			Q5YS = 0x03;
 		}
 	}
+	if (owner == NULL()) {
+		if (isLockedDown(usedon)) {
+			systemMessage(this, "You cannot steal a locked down item.");
+			return(0x00);
+		}
+	}
 	if (!isMoveable(usedon, this)) {
 		systemMessage(this, "You could not carry this item.");
 		return(0x00);

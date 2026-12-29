@@ -2,6 +2,11 @@ inherits spelskil;
 
 function int Q4KO(obj user, obj usedon) {
 	int Q5NC = 0x00;
+	if (isLockedDown(usedon)) {
+		systemMessage(user, "You cannot cast this on a locked down item.");
+		Q5UQ(this);
+		return(Q5NC);
+	}
 	if (Q50J(usedon)) {
 		loc Q4VS = getLocation(user);
 		loc there = getLocation(usedon);

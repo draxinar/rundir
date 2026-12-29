@@ -172,6 +172,10 @@ trigger targetobj {
 		systemMessage(user, "You can't see that.");
 		return(0x00);
 	}
+	if (hasScript(usedon, "lockdown")) {
+		systemMessage(user, "That is locked down.");
+		return(0x00);
+	}
 	int Q4Q1;
 	int Q4QI;
 	Q4QI = 0x00;
@@ -217,8 +221,7 @@ trigger targetobj {
 	case 0x1BE0
 	case 0x1BE1
 	case 0x1BE2
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That wood belongs to someone else.");
+		if (isReserved(usedon, user, "That wood belongs to someone else.")) {
 			return(0x00);
 		}
 		int Q694;
@@ -250,8 +253,7 @@ trigger targetobj {
 	case 0x09CE
 	case 0x09CF
 		int Q4PK;
-		if (isAtHome(usedon)) {
-			systemMessage(user, "You can't prepare that fish, it belongs to someone else.");
+		if (isReserved(usedon, user, "You can't prepare that fish, it belongs to someone else.")) {
 			return(0x00);
 		}
 		obj fish = createNoResObjectAt(0x097A, getLocation(user));

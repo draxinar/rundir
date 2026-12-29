@@ -27,6 +27,9 @@ trigger targetobj {
 	if (usedon == NULL()) {
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 	string drinkType = "water";
 	if (hasObjVar(this, "drinkType")) {
 		drinkType = getObjVar(this, "drinkType");

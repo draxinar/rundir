@@ -149,8 +149,7 @@ trigger targetobj {
 			return(0x00);
 		}
 		int targetType = getObjType(usedon);
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That belongs to someone else.");
+		if (isReserved(usedon, user, "That belongs to someone else.")) {
 			return(0x00);
 		}
 		switch(targetType) {
@@ -314,8 +313,7 @@ trigger targetobj {
 		case 0x1BF2
 		case 0x1BF3
 		case 0x1BF4
-			if (isAtHome(usedon)) {
-				systemMessage(user, "That metal belongs to someone else.");
+			if (isReserved(usedon, user, "That metal belongs to someone else.")) {
 				if (hasObjVar(this, "inUse")) {
 					removeObjVar(this, "inUse");
 				}
@@ -350,8 +348,7 @@ trigger targetobj {
 		case 0x1BE0
 		case 0x1BE1
 		case 0x1BE2
-			if (isAtHome(usedon)) {
-				systemMessage(user, "That wood belongs to someone else.");
+			if (isReserved(usedon, user, "That wood belongs to someone else.")) {
 				if (hasObjVar(this, "inUse")) {
 					removeObjVar(this, "inUse");
 				}

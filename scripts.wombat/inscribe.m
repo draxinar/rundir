@@ -33,8 +33,7 @@ forward void Q4YH(int Q5UT);
 forward void Q4DB();
 
 function int Q65B(obj user, obj usedon) {
-	if (isAtHome(usedon)) {
-		systemMessage(user, "That scroll belongs to someone else.");
+	if (isReserved(usedon, user, "That scroll belongs to someone else.")) {
 		if (hasObjVar(usedon, "inUse")) {
 			removeObjVar(usedon, "inUse");
 		}
@@ -168,8 +167,7 @@ function int Q65B(obj user, obj usedon) {
 
 function int Q65A(obj user, obj usedon) {
 	int Q66P = getObjType(usedon);
-	if (isAtHome(usedon)) {
-		systemMessage(user, "That book belongs to someone else.");
+	if (isReserved(usedon, user, "That book belongs to someone else.")) {
 		if (hasObjVar(usedon, "inUse")) {
 			removeObjVar(usedon, "inUse");
 		}

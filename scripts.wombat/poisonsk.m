@@ -29,6 +29,9 @@ trigger targetobj {
 		systemMessage(this, "That is too far away for you to use.");
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 
 member obj Q5JG;
 

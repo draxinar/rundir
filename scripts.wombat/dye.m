@@ -30,6 +30,9 @@ trigger targetobj {
 		systemMessage(user, "You can't see that.");
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 	if (Q49X(usedon)) {
 		Q66O = usedon;
 		selectHue(user, this, 0x00, 0x0FAB);

@@ -39,6 +39,9 @@ trigger targetobj {
 		barkTo(usedon, user, "You cannot overwrite this carefully hand-drawn map!");
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 	Q60G = usedon;
 	list Q55C = 0x196F, "A map of the local environs.", 0x1970, "A map suitable for cities.", 0x1971, "A moderately sized sea chart.", 0x1972, "A map of the world.";
 	selectType(user, this, 0x1A, "Attempt what scale of map?", Q55C);

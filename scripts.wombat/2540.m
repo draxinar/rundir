@@ -9,6 +9,9 @@ trigger targetobj {
 	if (usedon == NULL()) {
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 	int Q66P = getObjType(usedon);
 	switch(Q66P) {
 	case 0x103D

@@ -304,7 +304,7 @@ function void Q4M5(obj this) {
 		}
 		return();
 	}
-	if (!isMoveable(Q61K, this)) {
+	if (!isMoveable(Q61K, this) || isLockedDown(Q61K)) {
 		return();
 	}
 	if (Q4Z8(this, Q61K)) {

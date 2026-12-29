@@ -39,6 +39,11 @@ trigger targetobj {
 			}
 		}
 	}
+	if (!Q4Z2(Q66P)) {
+		if (isLockedFast(usedon, user)) {
+			return(0x00);
+		}
+	}
 	string Q5C2;
 	switch(Q66P) {
 	case 0x0994

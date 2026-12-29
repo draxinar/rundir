@@ -18,6 +18,9 @@ trigger targetobj {
 		systemMessage(user, "Can't Dye clothing that is being worn.");
 		return(0x00);
 	}
+	if (isLockedFast(usedon, user)) {
+		return(0x00);
+	}
 	int Q66P = getObjType(usedon);
 	int Q61R = getHue(this);
 	loc Q66R = getLocation(usedon);

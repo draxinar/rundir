@@ -60,8 +60,7 @@ trigger targetobj {
 	case 0x0F9A
 	case 0x0F9B
 	case 0x0F9C
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That cloth belongs to someone else.");
+		if (isReserved(usedon, user, "That cloth belongs to someone else.")) {
 			if (hasObjVar(this, "inUse")) {
 				removeObjVar(this, "inUse");
 			}
@@ -107,8 +106,7 @@ trigger targetobj {
 	case 0x1766
 	case 0x1767
 	case 0x1768
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That cloth belongs to someone else.");
+		if (isReserved(usedon, user, "That cloth belongs to someone else.")) {
 			if (hasObjVar(this, "inUse")) {
 				removeObjVar(this, "inUse");
 			}
@@ -148,8 +146,7 @@ trigger targetobj {
 	case 0x1082
 	case 0x1078
 	case 0x1079
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That leather belongs to someone else.");
+		if (isReserved(usedon, user, "That leather belongs to someone else.")) {
 			if (hasObjVar(this, "inUse")) {
 				removeObjVar(this, "inUse");
 			}

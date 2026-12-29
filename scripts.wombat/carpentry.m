@@ -56,8 +56,7 @@ trigger targetobj {
 	case 0x1BE0
 	case 0x1BE1
 	case 0x1BE2
-		if (isAtHome(usedon)) {
-			systemMessage(user, "You can't use that wood, it belongs to someone else.");
+		if (isReserved(usedon, user, "You can't use that wood, it belongs to someone else.")) {
 			return(0x00);
 		}
 		if (hasObjVar(Q62B, "inUse")) {

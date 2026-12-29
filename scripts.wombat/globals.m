@@ -434,3 +434,26 @@ function void Q5Z2(obj boss, loc destination) {
 	}
 	return();
 }
+
+function int isLockedDown(obj it) {
+	return(hasScript(it, "lockdown") || hasScript(it, "trashbarrel"));
+}
+
+function int isLockedFast(obj it, obj user) {
+	if (isLockedDown(it)) {
+		systemMessage(user, "That is locked down.");
+		return(0x01);
+	}
+	return(0x00);
+}
+
+function int isReserved(obj it, obj user, string text) {
+	if (isLockedFast(it, user)) {
+		return(0x01);
+	}
+	if (isAtHome(it)) {
+		systemMessage(user, text);
+		return(0x01);
+	}
+	return(0x00);
+}

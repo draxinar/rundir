@@ -64,8 +64,7 @@ trigger targetobj {
 	case 0x1766
 	case 0x1767
 	case 0x1768
-		if (isAtHome(usedon)) {
-			systemMessage(user, "That cloth belongs to someone else.");
+		if (isReserved(usedon, user, "That cloth belongs to someone else.")) {
 			return(0x00);
 		}
 		Q4Q1 = getResource(Q4DL, usedon, "cloth", 0x03, 0x02);

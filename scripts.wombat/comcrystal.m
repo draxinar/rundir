@@ -239,6 +239,10 @@ function int Q4CL(obj it, obj user) {
 	if (power <= 0x00) {
 		return(0x00);
 	}
+	if (hasScript(it, "lockdown")) {
+		systemMessage(user, "That is locked down.");
+		return(0x01);
+	}
 	if (Q42M() < 0x00) {
 		systemMessage(user, "This crystal can not be recharged.");
 		return(0x00);

@@ -967,7 +967,7 @@ trigger pathnotfound(0x0A) {
 }
 
 trigger pathfound(0x0B) {
-	if (!isMoveable(Q5F7, this)) {
+	if (!isMoveable(Q5F7, this) || isLockedDown(Q5F7)) {
 		Q4LP(this);
 		return(0x00);
 	}

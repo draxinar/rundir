@@ -9327,3 +9327,14 @@ isLedBy
 "Your guild has declared peace within the last hour."
 obeys
 aboard
+isLockedFast
+isReserved
+isLockedDown
+isHeld
+top
+isChangedByUse
+found
+kinds
+isKept
+"You cannot cast this on a locked down item."
+"You cannot steal a locked down item."
