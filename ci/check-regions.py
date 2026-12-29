@@ -5,7 +5,7 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Fourteen rules hold:
+Fifteen rules hold:
   1. Map:    the box lies on the map.
   2. Tag:    each row has a tag, unless QUIET has the start of its name.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
@@ -29,6 +29,9 @@ Fourteen rules hold:
  13. Guards: at most a tenth of a box with monsters is guarded.
  14. Floor:  at most a quarter of a room with people is the space under its
              floor. The server puts all but shopkeepers on the lowest level.
+ 15. Tries:  while a thing lies on the ground, which is three hours, its box
+             gets at least half as many tries as it may hold of them. The boxes
+             of a template in a bank share its tries alike.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -63,6 +66,10 @@ HEAD = 16  # the height of a person
 STOREY = 20  # from one floor of a house to the next
 ROOM = 64 * 64  # tiles, more than the largest house has
 
+# About what the server tries in three hours. Every eight seconds the banks take
+# 32 turns of up to ten tries, and a turn ends with its first success.
+TRIES = 350_000
+
 
 def read_templates(path):
     """Yield the number and the lines of each template."""
@@ -71,7 +78,7 @@ def read_templates(path):
         yield int(number), body
 
 
-Kind = namedtuple("Kind", "limit human keeper monster")
+Kind = namedtuple("Kind", "limit frequency thing human keeper monster")
 
 
 def read_tags(templates):
@@ -84,11 +91,14 @@ def read_tags(templates):
         limit = re.search(r"^<regionlimit\s+([^>]*)>", body, re.M)
         words = re.findall(r"[^\s{}]+", limit[1].upper()) if limit else []
         limits = dict(zip(words[::2], map(int, words[1::2])))
+        frequency = re.search(r"^<frequency\s+(\d+)", body, re.M)
+        frequency = int(frequency[1]) if frequency else 0
+        thing = re.search(r"^<type\s+ITEM\b", body, re.M) is not None
         human = re.search(r"^<type\s+\w+\s+40[01]\b", body, re.M) is not None
         keeper = re.search(r"^<type\s+SHOPKEEPER\b", body, re.M) is not None
         monster = re.search(r"^<alignment\s+EVIL>", body, re.M) is not None
         for tag in re.findall(r"[^\s{}]+", region[1].upper())[::2]:
-            tags.setdefault(tag, {})[number] = Kind(max(limits.get(tag, 1), 1), human, keeper, monster)
+            tags.setdefault(tag, {})[number] = Kind(max(limits.get(tag, 1), 1), frequency, thing, human, keeper, monster)
     return tags
 
 
@@ -213,10 +223,11 @@ def clamp(n, low, high):
 
 
 def banks_of(box, banks):
-    """Return how many banks get a part of box, by the server's reckoning."""
+    """Return the banks that get a part of box, by the server's reckoning."""
     x, y, width, height = box[:4]
-    return sum(clamp(x, x1, x2) != clamp(x + width, x1, x2) and
-               clamp(y, y1, y2) != clamp(y + height, y1, y2) for x1, y1, x2, y2 in banks)
+    return [(x1, y1, x2, y2) for x1, y1, x2, y2 in banks if
+            clamp(x, x1, x2) != clamp(x + width, x1, x2) and
+            clamp(y, y1, y2) != clamp(y + height, y1, y2)]
 
 
 def people(templates):
@@ -261,6 +272,23 @@ def check_monsters(templates):
             yield f"template {number}: the monster has no production, and is soon back when it dies"
 
 
+def check_tries(rows, tags, banks):
+    """Yield a line for each box that gets too few tries for the things that it may hold."""
+    for bank in banks:
+        boxes = {}
+        for row in rows:
+            tag = next((tag for tag in tags if begins(tag, row.name)), None)
+            if tag and bank in banks_of(row.box, banks):
+                for number, kind in tags[tag].items():
+                    boxes.setdefault(number, []).append((row, kind))
+        total = sum(found[0][1].frequency for found in boxes.values()) or 1
+        for number, found in boxes.items():
+            for row, kind in found:
+                tries = TRIES / len(banks) * kind.frequency / total / len(found)
+                if kind.thing and tries < kind.limit / 2:
+                    yield f"row {row.number} {row.name}: {tries:.0f} tries for {kind.limit} things of template {number}"
+
+
 def check(rundir):
     """Yield a line for each broken rule."""
     templates = list(read_templates(rundir / "bank/templatestable.dat"))
@@ -272,6 +300,7 @@ def check(rundir):
     yield from check_monsters(templates)
     yield from check_zoo(rows)
     yield from check_towns(rows, guards)
+    yield from check_tries(rows, tags, banks)
     seen, numbers = {}, set()
     for number, box, name, music, words in rows:
         row = f"row {number} {name}"
@@ -298,8 +327,8 @@ def check(rundir):
         tag = fit[0]
         if tag != max(fit, key=len) and number not in HIDDEN:
             yield f"{row}: the tag {tag} hides {max(fit, key=len)}"
-        if banks_of(box, banks) != 1:
-            yield f"{row}: the box lies in {banks_of(box, banks)} resource banks, want 1"
+        if len(banks_of(box, banks)) != 1:
+            yield f"{row}: the box lies in {len(banks_of(box, banks))} resource banks, want 1"
         if (tag, box) in seen:
             yield f"{row}: row {seen[tag, box]} has the same box and tag"
         seen[tag, box] = number
