@@ -115,6 +115,9 @@ trigger targetobj {
 		return(0x01);
 	}
 	obj speaker = getObjVar(this, "cmdSpeaker");
+	if (user != speaker) {
+		return(0x01);
+	}
 	int action = getObjVar(this, "cmdAction");
 	removeObjVar(this, "cmdAction");
 	removeObjVar(this, "cmdSpeaker");
