@@ -68,8 +68,6 @@ echo "  sdb:            $SDB"
 echo "  wombat:         $WOMBAT"
 echo
 
-sdb_before=$(sha1sum "$WORK_SDB" | cut -d' ' -f1)
-
 # Rebuild: encode scripts.wombat -> tmp, using scripts/ as variant
 # reference. Output must byte-match scripts/ file by file.
 "$CONVERT" -c -s "$WORK_SDB" -r "$SCRIPTS" "$SOURCES" "$TMPDIR/rebuilt" >/dev/null
@@ -86,12 +84,9 @@ done
 
 # SDB invariance: ref-mode encode of canonical sources must not grow
 # the string DB (see uotools/wombat/main.c:87).
-sdb_after=$(sha1sum "$WORK_SDB" | cut -d' ' -f1)
 sdb_ok=1
-if [ "$sdb_before" != "$sdb_after" ]; then
+if ! cmp -s "$SDB" "$WORK_SDB"; then
 	echo "MISMATCH [sdb]: sdb.txt was modified by ref-based encode"
-	echo "  before=$sdb_before"
-	echo "  after =$sdb_after"
 	sdb_ok=0
 fi
 
