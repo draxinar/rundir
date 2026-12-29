@@ -100,13 +100,14 @@ trigger message("requestChangeName") {
 	int i;
 	int Q4Y2;
 	string Q55K;
+	string wish = plainName(Q5CU);
 	for (i = 0x00; i < numInList(guilds); i++) {
 		Q4R6 = oprlist(guilds[i], 0x00);
 		if (Q4R6 == sender) {
 			Q4Y2 = i;
 		}
 		Q55K = oprlist(guilds[i], 0x01);
-		if (Q55K == Q5CU) {
+		if ((plainName(Q55K) == wish) && ((Q4R6 != sender) || (Q55K == Q5CU))) {
 			multimessage(sender, "cannotChangeName", Q663);
 			return(0x01);
 		}
@@ -149,13 +150,14 @@ trigger message("requestChangeAbbr") {
 	int i;
 	int Q4Y2;
 	string Q55K;
+	string wish = plainName(Q5CH);
 	for (i = 0x00; i < numInList(guilds); i++) {
 		Q4R6 = oprlist(guilds[i], 0x00);
 		if (Q4R6 == sender) {
 			Q4Y2 = i;
 		}
 		Q55K = oprlist(guilds[i], 0x02);
-		if ((Q55K == Q5CH) && (Q5CH != "none")) {
+		if ((plainName(Q55K) == wish) && (Q5CH != "none") && ((Q4R6 != sender) || (Q55K == Q5CH))) {
 			multimessage(sender, "cannotChangeAbbr", Q663);
 			return(0x01);
 		}

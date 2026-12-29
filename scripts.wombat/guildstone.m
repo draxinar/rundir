@@ -454,7 +454,7 @@ function int takes(obj sender, int button, string text, int most, string what) {
 		systemMessage(sender, "That " + what + " is too long.");
 		return(0x00);
 	}
-	if (isObscene(text)) {
+	if ((plainName(text) == "") || isObscene(text)) {
 		systemMessage(sender, "That " + what + " is disallowed.");
 		return(0x00);
 	}

@@ -457,3 +457,16 @@ function int isReserved(obj it, obj user, string text) {
 	}
 	return(0x00);
 }
+
+function string plainName(string name) {
+	list words;
+	split(words, name);
+	string plain = "";
+	string word;
+	for (int i = 0x00; i < numInList(words); i++) {
+		word = words[i];
+		concat(plain, word);
+	}
+	toUpper(plain, 0x00, strlen(plain));
+	return(plain);
+}

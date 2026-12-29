@@ -9364,3 +9364,6 @@ dir
 "You cannot place the guild stone close to the front door."
 "Change the type of guild."
 "You have already changed your guild type recently."
+plainName
+words
+plain

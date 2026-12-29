@@ -60,7 +60,7 @@ trigger textentry(0x1B) {
 		barkTo(Q4QV, Q4QV, "Placement of guildstone cancelled.");
 		return(0x00);
 	}
-	if ((text == "") || (strlen(text) > 0x28) || isObscene(text)) {
+	if ((plainName(text) == "") || (strlen(text) > 0x28) || isObscene(text)) {
 		barkTo(Q4QV, Q4QV, "That name is not permissible.");
 		return(0x00);
 	}
