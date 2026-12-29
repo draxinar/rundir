@@ -53,6 +53,9 @@ member int Q5H9;
 		Q5VJ = 0x00;
 		return(0x00);
 	}
+	if (isDenied(Q5JG, user)) {
+		return(0x00);
+	}
 	int food = 0x00;
 	int drink = 0x00;
 	int Q45S = 0x00;

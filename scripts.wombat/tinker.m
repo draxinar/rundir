@@ -430,7 +430,7 @@ trigger typeselected(0x18) {
 		return(0x00);
 		break;
 	}
-	if (!isFreelyUsable(Q5UC, Q62D)) {
+	if (!isFreelyUsable(Q5UC, Q62D) || isDenied(Q5UC, Q62D) || isAtHome(Q5UC)) {
 		barkTo(Q5UC, Q62D, "You can no longer access the metal.");
 		if (hasObjVar(this, "inUse")) {
 			removeObjVar(this, "inUse");
@@ -473,7 +473,7 @@ trigger typeselected(0x19) {
 		return(0x00);
 		break;
 	}
-	if (!isFreelyUsable(Q5UC, Q62D)) {
+	if (!isFreelyUsable(Q5UC, Q62D) || isDenied(Q5UC, Q62D) || isAtHome(Q5UC)) {
 		barkTo(Q5UC, Q62D, "You can no longer access the wood.");
 		if (hasObjVar(this, "inUse")) {
 			removeObjVar(this, "inUse");

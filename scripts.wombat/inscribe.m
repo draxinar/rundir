@@ -428,6 +428,9 @@ trigger typeselected(0x24) {
 }
 
 function void Q4YH(int Q5UT) {
+	if (isReserved(Q56M, Q62D, "That scroll belongs to someone else.")) {
+		return();
+	}
 	list Q5MR;
 	Q4SL(Q5MR, Q5UT);
 	loc Q66U = getLocation(Q62D);

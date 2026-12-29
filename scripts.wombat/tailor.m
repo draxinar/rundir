@@ -794,6 +794,9 @@ function void Q4OV() {
 }
 
 function void Q65D() {
+	if (isReserved(Q5UC, Q62D, "That belongs to someone else.")) {
+		return();
+	}
 	int Q5TE = testSkillReal(Q62D, 0x22);
 	if (Q5TE < 0x01) {
 		Q4OV();

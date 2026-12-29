@@ -275,6 +275,9 @@ trigger targetloc {
 			systemMessage(user, "That is too far away.");
 			return(0x00);
 		}
+		if (isReserved(Q62B, user, "You can't use that wood, it belongs to someone else.")) {
+			return(0x00);
+		}
 		int Q693 = 0x00;
 		int Q4Q1 = getResource(Q693, Q62B, "wood", 0x03, 0x02);
 		if (Q693 < (Q697 + 0x01)) {

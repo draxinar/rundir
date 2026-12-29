@@ -564,7 +564,7 @@ trigger callback(0x6D) {
 	int Q694 = 0x00;
 	if (isValid(usedon)) {
 		obj Q4E2 = getTopmostContainer(usedon);
-		if ((Q4E2 == NULL()) || (Q4E2 == user)) {
+		if (((Q4E2 == NULL()) || (Q4E2 == user)) && !isLockedDown(usedon)) {
 			Q696 = getArrayIntElem(0x01, 0x03, arrayIndex);
 			int Q4Q1 = getResource(Q694, usedon, "wood", 0x03, 0x02);
 			if (Q694 < Q696) {

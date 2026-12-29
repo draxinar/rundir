@@ -59,6 +59,9 @@ function void Q6A4(obj Q60G) {
 }
 
 trigger typeselected(0x1A) {
+	if (isDenied(Q60G, this)) {
+		return(0x00);
+	}
 	bark(Q60G, "Making the map now.");
 	if (hasObjVar(Q60G, "valueless")) {
 		removeObjVar(this, "valueless");

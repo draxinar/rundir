@@ -48,6 +48,10 @@ trigger hueselected(0x00) {
 		Q66O = NULL();
 		return(0x00);
 	}
+	if (isDenied(Q66O, user)) {
+		Q66O = NULL();
+		return(0x00);
+	}
 	if (objhue < 0x02) {
 		objhue = 0x02;
 	}
