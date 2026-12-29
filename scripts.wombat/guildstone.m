@@ -1012,7 +1012,7 @@ trigger genericgump(0x0E) {
 }
 
 trigger textentry(0x01) {
-	if (takes(sender, button, text, 0x28, "name")) {
+	if (!hasCallback(this, 0x01) && takes(sender, button, text, 0x28, "name")) {
 		request("requestChangeName", text);
 		open(sender, 0x02, 0x00);
 	}
@@ -1020,7 +1020,7 @@ trigger textentry(0x01) {
 }
 
 trigger textentry(0x02) {
-	if (takes(sender, button, text, 0x04, "abbreviation")) {
+	if (!hasCallback(this, 0x02) && takes(sender, button, text, 0x04, "abbreviation")) {
 		request("requestChangeAbbr", text);
 		open(sender, 0x02, 0x00);
 	}
