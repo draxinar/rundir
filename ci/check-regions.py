@@ -5,7 +5,7 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Nine rules hold:
+Ten rules hold:
   1. Map:    the box lies on the map.
   2. Tag:    each row has a tag, unless QUIET has the start of its name.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
@@ -18,6 +18,8 @@ Nine rules hold:
              monster.m keeps creatures from roaming and from being tamed.
   9. Music:  taverns, dungeons, jungles, swamps and seas play their own. The sea
              of the Lost Lands is silent, for much of its boxes is land.
+ 10. Kept:   the number is new, and no side of the box is below 0. The server
+             drops any other row. A name of 40 letters runs into its box.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -67,8 +69,10 @@ Row = namedtuple("Row", "number box name music words")
 
 def read_rows(path):
     """Yield the rows. A box is (x, y, width, height, lowest, highest)."""
-    for line in path.read_text(encoding="latin-1").splitlines()[1:]:
+    for number, line in enumerate(path.read_text(encoding="latin-1").splitlines()[1:], 2):
         fields = line.split()
+        if len(fields) < 14:
+            sys.exit(f"check-regions.py: {path}:{number}: a row has 14 fields and a name for players")
         yield Row(int(fields[0]), tuple(map(int, fields[1:7])), fields[8].upper(), int(fields[9]), " ".join(fields[14:]))
 
 
@@ -180,7 +184,7 @@ def check(rundir):
     world = World(rundir)
     rows = list(read_rows(rundir / "uogolddemo/regions.txt"))
     yield from check_zoo(rows)
-    seen = {}
+    seen, numbers = {}, set()
     for number, box, name, music, words in rows:
         row = f"row {number} {name}"
         kind = name.split("_")[0]
@@ -189,7 +193,12 @@ def check(rundir):
             yield f"{row}: music {music}, want {want}"
         if words.isdigit():
             yield f"{row}: the name for players is {words}"
-        x, y, width, height = box[:4]
+        x, y, width, height, lowest, highest = box
+        if number in numbers or min(width, height, highest - lowest) < 0:
+            yield f"{row}: the server drops it, for its number or for its box"
+        if len(name) >= 40:
+            yield f"{row}: the name has {len(name)} letters, and the server has room for 39"
+        numbers.add(number)
         if x < 0 or y < 0 or x + width > MAP_WIDTH or y + height > MAP_HEIGHT:
             yield f"{row}: the box leaves the map"
             continue
