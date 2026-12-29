@@ -560,7 +560,11 @@ function void masterMenu(obj user) {
 	line(layout, texts, 0x28, "GUILDMASTER FUNCTIONS");
 	option(layout, texts, 0x17, soon(0x01, "Set the guild name."));
 	option(layout, texts, 0x18, soon(0x02, "Set the guild's abbreviation."));
-	option(layout, texts, 0x0E, "Change the type of guild. Current guild type: " + kind);
+	if (hasCallback(this, 0x06)) {
+		option(layout, texts, 0x0E, soon(0x06, "Change the type of guild."));
+	} else {
+		option(layout, texts, 0x0E, "Change the type of guild. Current guild type: " + kind);
+	}
 	option(layout, texts, 0x19, "Set the guild's charter.");
 	option(layout, texts, 0x08, "Dismiss a member.");
 	option(layout, texts, 0x09, "Declare war.");
@@ -994,6 +998,10 @@ trigger genericgump(0x0E) {
 	if (!may(user, 0x0E) || (closeId < 0x01) || (closeId > 0x03)) {
 		return(0x00);
 	}
+	if (hasCallback(this, 0x06)) {
+		systemMessage(user, "You have already changed your guild type recently.");
+		return(0x00);
+	}
 	int type = closeId;
 	if (type == 0x01) {
 		type = 0x00;
@@ -1007,6 +1015,7 @@ trigger genericgump(0x0E) {
 		return(0x00);
 	}
 	setObjVar(this, "guildType", type);
+	callback(this, 0x00093A80, 0x06);
 	refresh();
 	open(user, 0x02, 0x00);
 	return(0x00);

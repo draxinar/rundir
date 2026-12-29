@@ -9362,3 +9362,5 @@ away
 dir
 "You cannot eject this person!"
 "You cannot place the guild stone close to the front door."
+"Change the type of guild."
+"You have already changed your guild type recently."
