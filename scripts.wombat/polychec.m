@@ -32,7 +32,10 @@ function void Q5ME(obj it) {
 	for (int x = 0x00; x < Q5JI; x++) {
 		objSlot = getObjVar(Q5FK[x], "objSlot");
 		removeObjVar(Q5FK[x], "objSlot");
-		Q51J = equipObj(Q5FK[x], it, objSlot);
+		// FIXED: what finds its place taken goes to the backpack
+		if (!equipObj(Q5FK[x], it, objSlot)) {
+			Q51J = toMobile(Q5FK[x], it);
+		}
 	}
 	shortcallback(it, 0x01, 0x71);
 	Q4MY = 0x01;

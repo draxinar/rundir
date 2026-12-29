@@ -10,6 +10,11 @@ function int Q43R(obj user, int newType) {
 	int Q5NC = 0x00;
 	if (Q50G(user)) {
 		if (newType >= 0x00) {
+			// FIXED: the shape goes over the true skin, which it has to give back
+			if (hasScript(Q62D, "remincognito")) {
+				list Q5DR;
+				message(Q62D, "undoincognito", Q5DR);
+			}
 			if (isRiding(user)) {
 				int Q52Q = unRide(user);
 			}
@@ -125,10 +130,6 @@ function void Q4MU(obj user, int Q4NC) {
 	obj Q69F;
 	list Q5FH;
 	int Q51J;
-	if (hasScript(Q62D, "remincognito")) {
-		list Q5DR;
-		message(Q62D, "undoincognito", Q5DR);
-	}
 	for (int x = 0x01; x < 0x11; x++) {
 		Q5F4 = getItemAtSlot(Q62D, x);
 		if (isValid(Q5F4)) {
