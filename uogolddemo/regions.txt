@@ -1562,7 +1562,7 @@ version 64207
  9004  5281  3976    10    10  -127   127            0 MAGIC_DELUCIA 0 0 0 0 0
  9005  5626  3111   200   200  -127   127            0 EAGLESMALL_PAPUA 0 0 0 0 0
  9006  5726  3187    10    10     2    20            0 MAGE_PAPUA 0 0 0 0 0
- 9007  5664  3126    10    10  -127   127            0 BANK_PAPUA 0 0 0 0 0
+ 9007  5664  3126    10    10    10    30            0 BANK_PAPUA 0 0 0 0 0
  9008  5726  3187    10    10     2    20            0 MAGEGUILD_PAPUA 0 0 0 0 0
  9009  5721  3238    10    10  -127   127            0 TINKERGUILD_PAPUA 0 0 0 0 0
  9010  5657  3145    10    10  -127   127            0 JEWELER_PAPUA 0 0 0 0 0
@@ -1575,7 +1575,7 @@ version 64207
  9017  5834  3251    10    10  -127   127            0 FISHERMANSMALL_PAPUA 0 0 0 0 0
  9018  5741  3195    10    10  -127   127            0 BAKER_PAPUA 0 0 0 0 0
  9019  5770  3156    10    10  -127   127            0 INN_PAPUA 0 0 0 0 0
- 9020  5732  3217    10    10  -127   127            0 HEALER_PAPUA 0 0 0 0 0
+ 9020  5732  3217    10    10    10    30            0 HEALER_PAPUA 0 0 0 0 0
  9021  5686  3204    10    10  -127   127            0 CARPENTER_PAPUA 0 0 0 0 0 The Carpentry House in Papua
  9022  5731  3258    10    10  -127   127            0 PROVISIONER_PAPUA 0 0 0 0 0 Adventure Outfitters in Papua
  9023  2396   197    11    23  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0
