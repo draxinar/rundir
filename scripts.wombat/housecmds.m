@@ -250,6 +250,12 @@ trigger targetobj {
 			systemMessage(speaker, "You cannot eject that from the house!");
 			return(0x01);
 		}
+		if (inside) {
+			if (!putOut(usedon)) {
+				systemMessage(speaker, "You cannot eject this person!");
+				return(0x01);
+			}
+		}
 		list banned;
 		if (hasObjListVar(multi, "bannedPlayers")) {
 			getObjListVar(banned, multi, "bannedPlayers");
@@ -257,12 +263,6 @@ trigger targetobj {
 		if (isInList(banned, usedon)) {
 			systemMessage(speaker, "This person is already banned!");
 			return(0x01);
-		}
-		if (inside) {
-			if (!putOut(usedon)) {
-				systemMessage(speaker, "You cannot eject this person!");
-				return(0x01);
-			}
 		}
 		appendToList(banned, usedon);
 		setObjVar(multi, "bannedPlayers", banned);
