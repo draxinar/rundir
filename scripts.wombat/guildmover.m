@@ -24,6 +24,10 @@ trigger use {
 		systemMessage(user, "Invalid location. Guildstones may only be placed in a house that you own and which has no other guildstones in it.");
 		return(0x00);
 	}
+	if (isAtDoorOrSteps(getLocation(user))) {
+		systemMessage(user, "You cannot place the guild stone close to the front door.");
+		return(0x00);
+	}
 	list args = user, house;
 	message(stone, "moveHere", args);
 	return(0x00);

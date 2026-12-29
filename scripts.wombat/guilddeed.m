@@ -24,6 +24,10 @@ function obj home(obj user, loc place) {
 		barkTo(user, user, "Only one guildstone may reside in a given house or ship.");
 		return(NULL());
 	}
+	if (isAtDoorOrSteps(place)) {
+		barkTo(user, user, "You cannot place the guild stone close to the front door.");
+		return(NULL());
+	}
 	return(house);
 }
 
