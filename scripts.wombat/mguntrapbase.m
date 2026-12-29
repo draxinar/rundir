@@ -2,6 +2,11 @@ inherits spelskil;
 
 function int Q4KP(obj user, obj usedon) {
 	int Q5NC = 0x00;
+	if (hasObjVar(usedon, "securedBy")) {
+		systemMessage(user, "You cannot cast this on a secure item.");
+		Q5UQ(this);
+		return(Q5NC);
+	}
 	if (Q50J(usedon)) {
 		loc Q4VS = getLocation(user);
 		loc there = getLocation(usedon);

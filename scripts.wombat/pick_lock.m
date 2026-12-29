@@ -21,6 +21,10 @@ trigger targetobj {
 		bark(user, "I am too far away to do that.");
 		return(0x00);
 	}
+	if (hasObjVar(usedon, "securedBy")) {
+		systemMessage(user, "That is secure.");
+		return(0x00);
+	}
 	if (Q53M == 0x0100) {
 		systemMessage(user, "You don't see how that lock can be manipulated.");
 		return(0x00);
