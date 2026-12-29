@@ -4,7 +4,8 @@
 #
 # Three invariants are enforced:
 #   1. Rebuild:    encoding scripts.wombat/*.m with scripts/*.m as
-#                  variant reference reproduces scripts/*.m byte-for-byte.
+#                  variant reference reproduces scripts/*.m byte-for-byte,
+#                  with a source for each script and a script for each source.
 #   2. Format:     scripts.wombat/*.m is already in canonical layout, i.e.
 #                  formatting it (wombat -f) is a no-op. Unlike a decode
 #                  round-trip this tolerates comments, which are stripped
@@ -75,11 +76,9 @@ sdb_before=$(sha1sum "$WORK_SDB" | cut -d' ' -f1)
 
 rebuild_total=0
 rebuild_fail=0
-for f in "$TMPDIR/rebuilt"/*.m; do
-	[ -f "$f" ] || continue
-	base="$(basename "$f")"
+for base in $( (cd "$SCRIPTS" && printf '%s\n' *.m; cd "$SOURCES" && printf '%s\n' *.m) | sort -u); do
 	rebuild_total=$((rebuild_total + 1))
-	if ! cmp -s "$f" "$SCRIPTS/$base"; then
+	if ! cmp -s "$TMPDIR/rebuilt/$base" "$SCRIPTS/$base"; then
 		echo "MISMATCH [rebuild]: $base"
 		rebuild_fail=$((rebuild_fail + 1))
 	fi
