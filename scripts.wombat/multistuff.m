@@ -249,7 +249,7 @@ function obj Q4YP(obj user, loc where) {
 function int isWithin(obj multi, loc place) {
 	loc low;
 	loc high;
-	if (!getMultiExtents(getMultiType(multi), low, high)) {
+	if (hasScript(multi, "shipdecay") || !getMultiExtents(getMultiType(multi), low, high)) {
 		return(0x00);
 	}
 	loc at = getLocation(multi);
@@ -258,24 +258,115 @@ function int isWithin(obj multi, loc place) {
 	return((x >= getX(low)) && (x <= getX(high)) && (y >= getY(low)) && (y <= getY(high)));
 }
 
+function void findAge(list age, obj multi) {
+	string built = getObjVar(multi, "creationtime");
+	list words;
+	split(words, built);
+	for (int i = 0x00; i < numInList(words); i++) {
+		string word = words[i];
+		int number = word;
+		appendToList(age, number);
+	}
+	loc at = getLocation(multi);
+	appendToList(age, getX(at));
+	appendToList(age, getY(at));
+	appendToList(age, getZ(at));
+	return();
+}
+
+function int isOlder(obj multi, obj other) {
+	if (multi == other) {
+		return(0x00);
+	}
+	list mine;
+	list its;
+	findAge(mine, multi);
+	findAge(its, other);
+	for (int i = 0x00; i < numInList(mine); i++) {
+		int a = mine[i];
+		int b = its[i];
+		if (a != b) {
+			return(a < b);
+		}
+	}
+	return(0x00);
+}
+
+function int isCloser(obj multi, int away, obj other, int least) {
+	if (away == least) {
+		return(isOlder(multi, other));
+	}
+	return(away < least);
+}
+
+function obj multiAt(loc place) {
+	obj multi = NULL();
+	int least = 0x0200;
+	list here;
+	getObjectsInRange(here, place, 0x01);
+	for (int i = 0x00; i < numInList(here); i++) {
+		if (isMultiComp(here[i])) {
+			obj it = getMultiSlaveId(here[i]);
+			int down = getZ(place) - getZ(getLocation(here[i]));
+			if (down < 0x00) {
+				down = 0x0100 - down;
+			}
+			if (isCloser(it, down, multi, least)) {
+				multi = it;
+				least = down;
+			}
+		}
+	}
+	return(multi);
+}
+
+function obj multiUnder(loc place) {
+	if (isAnyMultiBelow(place) == NULL()) {
+		return(NULL());
+	}
+	return(multiAt(place));
+}
+
 function obj multiAround(loc place) {
-	obj nearest = NULL();
+	obj nearest = multiAt(place);
+	if (nearest != NULL()) {
+		return(nearest);
+	}
 	int least = 0x06;
 	list near;
 	getObjectsInRange(near, place, least);
 	int num = numInList(near);
 	for (int i = 0x00; i < num; i++) {
 		obj it = near[i];
-		int away = getDistanceInTiles(getLocation(it), place);
-		if ((away < least) && isMultiComp(it)) {
+		if (isMultiComp(it)) {
 			obj multi = getMultiSlaveId(it);
-			if (isWithin(multi, place)) {
-				nearest = multi;
-				least = away;
+			int away = getDistanceInTiles(getLocation(it), place);
+			if (isCloser(multi, away, nearest, least)) {
+				if (isWithin(multi, place)) {
+					nearest = multi;
+					least = away;
+				}
 			}
 		}
 	}
 	return(nearest);
+}
+
+function int isAnyMultiAround(loc place) {
+	if (isAnyMultiAt(place) != NULL()) {
+		return(0x01);
+	}
+	list hulls;
+	getObjectsInRangeOfType(hulls, place, 0x11, 0x01);
+	for (int i = 0x00; i < numInList(hulls); i++) {
+		obj hull = hulls[i];
+		if (isMultiComp(hull)) {
+			if (isWithin(hull, place)) {
+				return(0x01);
+			}
+		}
+	}
+	return(0x00);
 }
 
 function int isNear(loc place, int flag) {

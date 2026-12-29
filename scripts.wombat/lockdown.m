@@ -24,7 +24,7 @@ function int isHeld() {
 	if ((top != NULL()) && isMobile(top)) {
 		return(0x00);
 	}
-	return(multiAround(getLocation(this)) != NULL());
+	return(isAnyMultiAround(getLocation(this)));
 }
 
 function int isChangedByUse() {
@@ -97,5 +97,5 @@ trigger callback(0x6C) {
 }
 
 trigger decay {
-	return(multiAround(getLocation(this)) == NULL());
+	return(!isAnyMultiAround(getLocation(this)));
 }

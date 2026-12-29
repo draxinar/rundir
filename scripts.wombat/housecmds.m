@@ -78,7 +78,7 @@ trigger speech("*i wish to place a trash barrel*") {
 		return(0x01);
 	}
 	loc place = getLocation(speaker);
-	if (isAnyMultiBelow(place) != multi) {
+	if (multiUnder(place) != multi) {
 		systemMessage(speaker, "You must be in your house to do this.");
 		return(0x01);
 	}

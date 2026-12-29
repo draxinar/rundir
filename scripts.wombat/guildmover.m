@@ -19,7 +19,7 @@ trigger use {
 		systemMessage(user, "This teleporting object cannot determine what guildstone to teleport");
 		return(0x00);
 	}
-	obj house = isAnyMultiBelow(getLocation(user));
+	obj house = multiUnder(getLocation(user));
 	if (!fits(stone, house, user)) {
 		systemMessage(user, "Invalid location. Guildstones may only be placed in a house that you own and which has no other guildstones in it.");
 		return(0x00);

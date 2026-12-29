@@ -11,7 +11,7 @@ function obj home(obj user, loc place) {
 		barkTo(user, user, "You must resign from your current guild before founding another!");
 		return(NULL());
 	}
-	obj house = isAnyMultiBelow(place);
+	obj house = multiUnder(place);
 	if (house == NULL()) {
 		barkTo(user, user, "You can only place a guildstone in a house or on a ship.");
 		return(NULL());
