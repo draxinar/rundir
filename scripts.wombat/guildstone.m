@@ -76,12 +76,30 @@ function void tell(string kind, string news) {
 	return();
 }
 
-function void update(obj player) {
-	int i = indexOf(members, player);
-	int belongs = 0x00;
+function void findEnemies(list enemies) {
+	obj stone;
+	for (int i = 0x00; i < numInList(challenged); i++) {
+		stone = challenged[i];
+		if (isInList(challengers, stone)) {
+			appendToList(enemies, stone);
+		}
+	}
+	return();
+}
+
+function void inform(obj player, int belongs, string title, list enemies) {
 	string name = getObjVar(this, "guildName");
 	string abbreviation = getObjVar(this, "guildAbbreviation");
 	int type = Q4RR();
+	list args = belongs, name, abbreviation, type, title, guildmaster, gmTitle;
+	appendToList(args, enemies);
+	message(player, "updateGuildInfo", args);
+	return();
+}
+
+function void update(obj player) {
+	int i = indexOf(members, player);
+	int belongs = 0x00;
 	string title = " ";
 	if (hasObjVar(player, "myGuildTitle")) {
 		title = getObjVar(player, "myGuildTitle");
@@ -91,99 +109,125 @@ function void update(obj player) {
 		title = titles[i];
 	}
 	list enemies;
-	obj stone;
-	for (i = 0x00; i < numInList(challenged); i++) {
-		stone = challenged[i];
-		if (isInList(challengers, stone)) {
-			appendToList(enemies, stone);
-		}
-	}
-	list args = belongs, name, abbreviation, type, title, guildmaster, gmTitle;
-	appendToList(args, enemies);
-	message(player, "updateGuildInfo", args);
+	findEnemies(enemies);
+	inform(player, belongs, title, enemies);
 	return();
 }
 
 function void updateAll() {
 	list all;
 	copyList(all, members);
+	list allTitles;
+	copyList(allTitles, titles);
+	list enemies;
+	findEnemies(enemies);
 	obj player;
+	string title;
 	for (int i = 0x00; i < numInList(all); i++) {
 		player = all[i];
+		title = allTitles[i];
 		if (isInList(members, player)) {
-			update(player);
+			inform(player, 0x01, title, enemies);
 		}
 	}
 	return();
 }
 
-function int lordOf(int i) {
-	obj self = members[i];
-	obj lord = lords[i];
-	int at = indexOf(members, lord);
-	if (at >= 0x00) {
-		return(at);
+function void refresh() {
+	if (!hasCallback(this, 0x05)) {
+		callback(this, 0x05, 0x05);
 	}
-	at = indexOf(members, guildmaster);
-	if (at < 0x00) {
+	return();
+}
+
+function int lordOf(int i, int master) {
+	int lord = lords[i];
+	if (lord >= 0x00) {
+		return(lord);
+	}
+	if (master < 0x00) {
 		return(i);
 	}
-	lord = lords[at];
-	if (lord == self) {
+	lord = lords[master];
+	if (lord == i) {
 		return(i);
 	}
-	return(at);
+	return(master);
+}
+
+function void countVotes(int master, list ends, list votes) {
+	int i;
+	for (i = 0x00; i < numInList(members); i++) {
+		appendToList(ends, 0x00 - 0x01);
+		appendToList(votes, 0x00);
+	}
+	list path;
+	int at;
+	int end;
+	int j;
+	for (i = 0x00; i < numInList(members); i++) {
+		clearList(path);
+		at = i;
+		end = ends[at];
+		while ((end < 0x00) && !isInList(path, at)) {
+			appendToList(path, at);
+			at = lordOf(at, master);
+			end = ends[at];
+		}
+		if (end < 0x00) {
+			end = at;
+		}
+		for (j = 0x00; j < numInList(path); j++) {
+			at = path[j];
+			setItem(ends, end, at);
+		}
+		at = votes[end];
+		setItem(votes, at + numInList(path), end);
+	}
+	return();
+}
+
+function int isLedBy(int lord, int master) {
+	int at = lordOf(lord, master);
+	while ((at != lord) && (at != master)) {
+		at = lordOf(at, master);
+	}
+	return(at == master);
 }
 
 function void elect() {
-	int best = indexOf(members, guildmaster);
-	if (best < 0x00) {
-		best = 0x00;
-	}
+	int master = indexOf(members, guildmaster);
+	list ends;
 	list votes;
-	list seen;
-	int i;
-	int at;
-	int count;
-	for (i = 0x00; i < numInList(members); i++) {
-		appendToList(votes, 0x00);
-	}
-	for (i = 0x00; i < numInList(members); i++) {
-		clearList(seen);
-		at = i;
-		while (!isInList(seen, at)) {
-			appendToList(seen, at);
-			count = votes[at];
-			count = count + 0x01;
-			setItem(votes, count, at);
-			at = lordOf(at);
-		}
+	countVotes(master, ends, votes);
+	int best = 0x00;
+	if (master >= 0x00) {
+		best = ends[master];
 	}
 	int most = votes[best];
-	for (i = 0x00; i < numInList(members); i++) {
+	int count;
+	for (int i = 0x00; i < numInList(members); i++) {
 		count = votes[i];
 		if (count > most) {
 			most = count;
 			best = i;
 		}
 	}
-	obj winner = members[best];
-	if (winner != guildmaster) {
-		guildmaster = winner;
-		string name = names[best];
-		tell("guildMessage", name + " leads the guild now.");
-		updateAll();
+	if (isLedBy(best, master)) {
+		return();
 	}
+	guildmaster = members[best];
+	string name = names[best];
+	tell("guildMessage", name + " leads the guild now.");
 	return();
 }
 
 function void join(obj player) {
 	string name = Q4RE(player);
-	obj nobody = NULL();
 	appendToList(members, player);
 	appendToList(names, name);
 	appendToList(titles, " ");
-	appendToList(lords, nobody);
+	appendToList(lords, 0x00 - 0x01);
 	setObjVar(player, "guildstoneId", this);
 	copyObjVar(player, this, "guildName");
 	copyObjVar(player, this, "guildAbbreviation");
@@ -202,6 +246,16 @@ function void strike(obj player) {
 	removeItem(names, i);
 	removeItem(titles, i);
 	removeItem(lords, i);
+	int lord;
+	for (int j = 0x00; j < numInList(lords); j++) {
+		lord = lords[j];
+		if (lord == i) {
+			setItem(lords, 0x00 - 0x01, j);
+		}
+		if (lord > i) {
+			setItem(lords, lord - 0x01, j);
+		}
+	}
 	return();
 }
 
@@ -210,7 +264,7 @@ function void settle() {
 		deleteObject(this);
 		return();
 	}
-	elect();
+	refresh();
 	return();
 }
 
@@ -274,7 +328,7 @@ function void tellOfWar(obj stone, string news) {
 	} else {
 		tell("guildMessage", news);
 	}
-	updateAll();
+	refresh();
 	return();
 }
 
@@ -453,7 +507,7 @@ function void enemyRows(list rows) {
 function void mainMenu(obj user) {
 	list layout;
 	list texts;
-	int i = lordOf(indexOf(members, user));
+	int i = lordOf(indexOf(members, user), indexOf(members, guildmaster));
 	string name = getObjVar(this, "guildName");
 	string lord = names[i];
 	line(layout, texts, 0x28, name);
@@ -729,6 +783,14 @@ trigger use {
 	return(0x00);
 }
 
+trigger callback(0x05) {
+	if (numInList(members) > 0x00) {
+		elect();
+		updateAll();
+	}
+	return(0x01);
+}
+
 trigger genericgump(0x01) {
 	if (!may(user, 0x01)) {
 		return(0x00);
@@ -822,13 +884,12 @@ trigger genericgump(0x05) {
 	if (i < 0x00) {
 		return(0x00);
 	}
+	setItem(lords, i, indexOf(members, user));
 	obj lord = members[i];
-	i = indexOf(members, user);
-	setItem(lords, lord, i);
 	if (lord == user) {
 		systemMessage(user, "You are now loyal only to yourself.");
 	}
-	elect();
+	refresh();
 	open(user, 0x01, 0x00);
 	return(0x00);
 }
@@ -884,7 +945,7 @@ trigger genericgump(0x0A) {
 	list args;
 	multimessage(stone, "peaceDeclared", args);
 	tell("guildMessage", "Your guild has declared peace with " + nameOf(stone) + ".");
-	updateAll();
+	refresh();
 	open(user, 0x02, 0x00);
 	return(0x00);
 }
@@ -940,7 +1001,7 @@ trigger genericgump(0x0E) {
 		return(0x00);
 	}
 	setObjVar(this, "guildType", type);
-	updateAll();
+	refresh();
 	open(user, 0x02, 0x00);
 	return(0x00);
 }
@@ -982,7 +1043,7 @@ trigger textentry(0x04) {
 trigger textentry(0x05) {
 	if (takes(sender, button, text, 0x14, "title")) {
 		gmTitle = text;
-		updateAll();
+		refresh();
 	}
 	open(sender, 0x02, 0x00);
 	return(0x00);
@@ -1026,7 +1087,7 @@ trigger message("canChangeName") {
 	setObjVar(this, "guildName", name);
 	setObjVar(this, "lookAtText", "The Guildstone for " + name);
 	callback(this, 0x00093A80, 0x01);
-	updateAll();
+	refresh();
 	return(0x01);
 }
 
@@ -1039,7 +1100,7 @@ trigger message("canChangeAbbr") {
 	string abbreviation = args[0x00];
 	setObjVar(this, "guildAbbreviation", abbreviation);
 	callback(this, 0x00093A80, 0x02);
-	updateAll();
+	refresh();
 	return(0x01);
 }
 
@@ -1081,7 +1142,7 @@ trigger message("disbanded") {
 	removeItem(otherNames, i);
 	removeSpecificItem(challenged, stone);
 	removeSpecificItem(challengers, stone);
-	updateAll();
+	refresh();
 	return(0x01);
 }
 
@@ -1096,7 +1157,7 @@ trigger message("warDeclared") {
 trigger message("peaceDeclared") {
 	removeSpecificItem(challengers, sender);
 	tell("guildMessage", nameOf(sender) + " has declared peace with your guild.");
-	updateAll();
+	refresh();
 	return(0x01);
 }
 
