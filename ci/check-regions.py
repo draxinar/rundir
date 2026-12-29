@@ -5,15 +5,19 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Seven rules hold:
+Nine rules hold:
   1. Map:    the box lies on the map.
-  2. Tag:    each row has a tag, unless its first word is in QUIET.
+  2. Tag:    each row has a tag, unless QUIET has the start of its name.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
   4. Bank:   the box lies in one resource bank of resregions.txt. The server
              cuts it at the border and gives each part all the creatures.
   5. Once:   a box appears once for each tag.
   6. Room:   a box has a free tile for each of its people.
   7. Words:  the last column, which players read on a rune, is no number.
+  8. Zoo:    the boxes ZOO_MOONGLOW cover each cage of the zoo. By that name
+             monster.m keeps creatures from roaming and from being tamed.
+  9. Music:  taverns, dungeons, jungles, swamps and seas play their own. The sea
+             of the Lost Lands is silent, for much of its boxes is land.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -21,14 +25,17 @@ usage: ci/check-regions.py [rundir]
 import re
 import struct
 import sys
+from collections import namedtuple
 from pathlib import Path
 
 # Rows for rules of the land, for places alone, and for further rooms of a shop.
 QUIET = set("""BRITANNIA COOK COUNCIL DUNGEONS HOUSING ISLAND JUSTICE KHALDUN
-LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT TOWN WEAVER ZOO""".split())
+LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT TOWN WEAVER ZOO_MOONGLOW""".split())
 
 # Rows of Origin's own, where a shorter tag comes first in Origin's table too.
 HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
+
+MUSIC = {"DUNGN": 26, "JUNGLE": 29, "OCEAN": 32, "SWAMP": 33, "TAVERN": 34}
 
 MAP_WIDTH, MAP_HEIGHT = 6144, 4096  # tiles, in blocks of 8 x 8
 LAND_GROUP = 4 + 32 * 26
@@ -55,11 +62,14 @@ def read_templates(path):
     return tags
 
 
+Row = namedtuple("Row", "number box name music words")
+
+
 def read_rows(path):
-    """Yield each row as its number, box (x, y, width, height, lowest, highest), name and last column."""
+    """Yield the rows. A box is (x, y, width, height, lowest, highest)."""
     for line in path.read_text(encoding="latin-1").splitlines()[1:]:
         fields = line.split()
-        yield int(fields[0]), tuple(map(int, fields[1:7])), fields[8], " ".join(fields[14:])
+        yield Row(int(fields[0]), tuple(map(int, fields[1:7])), fields[8].upper(), int(fields[9]), " ".join(fields[14:]))
 
 
 def read_banks(path):
@@ -146,23 +156,46 @@ def people(templates):
     return sum(limit for number, (limit, human) in templates.items() if human and number - 1000 not in templates)
 
 
+def tiles(box):
+    """Return the set of tiles x, y in box."""
+    x, y, width, height = box[:4]
+    return {(i, j) for i in range(x, x + width) for j in range(y, y + height)}
+
+
+def check_zoo(rows):
+    """Yield a line for each cage that lies only partly in the zoo."""
+    boxes = [(row, tiles(row.box)) for row in rows if row.name.startswith("ZOO_")]
+    zoo = set().union(*(box for row, box in boxes if begins("ZOO_MOONGLOW", row.name)))
+    if not zoo:
+        yield "no row ZOO_MOONGLOW: the animals of the zoo are wild"
+    for row, box in boxes:
+        if box & zoo and not box <= zoo:
+            yield f"row {row.number} {row.name}: the box reaches out of the boxes ZOO_MOONGLOW"
+
+
 def check(rundir):
     """Yield a line for each broken rule."""
     tags = read_templates(rundir / "bank/templatestable.dat")
     banks = read_banks(rundir / "uogolddemo/resregions.txt")
     world = World(rundir)
+    rows = list(read_rows(rundir / "uogolddemo/regions.txt"))
+    yield from check_zoo(rows)
     seen = {}
-    for number, box, name, words in read_rows(rundir / "uogolddemo/regions.txt"):
+    for number, box, name, music, words in rows:
         row = f"row {number} {name}"
+        kind = name.split("_")[0]
+        want = 0 if name.startswith("OCEAN_LOSTLANDS") else MUSIC.get(kind, music)
+        if music != want:
+            yield f"{row}: music {music}, want {want}"
         if words.isdigit():
             yield f"{row}: the name for players is {words}"
         x, y, width, height = box[:4]
         if x < 0 or y < 0 or x + width > MAP_WIDTH or y + height > MAP_HEIGHT:
             yield f"{row}: the box leaves the map"
             continue
-        fit = [tag for tag in tags if begins(tag, name.upper())]
+        fit = [tag for tag in tags if begins(tag, name)]
         if not fit:
-            if name.upper().split("_")[0] not in QUIET:
+            if not any(begins(word, name) for word in QUIET):
                 yield f"{row}: no template has a tag that begins this name"
             continue
         tag = fit[0]
