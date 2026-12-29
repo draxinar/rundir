@@ -54,5 +54,9 @@ trigger targetloc {
 	if (!isInMap(place)) {
 		return(0x00);
 	}
+	if (getDistanceInTiles(getLocation(user), place) > 0x12) {
+		systemMessage(user, "That location is too far away.");
+		return(0x00);
+	}
 	Q4JF(user, place)return(0x00);
 }
