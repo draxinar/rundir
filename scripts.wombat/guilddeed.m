@@ -1,6 +1,16 @@
 inherits housestuff;
 
+member obj Q4QV;
+
+member obj myHome;
+
+member loc Q4UM;
+
 function obj home(obj user, loc place) {
+	if (hasObjVar(user, "guildstoneId")) {
+		barkTo(user, user, "You must resign from your current guild before founding another!");
+		return(NULL());
+	}
 	obj house = isAnyMultiBelow(place);
 	if (house == NULL()) {
 		barkTo(user, user, "You can only place a guildstone in a house or on a ship.");
@@ -25,36 +35,33 @@ member loc Q55H = 0x00, 0x00, (0x00 - 0x50);
 }
 
 trigger use {
-
-member obj Q4QV = user;
-
-member obj myHome;
-
-member loc Q4UM = getLocation(Q4QV);
-	if (hasObjVar(Q4QV, "guildstoneId")) {
-		barkTo(Q4QV, Q4QV, "You must resign from your current guild before founding another!");
-		return(0x00);
-	}
-	myHome = home(Q4QV, Q4UM);
+	loc place = getLocation(user);
+	myHome = home(user, place);
 	if (myHome == NULL()) {
 		return(0x00);
 	}
+	Q4QV = user;
+	Q4UM = place;
 	systemMessage(Q4QV, "Enter the name of your new guild:");
 	textEntry(this, Q4QV, 0x1B, 0x00, "");
 	return(0x00);
 }
 
 trigger textentry(0x1B) {
-	if (isObscene(text)) {
+	if (sender != Q4QV) {
+		return(0x00);
+	}
+	obj holder = getTopmostContainer(this);
+	if ((button == 0x00) || (isMobile(holder) && (holder != Q4QV))) {
+		barkTo(Q4QV, Q4QV, "Placement of guildstone cancelled.");
+		return(0x00);
+	}
+	if ((text == "") || (strlen(text) > 0x28) || isObscene(text)) {
 		barkTo(Q4QV, Q4QV, "That name is not permissible.");
 		return(0x00);
 	}
-	if (button != 0x00) {
-		list Q53D = text, 0x01;
-		multiMessageToLoc(Q55H, "requestChangeName", Q53D);
-		return(0x00);
-	}
-	barkTo(Q4QV, Q4QV, "Placement of guildstone cancelled.");
+	list Q53D = text, 0x01;
+	multiMessageToLoc(Q55H, "requestChangeName", Q53D);
 	return(0x00);
 }
 
