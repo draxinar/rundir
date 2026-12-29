@@ -9395,3 +9395,14 @@ here
 down
 hulls
 hull
+isWithinAny
+multis
+takesOn
+tile
+parts
+partsAt
+asked
+multiOf
+takesLocked
+tiles
+" can not be created here.  It would take over what is locked down in another house."

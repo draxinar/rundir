@@ -40,6 +40,12 @@ function string Q592(int num, string name, string terrain) {
 		concat(Q58D, ".");
 		return(Q58D);
 	}
+	if (num == (0x00 - 0x0A)) {
+		Q58D = "A ";
+		concat(Q58D, name);
+		concat(Q58D, " can not be created here.  It would take over what is locked down in another house.");
+		return(Q58D);
+	}
 	if (num == (0x00 - 0x05)) {
 		Q58D = "A ";
 		concat(Q58D, name);
@@ -299,25 +305,38 @@ function int isCloser(obj multi, int away, obj other, int least) {
 	return(away < least);
 }
 
-function obj multiAt(loc place) {
-	obj multi = NULL();
-	int least = 0x0200;
+function void partsAt(list parts, loc place) {
 	list here;
 	getObjectsInRange(here, place, 0x01);
 	for (int i = 0x00; i < numInList(here); i++) {
-		if (isMultiComp(here[i])) {
-			obj it = getMultiSlaveId(here[i]);
-			int down = getZ(place) - getZ(getLocation(here[i]));
-			if (down < 0x00) {
-				down = 0x0100 - down;
-			}
-			if (isCloser(it, down, multi, least)) {
-				multi = it;
-				least = down;
-			}
+		obj it = here[i];
+		if (isMultiComp(it)) {
+			appendToList(parts, it);
+		}
+	}
+}
+
+function obj multiOf(list parts, loc place) {
+	obj multi = NULL();
+	int least = 0x0200;
+	for (int i = 0x00; i < numInList(parts); i++) {
+		obj it = getMultiSlaveId(parts[i]);
+		int down = getZ(place) - getZ(getLocation(parts[i]));
+		if (down < 0x00) {
+			down = 0x0100 - down;
+		}
+		if (isCloser(it, down, multi, least)) {
+			multi = it;
+			least = down;
 		}
 	}
 	return(multi);
+}
+
+function obj multiAt(loc place) {
+	list parts;
+	partsAt(parts, place);
+	return(multiOf(parts, place));
 }
 
 function obj multiUnder(loc place) {

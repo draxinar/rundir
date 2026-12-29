@@ -17,6 +17,75 @@ function int Q4X3(obj Q5AK, int state) {
 	return(Q5NC);
 }
 
+function int isWithinAny(list multis, loc place) {
+	for (int i = 0x00; i < numInList(multis); i++) {
+		obj multi = multis[i];
+		if (isWithin(multi, place)) {
+			return(0x01);
+		}
+	}
+	return(0x00);
+}
+
+function int takesOn(obj house, loc tile) {
+	list parts;
+	partsAt(parts, tile);
+	if (numInList(parts) == 0x00) {
+		return(multiAround(tile) == house);
+	}
+	list here;
+	list asked;
+	getObjectsInRange(here, tile, 0x01);
+	for (int i = 0x00; i < numInList(here); i++) {
+		obj it = here[i];
+		if (isLockedDown(it)) {
+			loc place = getLocation(it);
+			if (!isInList(asked, place)) {
+				appendToList(asked, place);
+				if (multiOf(parts, place) == house) {
+					return(0x01);
+				}
+			}
+		}
+	}
+	return(0x00);
+}
+
+function int takesLocked(obj house) {
+	list near;
+	list others;
+	list tiles;
+	loc tile;
+	int i;
+	getObjectsInRange(near, getLocation(house), 0x16);
+	for (i = 0x00; i < numInList(near); i++) {
+		obj it = near[i];
+		obj multi = getMultiSlaveId(it);
+		if (multi == NULL()) {
+			if (isLockedDown(it)) {
+				tile = getLocation(it);
+				setZ(tile, 0x00);
+				if (!isInList(tiles, tile)) {
+					appendToList(tiles, tile);
+				}
+			}
+		} else {
+			if ((multi != house) && !isInList(others, multi)) {
+				appendToList(others, multi);
+			}
+		}
+	}
+	for (i = 0x00; i < numInList(tiles); i++) {
+		tile = tiles[i];
+		if (isWithin(house, tile) && isWithinAny(others, tile)) {
+			if (takesOn(house, tile)) {
+				return(0x01);
+			}
+		}
+	}
+	return(0x00);
+}
+
 function obj Q4X5(int Q65M, loc place) {
 	Q5NG = (0x00 - 0x06);
 	int Q59C = Q4WW(Q65M, 0x00);
@@ -31,6 +100,11 @@ function obj Q4X5(int Q65M, loc place) {
 		string Q5AS;
 		getCurrentTimeStr(Q5AS);
 		setObjVar(Q5AK, "creationtime", Q5AS);
+		if (takesLocked(Q5AK)) {
+			deleteObjectNoFall(Q5AK);
+			Q5NG = (0x00 - 0x0A);
+			return(NULL());
+		}
 	}
 	return(Q5AK);
 }
