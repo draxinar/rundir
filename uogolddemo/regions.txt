@@ -65,15 +65,15 @@ version 64207
   460   608   872    17    25  -127   127            0 NONE_YEW 0 0 0 0 0 Ye Olde Winery
   470   544   808    24    24  -127   127            0 MILL_YEW 0 0 0 0 0 Yew Mill
   480   544   808     8    12  -127   127            0 TOWNRATSMALL_YEW 0 0 0 0 0
-  490   256   759    60    24  -127   127            0 JAIL_YEW 0 0 0 0 0 Yew Prison
-  491   331   800    15    38  -127   127            0 JAIL_YEW 0 0 0 0 0 Yew Prison
-  492   307   784    35    16  -127   127            0 JAIL_YEW 0 0 0 0 0 Yew Prison
-  493   346   831    26    40  -127   127            0 JAIL_YEW 0 0 0 0 0 Yew Prison
+  490   256   759    60    24     0    29            0 JAIL_YEW 0 0 0 0 0 Yew Prison
+  491   331   800    15    38  -127    39            0 JAIL_YEW 0 0 0 0 0 Yew Prison
+  492   307   784    35    16  -127    39            0 JAIL_YEW 0 0 0 0 0 Yew Prison
+  493   346   831    26    40     0    29            0 JAIL_YEW 0 0 0 0 0 Yew Prison
   495   261   764    39    14     0    29            0 JAIL_CELL_YEW 0 0 0 0 0 Yew Prison
   505   313   785    14    14    20    29            0 JAILORSMALL_YEW_1 0 0 0 0 0
   506   352   832     7     7    20    29            0 JAILORSMALL_YEW_1 0 0 0 0 0
-  520   336   871    36    16  -127   127            0 COURT_YEW 0 0 0 0 0 Court of Truth
-  521   344   887    28    17  -127   127            0 COURT_YEW 0 0 0 0 0 Court of Truth
+  520   336   871    36    16     0    29            0 COURT_YEW 0 0 0 0 0 Court of Truth
+  521   344   887    28    17     0    29            0 COURT_YEW 0 0 0 0 0 Court of Truth
   535   372   884    24    20  -127   127            0 GUARD_YEW 0 0 0 0 0 Court of Truth
   536   356   904    40    16  -127   127            0 GUARD_YEW 0 0 0 0 0 Court of Truth
   550   652   993    54    32  -127   127            0 FARM_YEW_4 0 0 0 0 0 a farm in Yew
@@ -151,7 +151,7 @@ version 64207
  1106  2450   450    24     8  -127   127            0 TINKER_MINOC 0 0 0 0 0 Gears and Gadgets in Minoc
  1120  2515   475     8     8  -127   127            0 CARPENTER_MINOC 0 0 0 0 0 The Oak Throne in Minoc
  1121  2507   467     8    16  -127   127            0 CARPENTER_MINOC 0 0 0 0 0 The Oak Throne in Minoc
- 1135  2451   475     8    16  -127   127            0 MINERSGUILD_MINOC 0 0 0 0 0 The Matewan in Minoc
+ 1135  2451   475     8    16  -127    34            0 MINERSGUILD_MINOC 0 0 0 0 0 The Matewan in Minoc
  1145  2451   491     8     8  -127   127            0 JEWELER_MINOC 0 0 0 0 0 The Matewan in Minoc
  1155  2460   483     8     8  -127   127            0 MINER_MINOC 0 0 0 0 0 The Matewan in Minoc
  1165  2416   521    24    16  -127   127            0 TOWNHALL_MINOC 0 0 0 0 0 Minoc Town Hall
@@ -227,7 +227,7 @@ version 64207
  1745  1507  1539    22    14    25    45            0 STABLES_BRITAIN_1 0 0 0 0 0 The Bucking Horse Stables in Britain
  1755  1508  1539    21    14    40    60            0 NONE_BRITAIN_1 0 0 0 0 0 Britain Counselor's Guild
  1765  1416  1544    13    16    30    50            0 BLACKSMITH_BRITAIN_1 0 0 0 0 0 The Hammer and Anvil in Britain
- 1775  1484  1544    16    16    30    90            0 MAGEGUILD_BRITAIN 0 0 0 0 0 The Sorcerer's Delight in Britain
+ 1775  1484  1544    16    16    30    79            0 MAGEGUILD_BRITAIN 0 0 0 0 0 The Sorcerer's Delight in Britain
  1776  1484  1544    16    16    30    89            0 MAGE_BRITAIN_2 0 0 0 0 0 The Sorcerer's Delight in Britain
  1785  1456  1512    16    16    20    40            0 INN_BRITAIN_6 0 0 0 0 0 The North Side Inn in Britain
  1786  1472  1512     8     8    20    40            0 INN_BRITAIN_6 0 0 0 0 0 The North Side Inn in Britain
@@ -320,7 +320,7 @@ version 64207
  2385   744  1394    23    22  -127   127            0 RUINS_1 0 0 0 0 0 ruins
  2395   637  1781   468   251  -127   127            0 PLAINS 31 0 0 0 0 plains near Britain
  2405   100  1280   988   321  -127   127            0 ZOO_FOREST_DARK 27 0 0 0 0
- 2415   709  1473    31    18  -127   127            0 GUARD_1 0 0 0 0 0 a guard post
+ 2415   709  1473    31    18     0    19            0 GUARD_1 0 0 0 0 0 a guard post
  2416   739  1289    22    36  -127   127            0 GUARD_1 0 0 0 0 0 a guard post
  2430   749  1394    18    16  -127   127            0 LICHSMALL 0 0 0 0 0 ruins
  2440   466  1644    22    19  -127   127            0 RUINS_2 0 0 0 0 0 ruins
@@ -462,8 +462,8 @@ version 64207
  3585  2024  2784    16    20  -127   127            0 INN_TRINSIC_2 0 0 0 0 0 The Rusty Anchor in Trinsic
  3586  2026  2804    14     2  -127   127            0 INN_TRINSIC_2 0 0 0 0 0 The Rusty Anchor in Trinsic
  3587  2024  2806    16     7  -127   127            0 INN_TRINSIC_2 0 0 0 0 0 The Rusty Anchor in Trinsic
- 3605  1923  2786    12    22  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
- 3606  1935  2786     7    14  -127   127            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
+ 3605  1924  2786    11    22     0    19            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
+ 3606  1935  2786     7    14     0    19            0 TAVERN_TRINSIC_1 34 0 0 0 0 The Keg and Anchor in Trinsic
  3620  1838  2672    24    16     0    19            0 TINKERGUILD_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
  3621  1838  2672    24    16     0    39            0 TINKER_TRINSIC 0 0 0 0 0 Tinkers Guild in Trinsic
  3630  1884  2645    24    14  -127   127            0 ARMORER_TRINSIC 0 0 0 0 0 Shining Path Armory in Trinsic
@@ -474,9 +474,9 @@ version 64207
  3671  1820  2668    16    16     0    10            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3672  1800  2700    16    16  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3673  1844  2756    20    20     0    29            0 PALADIN_TRINSIC_1 0 0 0 0 0
- 3674  2039  2767    12    15  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
+ 3674  2039  2767    12    15     0    19            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3675  1979  2902    19    19  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
- 3676  2051  2773    17    11  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
+ 3676  2051  2773    17    11     0    19            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3677  1803  2799    16    18  -127   127            0 PALADIN_TRINSIC_1 0 0 0 0 0
  3678  1932  2674    36    42     0    49            0 PALADIN_TRINSIC_2 0 0 0 0 0 Barracks in Trinsic
  3685  1932  2743    12    10  -127   127            0 FIGHTERGUILD_TRINSIC_1 0 0 0 0 0 Brotherhood of Trinsic
@@ -487,13 +487,13 @@ version 64207
  3715  1934  2758    16    10     0    29            0 FIGHTERGUILD_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3716  1934  2758    16    10     0    29            0 FIGHTER_TRINSIC_2 0 0 0 0 0 Honorable Arms in Trinsic
  3717  2016  2744    23     7    30    49            0 WEAPONTRAINER_TRINSIC 0 0 0 0 0 Trinsic Training Hall
- 3725  1992  2714    22    10  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
+ 3725  1992  2714    22    10    30    49            0 LIBRARY_TRINSIC 0 0 0 0 0
  3726  1995  2724    16     4  -127   127            0 LIBRARY_TRINSIC 0 0 0 0 0
  3740  1844  2786    18    14  -127   127            0 PROVISIONER_TRINSIC 0 0 0 0 0 Britannia Provisions in Trinsic
  3741  1847  2821    11    15    10    26            0 PROVISIONER_TRINSIC_2 0 0 0 0 0 Red's Curious Goods in Trinsic
  3750  1877  2803    14    10    10    19            0 BAKER_TRINSIC 0 0 0 0 0 Baked Delights in Trinsic
  3760  1891  2802    15    12     0    19            0 JEWELER_TRINSIC 0 0 0 0 0 Pearl of Trinsic
- 3770  1907  2803    16    10  -127   127            0 HEALER_TRINSIC_1 0 0 0 0 0 Trinsic Healer
+ 3770  1907  2803    16    10  -127    19            0 HEALER_TRINSIC_1 0 0 0 0 0 Trinsic Healer
  3780  1809  2819     9    19     0    19            0 BANK_TRINSIC_2 0 0 0 0 0 Bank of Britannia in Trinsic
  3790  1976  2829     9    16    15    34            0 WEAVER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
  3800  1986  2838     5     7    15    34            0 CLOTHIER_TRINSIC 0 0 0 0 0 Adventurer's Clothing in Trinsic
@@ -720,10 +720,10 @@ version 64207
  5451  3728  1184    24    24  -127   127            0 BARD_NUJELM 0 0 0 0 0 Bardic Guild in Nujel'm
  5460  3760  1184    24    24  -127   127            0 NONE_NUJELM_5 0 0 0 0 0 Counselor's Guild in Nujel'm
  5470  3760  1216    11    23     0    19            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
- 5471  3760  1224    24     8  -127   127            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
- 5472  3760  1220    16    16  -127   127            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
+ 5471  3760  1224    24     8     0    19            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
+ 5472  3760  1220    16    16     0    19            0 TAVERN_NUJELM_1 34 0 0 0 0 Mystical Spirits in Nujel'm
  5490  3728  1248    23     7     0    19            0 TAVERN_NUJELM_2 34 0 0 0 0 The Silver Bow in Nujel'm
- 5491  3728  1248    16    16  -127   127            0 TAVERN_NUJELM_2 34 0 0 0 0 The Silver Bow in Nujel'm
+ 5491  3728  1248    16    16     0    19            0 TAVERN_NUJELM_2 34 0 0 0 0 The Silver Bow in Nujel'm
  5505  3728  1264    24     8     0    19            0 COOK_NUJELM 0 0 0 0 0 The Silver Bow in Nujel'm
  5515  3728  1328    24    16     0    19            0 TAVERN_NUJELM_3 34 0 0 0 0 The Silver Bow in Nujel'm
  5525  3760  1256    14    15     0    19            0 CLOTHIER_NUJELM 0 0 0 0 0 Tailor of the Isle in Nujel'm
@@ -772,7 +772,7 @@ version 64207
  5856  3680  2224     8     6    20    29            0 HEALER_MAGINCIA 0 0 0 0 0 Healer of Magincia
  5870  3696  2208    16    24    20    59            0 MAGEGUILD_MAGINCIA 0 0 0 0 0 Magincia's Magicka
  5871  3696  2208    16    24    20    59            0 MAGE_MAGINCIA 0 0 0 0 0 Magincia's Magicka
- 5880  3720  2216    16    16  -127   127            0 TAVERN_MAGINCIA 34 0 0 0 0 Great Horns Tavern in Magincia
+ 5880  3720  2216    16    16    20    39            0 TAVERN_MAGINCIA 34 0 0 0 0 Great Horns Tavern in Magincia
  5890  3660  2228    12    12  -127   127            0 CLOTHIER_MAGINCIA 0 0 0 0 0 Stitchin' Time in Magincia
  5900  3664  2248     8    14  -127   127            0 SHIPWRIGHT_MAGINCIA 0 0 0 0 0 The Furled Sail in Magincia
  5910  3680  2256     8     6  -127   127            0 FISHERGUILD_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
@@ -781,7 +781,7 @@ version 64207
  5921  3752  2224     8     8  -127   127            0 BAKER_MAGINCIA_2 0 0 0 0 0 Baker's Dozen in Magincia
  5935  3779  2240    29    31     0    49            0 PARLIAMENT_MAGINCIA 0 0 0 0 0 Magincia Parliament
  5945  3680  2248    16     8  -127   127            0 PROVISIONER_MAGINCIA 0 0 0 0 0 Fishermen's Guild & Supplies in Magincia
- 5955  3696  2240    16    12     0    39            0 MERCHANTGUILD_MAGINCIA 0 0 0 0 0 Merchants' Guild in Magincia
+ 5955  3696  2240    16    12     0    22            0 MERCHANTGUILD_MAGINCIA 0 0 0 0 0 Merchants' Guild in Magincia
  5965  3652  2261    44    40  -127   127            0 DOCKS_MAGINCIA 0 0 0 0 0 docks in Magincia
  5975  3528  2098    97    96  -127   127            0 ZOO_JUNGLE_MAGINCIA 29 0 0 0 0
  5985  3554  2132    18    18  -127   127            0 JUSTICE_MAGINCIA 0 0 0 0 0 Magincia Moongate
@@ -808,8 +808,8 @@ version 64207
  6190  3008  3450    12    14  -127   127            0 TAVERN_SERPHOLD 34 0 0 0 0 Fisherman's Brew in Serpents Hold
  6200  2932  3394    20    22  -127   127            0 DOCKS_SERPHOLD_2 0 0 0 0 0 docks in Serpents Hold
  6205  3024  3344    15    12    15    34            0 FIGHTERGUILD_SERPHOLD_2 0 0 0 0 0 Serpent Warrior's in Serpents Hold
- 6210  3048  3384    16    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
- 6211  3048  3384    16    24    15    37            0 FIGHTER_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
+ 6210  3048  3384    15    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
+ 6211  3048  3384    15    24    15    37            0 FIGHTER_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
@@ -923,8 +923,8 @@ version 64207
  7121  4468  1156     8    19     0    19            0 BANK_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7135  4476  1152     4    14     0    19            0 TINKERGUILD_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
  7136  4476  1152     4    14     0    19            0 TINKER_MOONGLOW 0 0 0 0 0 First Bank of Moonglow and Tinkersguild
- 7145  4278   915    54    19     0   127            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
- 7146  4283   944    53    73     0   127            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
+ 7145  4278   915    54    19     0    39            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
+ 7146  4283   944    53    73     0    19            0 LIBRARY_JUSTICE_MOONGLOW 0 0 0 0 0 The Lycaeum in Moonglow
  7160  4377  1015    59    37   -10   127            0 JUSTICE_DOCKS_MOONGLOW 0 0 0 0 0 docks in Moonglow
  7161  4377  1015    59    35   -10   127            0 DOCKS_MOONGLOW 0 0 0 0 0 docks in Moonglow
  7170  4389  1198    47    39     0   127            0 JUSTICE_MOONGLOW_4 0 0 0 0 0 barracks in Moonglow
@@ -1018,7 +1018,7 @@ version 64207
  7670  5197    92     8    10     0    24            0 CLOTHIER_WIND 0 0 0 0 0 Windy Clothes
  7680  5208   115    14     8     0    19            0 HERBALIST_WIND 0 0 0 0 0 Magical Supplies in Wind
  7681  5208   111    10    12     0    19            0 HERBALIST_WIND 0 0 0 0 0 Magical Supplies in Wind
- 7695  5232   135    12    20    15    34            0 LIBRARY_WIND_1 0 0 0 0 0 The Learned Mage in Wind
+ 7695  5232   135    12    20    15    19            0 LIBRARY_WIND_1 0 0 0 0 0 The Learned Mage in Wind
  7705  5258   122     8    14    20    39            0 HEALER_WIND 0 0 0 0 0 Wind Healer
  7715  5237   172    11    11    15    34            0 LIBRARY_WIND_2 0 0 0 0 0 Seat of Knowledge in Wind
  7716  5240   172     8    20    15    34            0 LIBRARY_WIND_2 0 0 0 0 0 Seat of Knowledge in Wind
@@ -1066,7 +1066,7 @@ version 64207
  7994  5495   159    25    33  -127   127            0 GAZERBOSS_DUNGN_SHAME_1 0 0 0 0 0
  7995  5813    76    12    11  -127   127            0 GAZERBOSS_DUNGN_SHAME_2 0 0 0 0 0
  7996  6120   152     7    23  -127   127            0 GAZERBOSS_DUNGN_HYTHLOTH 0 0 0 0 0
- 7997  5432   176    22    22  -127   127            0 EVIL_MAGEBOSS_DUNGN_SHAME_1 0 0 0 0 0
+ 7997  5432   176    22    22  -127    43            0 EVIL_MAGEBOSS_DUNGN_SHAME_1 0 0 0 0 0
  7998  5568   184    22    22  -127   127            0 EVIL_MAGEBOSS_DUNGN_SHAME_2 0 0 0 0 0
  7999  5815    47     9     9  -127   127            0 EVIL_MAGEBOSS_DUNGN_SHAME_3 0 0 0 0 0
  8000  5706     7    30    16  -127   127            0 BLOODELEMENTAL_DUNGN_SHAME_1 0 0 0 0 0
@@ -1149,7 +1149,7 @@ version 64207
  8237  5646     1    30    30  -127   127            0 FIRELEMENTALSMALL_DUNGN_SHAME_7 0 0 0 0 0
  8238  5709   103    30    30  -127   127            0 FIRELEMENTALSMALL_DUNGN_SHAME_8 0 0 0 0 0
  8239  5745    84    30    30  -127   127            0 FIREELEMENTAL_DUNGN_SHAME_9 0 0 0 0 0
- 8240  5426   172    30    30  -127   127            0 EVIL_MAGE_DUNGN_SHAME_1 0 0 0 0 0
+ 8240  5426   172    30    30  -127    43            0 EVIL_MAGE_DUNGN_SHAME_1 0 0 0 0 0
  8241  5562   179    30    30  -127   127            0 EVIL_MAGE_DUNGN_SHAME_2 0 0 0 0 0
  8242  5809    40    20    20  -127   127            0 EVIL_MAGE_DUNGN_SHAME_3 0 0 0 0 0
  8300  5984    96    15    15  -127   127            0 GARGOYLESMALL_DUNGN_HYTHLOTH_1 0 0 0 0 0
@@ -1263,7 +1263,7 @@ version 64207
  8666  5689  1344    40    40  -127   127            0 HELLHOUNDMEDIUM_DUNGN_FIRE 0 0 0 0 0
  8667  5688  1344     6     6  -127   127            0 EFREET_DUNGN_FIRE 0 0 0 0 0
  8668  5648  1310    60    60  -127   127            0 HELLHOUNDSMALL_DUNGN_FIRE_2 0 0 0 0 0
- 8669  5648  1360     6     6     0    43            0 EVIL_MAGE_DUNGN_FIRE_2 0 0 0 0 0
+ 8669  5648  1360     6     6     0    21            0 EVIL_MAGE_DUNGN_FIRE_2 0 0 0 0 0
  8670  5649  1375    10    10  -127   127            0 EVIL_MAGE_DUNGN_FIRE_3 0 0 0 0 0
  8671  5679  1377    20    20  -127   127            0 EVIL_MAGE_DUNGN_FIRE_4 0 0 0 0 0
  8672  5646  1402    20    20  -127   127            0 EVIL_MAGE_DUNGN_FIRE_5 0 0 0 0 0
@@ -1553,7 +1553,7 @@ version 64207
  8994  5175  3920   160   160  -127   127            0 EAGLESMALL_DELUCIA 0 0 0 0 0
  8995  5252  4002    28    20  -127   127            0 CHICKENSMALL_DELUCIA 0 0 0 0 0
  8997  5213  4007    11    11  -127   127            0 PROVISIONER_DELUCIA 0 0 0 0 0
- 8998  5270  3971     7    17  -127   127            0 BANK_DELUCIA 0 0 0 0 0
+ 8998  5270  3971     7    17  -127    58            0 BANK_DELUCIA 0 0 0 0 0
  8999  5223  4002     9     6  -127   127            0 BLACKSMITH_DELUCIA 0 0 0 0 0
  9000  5195  4054     9    19  -127   127            0 INN_DELUCIA 0 0 0 0 0
  9001  5291  4001    13    15  -127   127            0 STABLES_DELUCIA 0 0 0 0 0
