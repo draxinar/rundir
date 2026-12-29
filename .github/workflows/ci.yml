@@ -27,5 +27,8 @@ jobs:
       - name: Verify scripts rebuild and round-trip
         run: ci/check-scripts.sh uotools/wombat
 
+      - name: Check the calls of the scripts
+        run: ci/check-calls.py
+
       - name: Check the table of regions
         run: ci/check-regions.py
