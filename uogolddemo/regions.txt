@@ -419,7 +419,7 @@ version 64207
  3210  1258  2159   284   145  -127   127            0 ZOO_FOREST_DARK_5 27 0 0 0 0 forest south of Britain
  3230  1464  2500    16    16  -127   127            0 RUINS_14 0 0 0 0 0
  3231  1558  2582    21    12  -127   127            0 RUINS_22 0 0 0 0 0 ruins
- 3232  1808  2403    32    26  -127   127            0 RUINS_23 0 0 0 0 0 ruins with a graveyard
+ 3232  1808  2403    32    26  -127   127            0 RUINS_23 0 0 0 0 0
  3250  1034  2304   757   561  -127   127            0 DARKFOREST_TRINSIC 27 0 0 0 0 forest between Skara Brae and Trinsic
  3260   910  2561   317   190  -127   127            0 ZOO_FOREST_NOTNEARTOWN_4 27 0 0 0 0 forest near Destard
  3270  1286  2865   505   709  -127   127            0 JUNGLE_TRINSIC 29 0 0 0 0 Trinsic jungles
@@ -594,7 +594,7 @@ version 64207
  4541  2234  2032   330   368  -127   127            0 OCEAN 32 0 0 0 0
  4542  2576  2032   112   314  -127   127            0 OCEAN 32 0 0 0 0
  4543  1031  3084   102   142  -127   127            0 ZOO_FOREST_NOTNEARTOWN_DRAGON 27 0 0 0 0 Dragon Isle
- 4550  1042  3126    24    20  -127   127            0 RUINS_20 0 0 0 0 0 ruins on Dragon Isle
+ 4550  1042  3126    24    20  -127   127            0 RUINS_20 0 0 0 0 0
  4560  2098  3876   118   148  -127   127            0 ZOO_JUNGLE_AMOEBA 29 0 0 0 0 Amoeba Island
  4570  2382  3866   172   192  -127   127            0 ZOO_JUNGLE_VALOR 29 0 0 0 0 Valor Island
  4580  2487  3926    10    10  -127   127            0 NONE_VALOR 0 0 0 0 0 Valor Shrine
@@ -1575,11 +1575,11 @@ version 64207
  9020  5732  3217    10    10  -127   127            0 HEALER_PAPUA 0 0 0 0 0
  9021  5686  3204    10    10  -127   127            0 CARPENTER_PAPUA 0 0 0 0 0 The Carpentry House in Papua
  9022  5731  3258    10    10  -127   127            0 PROVISIONER_PAPUA 0 0 0 0 0 Adventure Outfitters in Papua
- 9023  2396   197    11    23  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 cave north of Minoc
+ 9023  2396   197    11    23  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0
  9024  6085  3674    23    24  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 clearing far east of Delucia
- 9025  1945  2055    50    25  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 marble hall south of Britain
+ 9025  1945  2055    50    25  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0
  9026  5120  3138    20    12  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 cave west of Terathan Keep
- 9027  2480  3564    30    40  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple isle south of Trinsic
+ 9027  2480  3564    30    40  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0
  9028  5897  4060    20    19  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 temple east of Delucia
  9029  5662  2384    32    26  -127   127            0 JUSTICE_PASSAGE 0 0 0 0 0 lighthouse north of the desert
  9030  5271  4002     9    20  -127   127            0 COTTON_DELUCIA 0 0 0 0 0 A Cotton Field in Delucia
