@@ -22565,6 +22565,88 @@
 <region         { DUNGN 0 } >
 <regionlimit    { DUNGN 3 } >
 <@@@ END @@@>
+<1632>
+# sulfurous ash reagent, in the woods
+<type           ITEM SULFUROUS_ASH_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    DUNGEONS>
+<resource       production  2  0    MAGIC>
+<resource       production  1  0    SULPHEROUS ASH>
+<@@@ END @@@>
+<1633>
+# ginseng reagent, in the woods
+<type           ITEM GINSENG_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    GRASS>
+<resource       production  2  0    MAGIC>
+<resource       production  1  0    GINSENG>
+<@@@ END @@@>
+<1634>
+# garlic reagent, in the woods
+<type           ITEM GARLIC_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    FOLIAGE>
+<resource       production  1  0    MAGIC>
+<resource       production  1  0    GARLIC>
+<@@@ END @@@>
+<1635>
+# blood moss reagent, in the woods
+<type           ITEM BLOOD_MOSS_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    SWAMP>
+<resource       food        1  1    FOREST>
+<resource       production  3  0    MAGIC>
+<resource       production  2  0    BLOOD_MOSS>
+<@@@ END @@@>
+<1636>
+# mandrake reagent, in the woods
+<type           ITEM MANDRAKE_ROOT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    SWAMP>
+<resource       food        1  1    FOREST>
+<resource       production  2  0    MAGIC>
+<resource       production  2  0    MANDRAKE>
+<@@@ END @@@>
+<1637>
+# nightshade reagent, in the woods
+<type           ITEM NIGHTSHADE_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    FOREST>
+<resource       production  2  0    MAGIC>
+<resource       production  1  0    NIGHTSHADE>
+<@@@ END @@@>
+<1638>
+# spider silk reagent, in the woods
+<type           ITEM SPIDER_SILK_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    DUNGEONS>
+<resource       production  1  0    MAGIC>
+<resource       production  1  0    SPIDER_SILK>
+<@@@ END @@@>
+<1639>
+# black pearl reagent, in the woods
+<type           ITEM BLACK_PEARL_REAGENT>
+<frequency      333>
+<region         { REAGLARGE 0 REAGMEDIUM 0 REAGSMALL 0 } >
+<regionlimit    { REAGLARGE 20 REAGMEDIUM 8 REAGSMALL 3 } >
+<resource       food        1  1    SAND>
+<resource       production  3  0    MAGIC>
+<resource       production  2  0    BLACK_PEARL>
+<@@@ END @@@>
 <1700>
 # House deed template
 <type         ITEM open_map>
