@@ -128,6 +128,30 @@ function int holdsLocked(obj box) {
 	return(0x00);
 }
 
+function int putOut(obj guest) {
+	loc front = getLocation(this);
+	setY(front, getY(front) + 0x03);
+	loc place;
+	int i;
+	int z;
+	for (int away = 0x00; away < 0x10; away++) {
+		for (int dir = 0x00; dir < 0x08; dir++) {
+			place = front;
+			for (i = 0x00; i < away; i++) {
+				moveDir(place, dir);
+			}
+			if (isInMap(place) && (multiAround(place) == NULL())) {
+				z = findGoodZ(place, getZ(front) - 0x10, getZ(front) + 0x10, getHeight(guest), 0x01);
+				if (z != (0x00 - 0x80)) {
+					setZ(place, z);
+					return(teleport(guest, place));
+				}
+			}
+		}
+	}
+	return(0x00);
+}
+
 trigger targetobj {
 	if (!hasObjVar(this, "cmdAction")) {
 		return(0x01);
@@ -234,6 +258,12 @@ trigger targetobj {
 			systemMessage(speaker, "This person is already banned!");
 			return(0x01);
 		}
+		if (inside) {
+			if (!putOut(usedon)) {
+				systemMessage(speaker, "You cannot eject this person!");
+				return(0x01);
+			}
+		}
 		appendToList(banned, usedon);
 		setObjVar(multi, "bannedPlayers", banned);
 		string name = getName(usedon);
@@ -241,13 +271,6 @@ trigger targetobj {
 		concat(msg, " has been banned from this house.");
 		systemMessage(speaker, msg);
 		systemMessage(usedon, "You have been banned from this house.");
-		if (inside) {
-			loc banLoc = getLocation(this);
-			moveDir(banLoc, 0x04);
-			moveDir(banLoc, 0x04);
-			moveDir(banLoc, 0x04);
-			teleport(usedon, banLoc);
-		}
 		return(0x01);
 	}
 	if (action == 0x08) {
@@ -255,11 +278,10 @@ trigger targetobj {
 			systemMessage(speaker, "You cannot eject that from the house!");
 			return(0x01);
 		}
-		loc banLoc = getLocation(this);
-		moveDir(banLoc, 0x04);
-		moveDir(banLoc, 0x04);
-		moveDir(banLoc, 0x04);
-		teleport(usedon, banLoc);
+		if (!putOut(usedon)) {
+			systemMessage(speaker, "You cannot eject this person!");
+			return(0x01);
+		}
 		string name = getName(usedon);
 		string msg = name;
 		concat(msg, " has been ejected from this house.");

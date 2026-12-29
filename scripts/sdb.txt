@@ -9355,3 +9355,9 @@ holdsLocked
 "This container has locked down items in it.  Release them first."
 flag
 up
+putOut
+guest
+front
+away
+dir
+"You cannot eject this person!"
