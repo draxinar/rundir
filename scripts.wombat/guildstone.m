@@ -283,6 +283,9 @@ function void forgetGone() {
 	while (indexOf(candidates, nobody) >= 0x00) {
 		refuse(indexOf(candidates, nobody));
 	}
+	while (isInList(accepted, nobody)) {
+		removeSpecificItem(accepted, nobody);
+	}
 	while (isInList(challenged, nobody)) {
 		removeSpecificItem(challenged, nobody);
 	}
