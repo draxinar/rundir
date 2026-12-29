@@ -251,8 +251,8 @@ version 64207
  1940  1428  1591    13     8    20    40            0 WOODWORKER_BRITAIN_1 0 0 0 0 0 The Saw Horse in Britain
  1950  1428  1608    13     8    20    40            0 TANNER_BRITAIN 0 0 0 0 0 The Best Hides of Britain
  1960  1468  1608    12     8    20    40            0 HEALER_BRITAIN 0 0 0 0 0 Healer of Britain
- 1970  1464  1664     8    12     0    20            0 PROVISIONER_BRITAIN 0 0 0 0 0 Britain's Premier Provisioners and Fish Shoppe
- 1980  1480  1664     8    12     0    20            0 FISHER_BRITAIN 0 0 0 0 0 Britain's Premier Provisioners and Fish Shoppe
+ 1970  1464  1664     8    12     0    20            0 PROVISIONER_BRITAIN 0 0 0 0 0 Britain's Premier Provisioners
+ 1980  1480  1664     8    12     0    20            0 FISHER_BRITAIN 0 0 0 0 0 Britain's Premier Fish Shoppe
  1990  1496  1656    12     8    27    47            0 ALCHEMIST_BRITAIN_1 0 0 0 0 0 Ethereal Goods in Britain
  1991  1496  1665     8     4    27    47            0 ALCHEMIST_BRITAIN_1 0 0 0 0 0 Ethereal Goods in Britain
  2005  1466  1683     8    12     0    20            0 CLOTHIER_BRITAIN_1 0 0 0 0 0 The Lord's Clothiers in Britain
@@ -577,7 +577,7 @@ version 64207
  4406  1424  3984     8     8  -127   127            0 MAGE_JHELOM 0 0 0 0 0 Jhelom Mage
  4420  1440  3976    16     8  -127   127            0 JEWELER_JHELOM_2 0 0 0 0 0 The Pearl of Jhelom
  4421  1440  3984     8     8  -127   127            0 JEWELER_JHELOM_2 0 0 0 0 0 The Pearl of Jhelom
- 4435  1448  4000    16     8  -127   127            0 CLOTHIER_JHELOM_2 0 0 0 0 0 Adventurer's Needle in Jhelom
+ 4435  1448  4000    16     8  -127   127            0 CLOTHIER_JHELOM_2 0 0 0 0 0 Jhelom's Fine Tailoring
  4445  1448  4024    16     8  -127   127            0 BUTCHER_JHELOM 0 0 0 0 0 Finest Cuts in Jhelom
  4455  1385  3729    28    30   -21    -1            0 HOUSING_NO_DUELPIT_JHELOM 0 0 0 0 0 Jhelom Fighting Pits
  4456  1385  3729    28    30   -21    -1            0 DUELPIT_JHELOM 0 0 0 0 0 Jhelom Fighting Pits
@@ -725,7 +725,7 @@ version 64207
  5490  3728  1248    23     7     0    19            0 TAVERN_NUJELM_2 34 0 0 0 0 The Silver Bow in Nujel'm
  5491  3728  1248    16    16     0    19            0 TAVERN_NUJELM_2 34 0 0 0 0 The Silver Bow in Nujel'm
  5505  3728  1264    24     8     0    19            0 COOK_NUJELM 0 0 0 0 0 The Silver Bow in Nujel'm
- 5515  3728  1328    24    16     0    19            0 TAVERN_NUJELM_3 34 0 0 0 0 The Silver Bow in Nujel'm
+ 5515  3728  1328    24    16     0    19            0 TAVERN_NUJELM_3 34 0 0 0 0 Restful Slumber in Nujel'm
  5525  3760  1256    14    15     0    19            0 CLOTHIER_NUJELM 0 0 0 0 0 Tailor of the Isle in Nujel'm
  5535  3800  1272     8    16  -127   127            0 DOCKS_NUJELM 0 0 0 0 0 docks in Nujel'm
  5545  3728  1288    24    40     0    39            0 INN_NUJELM 0 0 0 0 0 Restful Slumber in Nujel'm
@@ -788,7 +788,7 @@ version 64207
  5995  2760  3318   322   322  -127   127            0 NONE_ISLE_OF_DEEDS 0 0 0 0 0 Isle of Deeds
  6005  2868  3324   205   195  -127   127            0 JUSTICE_SERPHOLD 0 0 0 0 0 Serpents Hold
  6006  2868  3324   205   195  -127   127            0 CITY_SERPHOLD 19 0 0 0 0 Serpents Hold
- 6015  2896  3512    16     7  -127   127            0 STABLES_SERPHOLD_1 0 0 0 0 0 Serpents Hold Stablery
+ 6015  2896  3512    16     7  -127   127            0 STABLES_SERPHOLD_1 0 0 0 0 0 Island Stables in Serpents Hold
  6025  2874  3466    11    11  -127   127            0 BANK_SERPHOLD 0 0 0 0 0 Bank in Serpents Hold
  6040  2904  3480     8    16  -127   127            0 BUTCHER_SERPHOLD 0 0 0 0 0 Serpent Hold Meats
  6050  2928  3504     8     8  -127   127            0 TINKER_SERPHOLD 0 0 0 0 0 Tinker of the Isle in Serpents Hold
@@ -811,7 +811,7 @@ version 64207
  6210  3048  3384    15    24    15    37            0 FIGHTERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6211  3048  3384    15    24    15    37            0 FIGHTER_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
  6220  3048  3384    16    24    28   127            0 RANGERGUILD_SERPHOLD 0 0 0 0 0 Warriors' Guild in Serpents Hold
- 6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Serpents Hold Stablery
+ 6230  2896  3520    15    13  -127   127            0 STABLES_SERPHOLD_2 0 0 0 0 0 Island Stables in Serpents Hold
  6240  3024  3464    15    15  -127   127            0 STABLES_SERPHOLD_3 0 0 0 0 0 Serpents Hold Stablery
  6245  2872  3496    16    16  -127   127            0 CLOTHIER_SERPHOLD 0 0 0 0 0 Silver Serpent Tailors in Serpents Hold
  6250  2765  3434   103   128  -127   127            0 ZOO_JUNGLE_ISLE_OF_DEEDS 29 0 0 0 0
@@ -1058,8 +1058,8 @@ version 64207
  7985  5632     8   256   128  -127   127            0 SHAME 26 0 0 0 0 Shame
  7986  5888     8   256   256  -127   127            0 HYTHLOTH 26 0 0 0 0 Hythloth
  7987  5632   512   256   160  -127   127            0 WRONG 26 0 0 0 0 Wrong
- 7989  2654  2189    10    10  -127   127            0 THIEVES_BUCDEN 0 0 0 0 0 Thieves Guild in Buccaneer's Den
- 7990  2654  2189    10    10  -127   127            0 THIEVESGUILD_BUCDEN 0 0 0 0 0 Thieves Guild in Buccaneer's Den
+ 7989  2654  2189    10    10  -127   127            0 THIEVES_BUCDEN 0 0 0 0 0 Pirate's Den in Buccaneer's Den
+ 7990  2654  2189    10    10  -127   127            0 THIEVESGUILD_BUCDEN 0 0 0 0 0 Pirate's Den in Buccaneer's Den
  7991  5303   735    26    26  -127   127            0 ELDERLICHE_DUNGN_DECEIT 0 0 0 0 0
  7992  5154   196    14    21  -127   127            0 ELDERLICHE_WIND 0 0 0 0 0
  7993  5546   813    25    24  -127   127            0 ELDEROGRE_DUNGN_DESPISE 0 0 0 0 0
