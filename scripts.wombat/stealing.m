@@ -22,7 +22,7 @@ function int Q4ZF(obj item) {
 function int isInSecure(obj item) {
 	obj box = containedBy(item);
 	while (box != NULL()) {
-		if (isLockedDown(box) && hasObjVar(box, "securedBy")) {
+		if (isSecure(box)) {
 			return(0x01);
 		}
 		box = containedBy(box);

@@ -12,7 +12,7 @@ function int Q4A0(obj user, obj usedon) {
 
 function int Q4KM(obj user, obj usedon) {
 	int Q5NC = 0x00;
-	if (hasObjVar(usedon, "securedBy")) {
+	if (isSecure(usedon)) {
 		systemMessage(user, "You cannot cast this on a secure item.");
 		Q5UQ(this);
 		return(Q5NC);

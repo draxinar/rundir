@@ -198,6 +198,7 @@ trigger targetobj {
 			systemMessage(speaker, text);
 			return(0x01);
 		}
+		removeObjVar(usedon, "securedBy");
 		attachScript(usedon, "lockdown");
 		systemMessage(speaker, "Locked down!");
 		return(0x01);
@@ -222,7 +223,7 @@ trigger targetobj {
 		return(0x01);
 	}
 	if (action == 0x03) {
-		if (hasObjVar(usedon, "securedBy") && hasScript(usedon, "lockdown")) {
+		if (isSecure(usedon)) {
 			systemMessage(speaker, "This is already secure!");
 			return(0x01);
 		}

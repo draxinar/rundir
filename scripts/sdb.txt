@@ -9376,3 +9376,4 @@ visit
 "mayReach"
 visitor
 entry
+isSecure

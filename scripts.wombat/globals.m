@@ -439,6 +439,10 @@ function int isLockedDown(obj it) {
 	return(hasScript(it, "lockdown") || hasScript(it, "trashbarrel"));
 }
 
+function int isSecure(obj it) {
+	return(isLockedDown(it) && hasObjVar(it, "securedBy"));
+}
+
 function int isDenied(obj it, obj user) {
 	obj holder = getTopmostContainer(it);
 	if ((holder != user) && (isMobile(holder) || !canSeeObj(user, it))) {

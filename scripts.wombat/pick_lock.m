@@ -21,7 +21,7 @@ trigger targetobj {
 		bark(user, "I am too far away to do that.");
 		return(0x00);
 	}
-	if (hasObjVar(usedon, "securedBy")) {
+	if (isSecure(usedon)) {
 		systemMessage(user, "That is secure.");
 		return(0x00);
 	}

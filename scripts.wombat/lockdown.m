@@ -2,7 +2,7 @@ inherits housestuff;
 
 function int isSecureFrom(obj it, obj user) {
 	while (it != NULL()) {
-		if (hasObjVar(it, "securedBy")) {
+		if (isSecure(it)) {
 			obj house = multiAround(getLocation(it));
 			return((house != NULL()) && !Q4X6(house, user) && !isEditing(user));
 		}
