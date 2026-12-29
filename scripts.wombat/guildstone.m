@@ -1133,8 +1133,11 @@ trigger message("otherGuildsUpdate") {
 	string name;
 	for (int i = 0x00; i < numInList(all); i++) {
 		stone = oprlist(all[i], 0x00);
-		name = oprlist(all[i], 0x01);
-		learn(stone, name);
+		if (stone != this) {
+			name = oprlist(all[i], 0x01);
+			appendToList(others, stone);
+			appendToList(otherNames, name);
+		}
 	}
 	return(0x01);
 }
