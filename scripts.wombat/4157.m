@@ -40,7 +40,7 @@ trigger targetobj {
 		}
 	}
 	if (!Q4Z2(Q66P)) {
-		if (isLockedFast(usedon, user)) {
+		if (isDenied(usedon, user)) {
 			return(0x00);
 		}
 	}

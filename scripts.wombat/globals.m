@@ -439,16 +439,25 @@ function int isLockedDown(obj it) {
 	return(hasScript(it, "lockdown") || hasScript(it, "trashbarrel"));
 }
 
-function int isLockedFast(obj it, obj user) {
+function int isDenied(obj it, obj user) {
+	obj holder = getTopmostContainer(it);
+	if ((holder != user) && (isMobile(holder) || !canSeeObj(user, it))) {
+		systemMessage(user, "I can't reach that.");
+		return(0x01);
+	}
 	if (isLockedDown(it)) {
 		systemMessage(user, "That is locked down.");
 		return(0x01);
+	}
+	if (hasScript(holder, "lockdown")) {
+		list visit = it, user;
+		return(!messageret(user, holder, "mayReach", visit));
 	}
 	return(0x00);
 }
 
 function int isReserved(obj it, obj user, string text) {
-	if (isLockedFast(it, user)) {
+	if (isDenied(it, user)) {
 		return(0x01);
 	}
 	if (isAtHome(it)) {

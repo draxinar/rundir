@@ -9371,3 +9371,7 @@ isRested
 rested
 "I can't reach that."
 least
+isDenied
+visit
+"mayReach"
+visitor

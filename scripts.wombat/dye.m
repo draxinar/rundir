@@ -30,7 +30,7 @@ trigger targetobj {
 		systemMessage(user, "You can't see that.");
 		return(0x00);
 	}
-	if (isLockedFast(usedon, user)) {
+	if (isDenied(usedon, user)) {
 		return(0x00);
 	}
 	if (Q49X(usedon)) {

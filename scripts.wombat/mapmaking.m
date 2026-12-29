@@ -39,7 +39,7 @@ trigger targetobj {
 		barkTo(usedon, user, "You cannot overwrite this carefully hand-drawn map!");
 		return(0x00);
 	}
-	if (isLockedFast(usedon, user)) {
+	if (isDenied(usedon, user)) {
 		return(0x00);
 	}
 	Q60G = usedon;

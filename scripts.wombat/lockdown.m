@@ -71,6 +71,12 @@ trigger objaccess(0x08) {
 	return(!refuses(usedon, user));
 }
 
+trigger message("mayReach") {
+	obj it = args[0x00];
+	obj visitor = args[0x01];
+	return(!refuses(it, visitor));
+}
+
 trigger wasgotten {
 	if (hasScript(this, "lockdown") && !isHeld()) {
 		removeObjVar(this, "securedBy");

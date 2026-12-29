@@ -244,7 +244,7 @@ trigger targetobj {
 		return(0x00);
 	} else {
 		if (getObjType(usedon) == 0x0F0E) {
-			if (isLockedFast(usedon, user)) {
+			if (isDenied(usedon, user)) {
 				return(0x00);
 			}
 			actionBark(user, 0x22, "*You pour the completed potion into the bottle.*", "*" + getName(user) + " pours the completed potion into a bottle.*");

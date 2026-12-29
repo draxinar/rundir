@@ -32,7 +32,7 @@ function int Q43D(obj user, obj usedon) {
 		bark(user, "I cannot mark that object.");
 		return(0x00);
 	}
-	if (isLockedFast(usedon, user)) {
+	if (isDenied(usedon, user)) {
 		return(0x00);
 	}
 	if (isOnAnyMulti(user)) {

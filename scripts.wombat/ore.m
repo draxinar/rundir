@@ -60,7 +60,7 @@ trigger targetobj {
 	}
 	if (Q66P > 0x19B6) {
 		if (Q66P < 0x19BB) {
-			if (isLockedFast(usedon, user)) {
+			if (isDenied(usedon, user)) {
 				return(0x00);
 			}
 			Q4ZU = 0x01;

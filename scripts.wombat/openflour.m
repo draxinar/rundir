@@ -18,7 +18,7 @@ trigger use {
 }
 
 trigger targetobj {
-	if ((usedon == NULL()) || isLockedFast(usedon, user)) {
+	if ((usedon == NULL()) || isDenied(usedon, user)) {
 		if (hasObjVar(this, "inUse")) {
 			removeObjVar(this, "inUse");
 		}

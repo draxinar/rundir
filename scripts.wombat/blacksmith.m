@@ -294,7 +294,7 @@ trigger targetobj {
 		return(0x00);
 	}
 	if (isWeapon(usedon) && hasResource(usedon, resourceTypeToId("metal"))) {
-		if (isLockedFast(usedon, user)) {
+		if (isDenied(usedon, user)) {
 			return(0x00);
 		}
 		if (isInContainer(usedon)) {
