@@ -12,6 +12,14 @@ trigger callback(0x66) {
 	return(0x00);
 }
 
+function int isRested(obj user) {
+	if (!hasObjVar(user, "timeInCamp")) {
+		return(0x00);
+	}
+	int rested = getObjVar(user, "timeInCamp");
+	return(rested > 0x0F);
+}
+
 trigger use {
 	if (isInContainer(this)) {
 		return(0x00);
@@ -23,14 +31,11 @@ trigger use {
 	switch(Q62A) {
 	case 0x0A55
 	case 0x0A56
-		if (hasObjVar(user, "timeInCamp")) {
-			int Q633 = getObjVar(user, "timeInCamp");
-			if (Q633 > 0x0F) {
-				list Q59P;
-				appendToList(Q59P, 0x00);
-				appendToList(Q59P, "Using a bedroll in the safety of a camp will log you out of the game safely. If this is what you wish to do, click in the box at left, and then select Continue. Otherwise, hit the Cancel button to avoid logging out.");
-				selectType(user, this, 0x39, "Logging out via camping.", Q59P);
-			}
+		if (isRested(user)) {
+			list Q59P;
+			appendToList(Q59P, 0x00);
+			appendToList(Q59P, "Using a bedroll in the safety of a camp will log you out of the game safely. If this is what you wish to do, click in the box at left, and then select Continue. Otherwise, hit the Cancel button to avoid logging out.");
+			selectType(user, this, 0x39, "Logging out via camping.", Q59P);
 		}
 		int bedroll = getObjType(this);
 		sfx(Q4VS, 0x57, 0x00);
@@ -68,7 +73,11 @@ trigger use {
 }
 
 trigger typeselected(0x39) {
-	if (listindex == 0x00) {
+	if ((listindex == 0x00) || !isRested(user) || isInContainer(this) || isLockedDown(this)) {
+		return(0x00);
+	}
+	if ((getDistanceInTiles(getLocation(user), getLocation(this)) > 0x02) || !canSeeObj(user, this)) {
+		systemMessage(user, "I can't reach that.");
 		return(0x00);
 	}
 	switch(objtype) {
