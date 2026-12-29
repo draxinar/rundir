@@ -118,10 +118,20 @@ function string Q4RI(string Q5NW) {
 	return("somewhere");
 }
 
+function int isAtGoal(string goal, loc place) {
+	if (isInArea(goal, place, 0x00)) {
+		return(0x01);
+	}
+	if (goal == "city_ocllo") {
+		return(isInArea("town_ocllo", place, 0x00));
+	}
+	return(0x00);
+}
+
 function string Q5I5(obj this) {
 	list Q5JT = "city_bucden", "city_jhelom", "city_serphold", "city_nujelm", "city_trinsic", "city_skara", "city_ocllo", "city_magincia", "city_moonglow", "city_britain", "city_cove", "city_vesper", "city_minoc", "city_yew";
 	string dest = Q5JT[random(0x00, numInList(Q5JT) - 0x01)];
-	if (isInArea(dest, getLocation(this), 0x00)) {
+	if (isAtGoal(dest, getLocation(this))) {
 		dest = Q5I5(this);
 	}
 	return(dest);
@@ -219,7 +229,7 @@ trigger callback(0x01) {
 		return(0x01);
 	}
 	obj escort = getObjVar(this, "myEscort");
-	if (!isInArea(Q4O8, getLocation(this), 0x00)) {
+	if (!isAtGoal(Q4O8, getLocation(this))) {
 		Q4DE = Q4DE + 0x01;
 		if (Q4DE > 0x06) {
 			Q4DE = 0x00;

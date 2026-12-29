@@ -76,6 +76,16 @@ function string Q4RI(string Q5NW) {
 	return("an inn");
 }
 
+function int isAtGoal(string goal, loc place) {
+	if (isInArea(goal, place, 0x00)) {
+		return(0x01);
+	}
+	if ((goal == "city") || (goal == "city_ocllo")) {
+		return(isInArea("town_ocllo", place, 0x00));
+	}
+	return(0x00);
+}
+
 trigger creation {
 	disableBehaviors(this);
 	setObjVar(this, "isPrisoner", 0x01);
@@ -178,7 +188,7 @@ trigger speech("*") {
 }
 
 trigger callback(0x01) {
-	if (!isInArea(Q5L1, getLocation(this), 0x00)) {
+	if (!isAtGoal(Q5L1, getLocation(this))) {
 		callBack(this, 0x05, 0x01);
 		return(0x01);
 	}

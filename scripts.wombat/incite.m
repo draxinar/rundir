@@ -142,7 +142,7 @@ trigger targetobj {
 			if (!getCompileFlag(0x01)) {
 				callGuards(user, getLocation(user), 0x02);
 			}
-			if (!isInArea("city", getLocation(user), 0x00)) {
+			if ((!isInArea("city", getLocation(user), 0x00)) && (!isInArea("town_ocllo", getLocation(user), 0x00))) {
 				attack(attacker, user);
 			}
 			return(0x00);

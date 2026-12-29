@@ -9406,3 +9406,6 @@ multiOf
 takesLocked
 tiles
 " can not be created here.  It would take over what is locked down in another house."
+isAtGoal
+goal
+"town_ocllo"
