@@ -927,6 +927,10 @@ trigger genericgump(0x09) {
 		systemMessage(user, "You have already declared war against that guild.");
 		return(0x00);
 	}
+	if (hasCallback(this, 0x04)) {
+		systemMessage(user, "Your guild has declared peace within the last hour.");
+		return(0x00);
+	}
 	appendToList(challenged, stone);
 	list args;
 	multimessage(stone, "warDeclared", args);
@@ -945,6 +949,7 @@ trigger genericgump(0x0A) {
 	list args;
 	multimessage(stone, "peaceDeclared", args);
 	tell("guildMessage", "Your guild has declared peace with " + nameOf(stone) + ".");
+	callback(this, 0x0E10, 0x04);
 	refresh();
 	open(user, 0x02, 0x00);
 	return(0x00);
