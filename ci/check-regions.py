@@ -5,7 +5,7 @@ A row gives a box and a name. The server takes the first tag of
 bank/templatestable.dat that begins the name and ends there or at an
 underscore, and makes the creatures of that tag in the box.
 
-Eleven rules hold:
+Fourteen rules hold:
   1. Map:    the box lies on the map.
   2. Tag:    each row has a tag, unless QUIET has the start of its name.
   3. Longer: the first tag is the longest one, unless the row is in HIDDEN.
@@ -13,7 +13,9 @@ Eleven rules hold:
              cuts it at the border and gives each part all the creatures.
   5. Once:   a box appears once for each tag.
   6. Room:   a box has a free tile for each of its people.
-  7. Words:  the last column, which players read on a rune, is no number.
+  7. Words:  the last column, which players read on a rune, is no number and
+             has at most 40 letters, or 39 in a row with music. The server cuts
+             further ones off.
   8. Zoo:    the boxes ZOO_MOONGLOW cover each cage of the zoo. By that name
              monster.m keeps creatures from roaming and from being tamed.
   9. Music:  taverns, dungeons, jungles, swamps and seas play their own. The sea
@@ -22,6 +24,11 @@ Eleven rules hold:
              drops any other row. A name of 40 letters runs into its box.
  11. Dead:   a monster has a production. The server waits 17 minutes until it
              makes a dead one again. One that produces nothing is soon back.
+ 12. Town:   each town but Cove has a bank, and guards watch each bank but that
+             of Buccaneer's Den.
+ 13. Guards: at most a tenth of a box with monsters is guarded.
+ 14. Floor:  at most a quarter of a room with people is the space under its
+             floor. The server puts all but shopkeepers on the lowest level.
 
 usage: ci/check-regions.py [rundir]
 """
@@ -34,7 +41,8 @@ from pathlib import Path
 
 # Rows for rules of the land, for places alone, and for further rooms of a shop.
 QUIET = set("""BRITANNIA COOK COUNCIL DUNGEONS HOUSING ISLAND JUSTICE KHALDUN
-LOSTLANDS MARKET MINER MINTER NO NONE PARLIAMENT TOWN WEAVER ZOO_MOONGLOW""".split())
+LOSTLANDS MARKET MINER MINTER NO NONE NOSPAWN NOSPELL PARLIAMENT SAFELO
+TELEPORTATION TOWN WEAVER ZOO_MOONGLOW""".split())
 
 # Rows of Origin's own, where a shorter tag comes first in Origin's table too.
 HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
@@ -42,7 +50,9 @@ HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
 # Monsters of Origin's own that produce nothing: the ghosts.
 IDLE = {530}
 
-MUSIC = {"DUNGN": 26, "JUNGLE": 29, "OCEAN": 32, "SWAMP": 33, "TAVERN": 34}
+MUSIC = {"DUNGN": [26], "JUNGLE": [29], "OCEAN": [32], "SWAMP": [33], "TAVERN": [34, 35, 36, 37]}
+
+VERSION = "version 64207"  # The server reads the columns of a row by it.
 
 MAP_WIDTH, MAP_HEIGHT = 6144, 4096  # tiles, in blocks of 8 x 8
 LAND_GROUP = 4 + 32 * 26
@@ -50,6 +60,8 @@ ITEM_GROUP = 4 + 32 * 37
 IMPASSABLE, SURFACE, BRIDGE = 0x40, 0x200, 0x400
 NOTHING = {2, 0x1DB} | set(range(0x1AE, 0x1B6))  # land that is a hole
 HEAD = 16  # the height of a person
+STOREY = 20  # from one floor of a house to the next
+ROOM = 64 * 64  # tiles, more than the largest house has
 
 
 def read_templates(path):
@@ -59,8 +71,11 @@ def read_templates(path):
         yield int(number), body
 
 
+Kind = namedtuple("Kind", "limit human keeper monster")
+
+
 def read_tags(templates):
-    """Return for each tag, in the server's order, its templates as {number: (limit, human)}."""
+    """Return for each tag, in the server's order, its templates as {number: Kind}."""
     tags = {}
     for number, body in templates:
         region = re.search(r"^<region\s+([^>]*)>", body, re.M)
@@ -70,8 +85,10 @@ def read_tags(templates):
         words = re.findall(r"[^\s{}]+", limit[1].upper()) if limit else []
         limits = dict(zip(words[::2], map(int, words[1::2])))
         human = re.search(r"^<type\s+\w+\s+40[01]\b", body, re.M) is not None
+        keeper = re.search(r"^<type\s+SHOPKEEPER\b", body, re.M) is not None
+        monster = re.search(r"^<alignment\s+EVIL>", body, re.M) is not None
         for tag in re.findall(r"[^\s{}]+", region[1].upper())[::2]:
-            tags.setdefault(tag, {})[number] = max(limits.get(tag, 1), 1), human
+            tags.setdefault(tag, {})[number] = Kind(max(limits.get(tag, 1), 1), human, keeper, monster)
     return tags
 
 
@@ -80,7 +97,10 @@ Row = namedtuple("Row", "number box name music words")
 
 def read_rows(path):
     """Yield the rows. A box is (x, y, width, height, lowest, highest)."""
-    for number, line in enumerate(path.read_text(encoding="latin-1").splitlines()[1:], 2):
+    lines = path.read_text(encoding="latin-1").splitlines()
+    if lines[:1] != [VERSION]:
+        sys.exit(f"check-regions.py: {path}:1: want {VERSION}")
+    for number, line in enumerate(lines[1:], 2):
         fields = line.split()
         if len(fields) < 14:
             sys.exit(f"check-regions.py: {path}:{number}: a row has 14 fields and a name for players")
@@ -149,6 +169,39 @@ class World:
                 free += any(lowest <= z < highest for z in self.floors(i, j))
         return free >= wanted
 
+    def under_floor(self, box):
+        """Return which part of box puts people into the space under a floor."""
+        x, y, width, height, lowest, highest = box
+        under = places = 0
+        for i in range(x, x + width):
+            for j in range(y, y + height):
+                levels = sorted(z for z in self.floors(i, j) if lowest <= z < highest)
+                places += len(levels) > 0
+                under += len(levels) > 1 and levels[1] - levels[0] < STOREY
+        return under / max(places, 1)
+
+
+class Guards:
+    """The guarded ground of the map. The cages of the zoo are left out."""
+
+    def __init__(self, rows):
+        self.map = bytearray(MAP_WIDTH * MAP_HEIGHT)
+        for value, names in (1, ("CITY", "JUSTICE")), (0, ("NO_GUARD", "ZOO_MOONGLOW")):
+            for row in rows:
+                if row.name.startswith(names):
+                    for start, end in self.columns(row.box):
+                        self.map[start:end] = bytes([value]) * (end - start)
+
+    def columns(self, box):
+        """Yield where each column of box begins and ends."""
+        x, y, width, height = box[:4]
+        for i in range(max(x, 0), min(x + width, MAP_WIDTH)):
+            yield i * MAP_HEIGHT + max(y, 0), i * MAP_HEIGHT + min(y + height, MAP_HEIGHT)
+
+    def share(self, box):
+        """Return which part of box is guarded."""
+        return sum(self.map.count(1, *column) for column in self.columns(box)) / max(box[2] * box[3], 1)
+
 
 def begins(tag, name):
     """Report whether the server finds tag in front of name."""
@@ -168,7 +221,7 @@ def banks_of(box, banks):
 
 def people(templates):
     """Return how many people come to a box. Man and woman, number and number + 1000, share a limit."""
-    return sum(limit for number, (limit, human) in templates.items() if human and number - 1000 not in templates)
+    return sum(kind.limit for number, kind in templates.items() if kind.human and number - 1000 not in templates)
 
 
 def tiles(box):
@@ -188,6 +241,18 @@ def check_zoo(rows):
             yield f"row {row.number} {row.name}: the box reaches out of the boxes ZOO_MOONGLOW"
 
 
+def check_towns(rows, guards):
+    """Yield a line for each town without a bank, and for each bank without guards."""
+    banks = [row for row in rows if begins("BANK", row.name)]
+    for row in rows:
+        town = row.name.removeprefix("CITY_")
+        if town not in (row.name, "COVE") and not any(begins("BANK_" + town, bank.name) for bank in banks):
+            yield f"row {row.number} {row.name}: the town has no bank"
+    for bank in banks:
+        if guards.share(bank.box) < 1 and bank.name != "BANK_BUCDEN":
+            yield f"row {bank.number} {bank.name}: the bank has no guards"
+
+
 def check_monsters(templates):
     """Yield a line for each monster that a box can have and that produces nothing."""
     for number, body in templates:
@@ -203,16 +268,18 @@ def check(rundir):
     banks = read_banks(rundir / "uogolddemo/resregions.txt")
     world = World(rundir)
     rows = list(read_rows(rundir / "uogolddemo/regions.txt"))
+    guards = Guards(rows)
     yield from check_monsters(templates)
     yield from check_zoo(rows)
+    yield from check_towns(rows, guards)
     seen, numbers = {}, set()
     for number, box, name, music, words in rows:
         row = f"row {number} {name}"
         kind = name.split("_")[0]
-        want = 0 if name.startswith("OCEAN_LOSTLANDS") else MUSIC.get(kind, music)
-        if music != want:
-            yield f"{row}: music {music}, want {want}"
-        if words.isdigit():
+        want = [0] if name.startswith("OCEAN_LOSTLANDS") else MUSIC.get(kind, [music])
+        if music not in want:
+            yield f"{row}: music {music}, want {' or '.join(map(str, want))}"
+        if words.isdigit() or len(words) > 40 - (music != 0):
             yield f"{row}: the name for players is {words}"
         x, y, width, height, lowest, highest = box
         if number in numbers or min(width, height, highest - lowest) < 0:
@@ -239,6 +306,14 @@ def check(rundir):
         wanted = people(tags[tag])
         if not world.has_room(box, wanted):
             yield f"{row}: fewer than {wanted} free tiles for its people"
+        kinds = tags[tag].values()
+        part = guards.share(box)
+        if part > 1 / 10 and any(kind.monster for kind in kinds):
+            yield f"{row}: {part:.0%} of the box of these monsters is guarded"
+        if width * height <= ROOM and any(kind.human and not kind.keeper for kind in kinds):
+            part = world.under_floor(box)
+            if part > 1 / 4:
+                yield f"{row}: {part:.0%} of the places lie under the floor"
 
 
 def main():
