@@ -327,6 +327,9 @@ member obj Q5OI = Q61K;
 
 trigger pathfound(0x08) {
 	replyTo(this, this, "@InternalScavenger");
+	if ((containedBy(Q5OI) != NULL()) || isLockedDown(Q5OI)) {
+		return(0x00);
+	}
 	if (0x00) {
 		string Q4Q1 = getName(Q5OI);
 		bark(this, "I found something to scavenge...");
