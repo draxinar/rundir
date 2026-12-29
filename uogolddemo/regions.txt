@@ -756,7 +756,7 @@ version 64207
  5744  3649  2094   163   209  -127   127            0 CITY_MAGINCIA 15 0 0 0 0 Magincia
  5760  3684  2064    20     8  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
  5761  3692  2056    12    24  -127   127            0 COUNCIL_MAGINCIA 0 0 0 0 0 High Council of Magincia
- 5762  3692  2056    12    24  -127   127            0 TEMPLE_MAGINCIA 0 0 0 0 0 Temple of Magincia
+ 5762  3736  2056     7    18     0    20            0 TEMPLE_MAGINCIA 0 0 0 0 0 Temple of Magincia
  5775  3656  2136    16     8  -127   127            0 MINERSGUILD_MAGINCIA 0 0 0 0 0 Magincia Miner's Guild
  5776  3664  2128     8    24  -127   127            0 MINERSGUILD_MAGINCIA 0 0 0 0 0 Magincia Miner's Guild
  5790  3712  2120    16    16  -127   127            0 TINKER_MAGINCIA 0 0 0 0 0 The Tic - Toc Shop in Magincia
