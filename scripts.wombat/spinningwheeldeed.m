@@ -37,6 +37,10 @@ trigger targetloc {
 	if (!isInMap(place)) {
 		return(0x00);
 	}
+	if (getDistanceInTiles(place, getLocation(user)) > 0x12) {
+		systemMessage(user, "That location is too far away.");
+		return(0x00);
+	}
 	systemMessage(user, "Targetloc called");
 	if (!(hasObjVar(this, "ObjSelected"))) {
 		int Q4VQ = getTileHeight(0x1019);

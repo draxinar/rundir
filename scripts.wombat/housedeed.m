@@ -114,6 +114,10 @@ trigger targetloc {
 	if (!Q58Z(user, this)) {
 		return(0x00);
 	}
+	if (getDistanceInTiles(place, getLocation(user)) > 0x12) {
+		barkTo(user, user, "That location is too far away.");
+		return(0x00);
+	}
 	obj Q5AO = Q4WU(this, user, place);
 	if (Q5AO != NULL()) {
 		int Q5ND = Q4WZ(Q5AO, this, user);
