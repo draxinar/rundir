@@ -28,6 +28,11 @@ trigger message("IAmHere") {
 		Q4R6 = oprlist(guilds[i], 0x00);
 		if (Q4R6 == Q55K) {
 			Q4QI = 0x01;
+			list entry;
+			copyList(entry, guilds[i]);
+			int type = args[0x03];
+			setItem(entry, type, 0x03);
+			setItem(guilds, entry, i);
 		}
 	}
 	if (!Q4QI) {

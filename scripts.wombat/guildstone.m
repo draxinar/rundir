@@ -1015,6 +1015,7 @@ trigger genericgump(0x0E) {
 		return(0x00);
 	}
 	setObjVar(this, "guildType", type);
+	report("IAmHere");
 	callback(this, 0x00093A80, 0x06);
 	refresh();
 	open(user, 0x02, 0x00);
