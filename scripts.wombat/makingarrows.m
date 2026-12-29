@@ -20,13 +20,11 @@ trigger typeselected(0x28) {
 	int Q565;
 	int Q4Q1;
 	obj Q5C5;
-	obj owner = getTopmostContainer(feathers);
-	if (isMobile(owner) && (owner != this)) {
+	if (isDenied(feathers, this)) {
 		detachScript(this, "makingarrows");
 		return(0x00);
 	}
-	owner = getTopmostContainer(shafts);
-	if (isMobile(owner) && (owner != this)) {
+	if (isDenied(shafts, this)) {
 		detachScript(this, "makingarrows");
 		return(0x00);
 	}

@@ -26,6 +26,13 @@ trigger targetobj {
 		bark(user, "I am too far away to do that.");
 		return(0x00);
 	}
+	if (isOutOfReach(usedon, user)) {
+		return(0x00);
+	}
+	if (isSecure(usedon)) {
+		systemMessage(user, "That is secure.");
+		return(0x00);
+	}
 	if (!hasObjVar(usedon, "trapLevel")) {
 		systemMessage(user, "That doesn't appear to be trapped.");
 		return(0x00);

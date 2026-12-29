@@ -9377,3 +9377,5 @@ visit
 visitor
 entry
 isSecure
+isShutAway
+isOutOfReach

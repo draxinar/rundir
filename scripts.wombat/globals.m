@@ -443,16 +443,35 @@ function int isSecure(obj it) {
 	return(isLockedDown(it) && hasObjVar(it, "securedBy"));
 }
 
-function int isDenied(obj it, obj user) {
+function int isShutAway(obj it) {
+	it = containedBy(it);
+	while (it != NULL()) {
+		if (hasObjVar(it, "isLocked")) {
+			return(0x01);
+		}
+		it = containedBy(it);
+	}
+	return(0x00);
+}
+
+function int isOutOfReach(obj it, obj user) {
 	obj holder = getTopmostContainer(it);
-	if ((holder != user) && (isMobile(holder) || !canSeeObj(user, it))) {
+	if (isShutAway(it) || ((holder != user) && (isMobile(holder) || !canSeeObj(user, it)))) {
 		systemMessage(user, "I can't reach that.");
+		return(0x01);
+	}
+	return(0x00);
+}
+
+function int isDenied(obj it, obj user) {
+	if (isOutOfReach(it, user)) {
 		return(0x01);
 	}
 	if (isLockedDown(it)) {
 		systemMessage(user, "That is locked down.");
 		return(0x01);
 	}
+	obj holder = getTopmostContainer(it);
 	if (hasScript(holder, "lockdown")) {
 		list visit = it, user;
 		return(!messageret(user, holder, "mayReach", visit));

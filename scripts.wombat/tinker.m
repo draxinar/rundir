@@ -375,6 +375,12 @@ trigger targetobj {
 		}
 	}
 	if (Q5L6 != 0x00) {
+		if (isReserved(usedon, user, "That belongs to someone else.")) {
+			if (hasObjVar(this, "inUse")) {
+				removeObjVar(this, "inUse");
+			}
+			return(0x00);
+		}
 		destroyOne(usedon);
 		if (hasObjVar(usedon, "inUse")) {
 			removeObjVar(usedon, "inUse");

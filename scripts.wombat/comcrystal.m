@@ -239,6 +239,14 @@ function int Q4CL(obj it, obj user) {
 	if (power <= 0x00) {
 		return(0x00);
 	}
+	if ((Q4E2 == NULL()) && !canSeeObj(user, it)) {
+		systemMessage(user, "I can't reach that.");
+		return(0x01);
+	}
+	if (isAtHome(it)) {
+		systemMessage(user, "That belongs to someone else.");
+		return(0x01);
+	}
 	if (hasScript(it, "lockdown")) {
 		systemMessage(user, "That is locked down.");
 		return(0x01);
