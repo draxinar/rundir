@@ -246,6 +246,34 @@ function obj Q4YP(obj user, loc where) {
 	return(NULL());
 }
 
+function int isWithin(obj multi, loc place) {
+	loc low;
+	loc high;
+	if (!getMultiExtents(getMultiType(multi), low, high)) {
+		return(0x00);
+	}
+	loc at = getLocation(multi);
+	int x = getX(place) - getX(at);
+	int y = getY(place) - getY(at);
+	return((x >= getX(low)) && (x <= getX(high)) && (y >= getY(low)) && (y <= getY(high)));
+}
+
+function obj multiAround(loc place) {
+	list near;
+	getObjectsInRange(near, place, 0x06);
+	int num = numInList(near);
+	for (int i = 0x00; i < num; i++) {
+		obj it = near[i];
+		if (isMultiComp(it)) {
+			obj multi = getMultiSlaveId(it);
+			if (isWithin(multi, place)) {
+				return(multi);
+			}
+		}
+	}
+	return(NULL());
+}
+
 function void Q4WQ(obj house, obj it) {
 	list Q5AV;
 	if (hasObjListVar(house, "vendors")) {

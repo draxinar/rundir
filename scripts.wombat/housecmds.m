@@ -123,12 +123,31 @@ trigger targetobj {
 		systemMessage(speaker, "You must be in your house to do this.");
 		return(0x01);
 	}
+	if (usedon == NULL()) {
+		return(0x01);
+	}
+	loc place = getLocation(usedon);
+	int inside = isWithin(multi, place);
+	if (!inside) {
+		if ((action == 0x01) || (action == 0x03)) {
+			systemMessage(speaker, "You can only lock down an object in a house!");
+			return(0x01);
+		}
+		if (((action == 0x02) || (action == 0x04)) && (multiAround(place) != NULL())) {
+			systemMessage(speaker, "You must be in a house you own!");
+			return(0x01);
+		}
+		if ((action == 0x08) && isPlayer(usedon)) {
+			systemMessage(speaker, "You may not eject someone who is not in your house!");
+			return(0x01);
+		}
+	}
 	if (action == 0x01) {
 		if (hasScript(usedon, "lockdown")) {
 			systemMessage(speaker, "This is already locked down!");
 			return(0x01);
 		}
-		if (isMultiComp(usedon)) {
+		if (isMultiComp(usedon) || isMobile(usedon)) {
 			systemMessage(speaker, "You cannot lock that down!");
 			return(0x01);
 		}
@@ -154,6 +173,10 @@ trigger targetobj {
 	if (action == 0x03) {
 		if (hasObjVar(usedon, "securedBy")) {
 			systemMessage(speaker, "This is already secure!");
+			return(0x01);
+		}
+		if (isMultiComp(usedon) || isMobile(usedon)) {
+			systemMessage(speaker, "You may not secure this container!");
 			return(0x01);
 		}
 		attachScript(usedon, "lockdown");
@@ -191,11 +214,13 @@ trigger targetobj {
 		concat(msg, " has been banned from this house.");
 		systemMessage(speaker, msg);
 		systemMessage(usedon, "You have been banned from this house.");
-		loc banLoc = getLocation(this);
-		moveDir(banLoc, 0x04);
-		moveDir(banLoc, 0x04);
-		moveDir(banLoc, 0x04);
-		teleport(usedon, banLoc);
+		if (inside) {
+			loc banLoc = getLocation(this);
+			moveDir(banLoc, 0x04);
+			moveDir(banLoc, 0x04);
+			moveDir(banLoc, 0x04);
+			teleport(usedon, banLoc);
+		}
 		return(0x01);
 	}
 	if (action == 0x08) {

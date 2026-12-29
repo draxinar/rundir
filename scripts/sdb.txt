@@ -9304,3 +9304,12 @@ fits
 "Invalid location. Guildstones may only be placed in a house that you own and which has no other guildstones in it."
 "zoo_moonglow"
 refuse
+inside
+isWithin
+"You can only lock down an object in a house!"
+multiAround
+"You must be in a house you own!"
+"You may not eject someone who is not in your house!"
+"You may not secure this container!"
+low
+high
