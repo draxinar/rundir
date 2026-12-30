@@ -475,7 +475,11 @@ function void Q58I(obj multi, obj Q5WA) {
 }
 
 function int Q58Q(obj multi) {
-	return(hasObjVar(multi, "guildstone"));
+	if (!hasObjVar(multi, "guildstone")) {
+		return(0x00);
+	}
+	obj stone = getObjVar(multi, "guildstone");
+	return(hasScript(stone, "guildstone"));
 }
 
 function obj Q58M(obj multi) {
