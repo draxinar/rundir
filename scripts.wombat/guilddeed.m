@@ -12,16 +12,16 @@ function obj home(obj user, loc place) {
 		return(NULL());
 	}
 	obj house = multiUnder(place);
-	if (house == NULL()) {
-		barkTo(user, user, "You can only place a guildstone in a house or on a ship.");
+	if (Q4S1(house) < 0x00) {
+		barkTo(user, user, "You can only place a guildstone in a house.");
 		return(NULL());
 	}
 	if (!Q593(house, user)) {
-		barkTo(user, user, "You can only place a guildstone in a house or ship you own!");
+		barkTo(user, user, "You can only place a guildstone in a house you own!");
 		return(NULL());
 	}
 	if (Q58Q(house)) {
-		barkTo(user, user, "Only one guildstone may reside in a given house or ship.");
+		barkTo(user, user, "Only one guildstone may reside in a given house.");
 		return(NULL());
 	}
 	if (isAtDoorOrSteps(place)) {
