@@ -63,7 +63,11 @@ function void Q5JV(obj this) {
 	postText = Q636;
 	Q4SF(Q65M);
 	string way = getDirection(getLocation(Q48I), getLocation(this));
-	list Q5Y7 = "  I can be found", getDistance(getLocation(Q48I), getLocation(this)), way, "of here. When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	string far = getDistance(getLocation(Q48I), getLocation(this));
+	list Q5Y7 = "  I can be found", far, way, "of here. When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	if (far == "right here") {
+		Q5Y7 = "  I can be found right here.", "Look thee " + way + ".", "When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	}
 	if (way == "right here") {
 		Q5Y7 = "  I can be found right here.", "When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
 	}
