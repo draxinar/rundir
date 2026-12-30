@@ -114,13 +114,18 @@ trigger message("updateBounty") {
 		int Q5FW = oprlist(Q490[i], 0x01);
 		debugMessage("updating existing bounty from " + Q5FW + " to " + bounty + ".");
 		if (Q5FW == bounty) {
-			return(0x01);
-		}
-		removeItem(Q490, i);
-		if (bounty > 0x00) {
-			Q45H = addBounty(args);
-			if (i < Q45H) {
-				i = Q45H;
+			int murderCount = oprlist(oprlist(Q490[i], 0x03), 0x00);
+			if (murderCount == oprlist(args[0x03], 0x00)) {
+				return(0x01);
+			}
+			setItem(Q490, args, i);
+		} else {
+			removeItem(Q490, i);
+			if (bounty > 0x00) {
+				Q45H = addBounty(args);
+				if (i < Q45H) {
+					i = Q45H;
+				}
 			}
 		}
 		start = Q4T6();
