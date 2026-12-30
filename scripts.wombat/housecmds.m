@@ -1,5 +1,54 @@
 inherits housestuff;
 
+function void findBanned(obj house, list banned, list names) {
+	if (hasObjListVar(house, "bans")) {
+		getObjListVar(banned, house, "bans");
+		getObjListVar(names, house, "banNames");
+	}
+	return();
+}
+
+function void setBanned(obj house, list banned, list names) {
+	if (numInList(banned) > 0x00) {
+		setObjVar(house, "bans", banned);
+		setObjVar(house, "banNames", names);
+	} else {
+		removeObjVar(house, "bans");
+		removeObjVar(house, "banNames");
+	}
+	return();
+}
+
+function void showBanned(obj house, obj user) {
+	list banned;
+	list names;
+	findBanned(house, banned, names);
+	list window = "{ resizepic 0 0 5170 620 460 }", "{ text 40 30 0 0 }", "{ button 420 410 247 248 1 0 1 }", "{ button 490 410 241 242 1 0 0 }";
+	list texts = "Lift a ban from the house";
+	for (int i = 0x00; i < numInList(banned); i++) {
+		obj guest = banned[i];
+		int x = 0x28 + ((i / 0x11) * 0xB9);
+		int y = 0x3C + ((i % 0x11) * 0x14);
+		appendToList(window, "{ radio " + x + " " + y + " 208 209 0 " + objtoint(guest) + " }");
+		appendToList(window, "{ text " + (x + 0x19) + " " + y + " 0 " + (i + 0x01) + " }");
+	}
+	concatList(texts, names);
+	openGenericGump(this, user, 0x01, 0x0A, 0x14, window, texts);
+	return();
+}
+
+function void watch(obj house) {
+	if (hasObjListVar(house, "bans") && !hasCallback(this, 0x01)) {
+		callback(this, 0x01, 0x01);
+	}
+	return();
+}
+
+trigger objectloaded {
+	watch(getMultiSlaveId(this));
+	return(0x01);
+}
+
 function int heeds(obj house, obj speaker) {
 	if (!Q4X6(house, speaker)) {
 		return(0x00);
@@ -68,6 +117,15 @@ trigger speech("*i ban thee*") {
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x07);
 	targetObj(speaker, this);
+	return(0x00);
+}
+
+trigger speech("*i wish to lift a ban*") {
+	obj multi = getMultiSlaveId(this);
+	if (!heeds(multi, speaker)) {
+		return(0x01);
+	}
+	showBanned(multi, speaker);
 	return(0x00);
 }
 
@@ -161,6 +219,14 @@ function int putOut(obj guest) {
 		}
 	}
 	return(0x00);
+}
+
+function int isInside(obj house, loc place) {
+	int kind = Q4S1(house);
+	if ((kind == 0x0C) || (kind == 0x0D)) {
+		return(multiAround(place) == house);
+	}
+	return(multiUnder(place) == house);
 }
 
 trigger targetobj {
@@ -266,23 +332,28 @@ trigger targetobj {
 		return(0x01);
 	}
 	if (action == 0x07) {
-		if (inside) {
+		list banned;
+		list names;
+		findBanned(multi, banned, names);
+		if (isInList(banned, usedon)) {
+			systemMessage(speaker, "This person is already banned!");
+			return(0x01);
+		}
+		if (numInList(banned) >= 0x32) {
+			systemMessage(speaker, "The ban limit for this house has been reached!");
+			return(0x01);
+		}
+		if (isInside(multi, place)) {
 			if (!putOut(usedon)) {
 				systemMessage(speaker, "You cannot eject this person!");
 				return(0x01);
 			}
 		}
-		list banned;
-		if (hasObjListVar(multi, "bannedPlayers")) {
-			getObjListVar(banned, multi, "bannedPlayers");
-		}
-		if (isInList(banned, usedon)) {
-			systemMessage(speaker, "This person is already banned!");
-			return(0x01);
-		}
-		appendToList(banned, usedon);
-		setObjVar(multi, "bannedPlayers", banned);
 		string name = getName(usedon);
+		appendToList(banned, usedon);
+		appendToList(names, name);
+		setBanned(multi, banned, names);
+		watch(multi);
 		string msg = name;
 		concat(msg, " has been banned from this house.");
 		systemMessage(speaker, msg);
@@ -300,6 +371,46 @@ trigger targetobj {
 		systemMessage(speaker, msg);
 		systemMessage(usedon, "You have been ejected from this house. If you persist in entering, you may be banned from the house.");
 		return(0x01);
+	}
+	return(0x01);
+}
+
+trigger callback(0x01) {
+	obj house = getMultiSlaveId(this);
+	watch(house);
+	list near;
+	getPlayersInRange(near, getLocation(house), 0x12);
+	for (int i = 0x00; i < numInList(near); i++) {
+		obj guest = near[i];
+		if (isBanned(house, guest)) {
+			if (isInside(house, getLocation(guest))) {
+				if (putOut(guest)) {
+					systemMessage(guest, "You may not enter this house.");
+				}
+			}
+		}
+	}
+	return(0x01);
+}
+
+trigger genericgump(0x01) {
+	obj house = getMultiSlaveId(this);
+	if (!Q4X6(house, user) || (closeId != 0x01) || (numInList(selectList) == 0x00)) {
+		return(0x01);
+	}
+	int pick = selectList[0x00];
+	list banned;
+	list names;
+	findBanned(house, banned, names);
+	for (int i = 0x00; i < numInList(banned); i++) {
+		obj guest = banned[i];
+		if (objtoint(guest) == pick) {
+			removeItem(banned, i);
+			removeItem(names, i);
+			setBanned(house, banned, names);
+			systemMessage(user, "The ban is lifted.");
+			return(0x01);
+		}
 	}
 	return(0x01);
 }

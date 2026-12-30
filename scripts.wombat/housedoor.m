@@ -13,7 +13,19 @@ trigger creation {
 	return(0x01);
 }
 
+trigger enterrange(0x01) {
+	if (!isBanned(getMultiSlaveId(this), target)) {
+		return(0x01);
+	}
+	systemMessage(target, "You may not enter this house.");
+	return(0x00);
+}
+
 trigger use {
+	if (isBanned(getMultiSlaveId(this), user)) {
+		systemMessage(user, "You may not enter this house.");
+		return(0x00);
+	}
 	Q4D1(this, user, "house");
 	if (hasObjVar(this, "isLocked")) {
 		obj multi = getMultiSlaveId(this);

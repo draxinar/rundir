@@ -17,6 +17,18 @@ function int Q4X3(obj Q5AK, int state) {
 	return(Q5NC);
 }
 
+function int isBanned(obj house, obj guest) {
+	if (!hasObjListVar(house, "bans")) {
+		return(0x00);
+	}
+	list banned;
+	getObjListVar(banned, house, "bans");
+	if (!isInList(banned, guest)) {
+		return(0x00);
+	}
+	return(!Q4X6(house, guest) && !isEditing(guest));
+}
+
 function int isWithinAny(list multis, loc place) {
 	for (int i = 0x00; i < numInList(multis); i++) {
 		obj multi = multis[i];

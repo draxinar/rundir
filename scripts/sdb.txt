@@ -9415,3 +9415,21 @@ goal
 "Only one guildstone may reside in a given house."
 heeds
 "You cannot eject a friend of the house!"
+findBanned
+"bans"
+"banNames"
+setBanned
+showBanned
+"{ resizepic 0 0 5170 620 460 }"
+"{ text 40 30 0 0 }"
+"{ button 420 410 247 248 1 0 1 }"
+"{ button 490 410 241 242 1 0 0 }"
+"Lift a ban from the house"
+"{ radio "
+watch
+"*i wish to lift a ban*"
+isInside
+"The ban limit for this house has been reached!"
+isBanned
+"You may not enter this house."
+"The ban is lifted."
