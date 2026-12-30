@@ -9414,3 +9414,4 @@ goal
 "You can only place a guildstone in a house you own!"
 "Only one guildstone may reside in a given house."
 heeds
+"You cannot eject a friend of the house!"

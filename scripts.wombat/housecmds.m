@@ -257,11 +257,15 @@ trigger targetobj {
 		}
 		return(0x01);
 	}
+	if (!isPlayer(usedon)) {
+		systemMessage(speaker, "You cannot eject that from the house!");
+		return(0x01);
+	}
+	if (Q4X6(multi, usedon)) {
+		systemMessage(speaker, "You cannot eject a friend of the house!");
+		return(0x01);
+	}
 	if (action == 0x07) {
-		if (!isPlayer(usedon)) {
-			systemMessage(speaker, "You cannot eject that from the house!");
-			return(0x01);
-		}
 		if (inside) {
 			if (!putOut(usedon)) {
 				systemMessage(speaker, "You cannot eject this person!");
@@ -286,10 +290,6 @@ trigger targetobj {
 		return(0x01);
 	}
 	if (action == 0x08) {
-		if (!isPlayer(usedon)) {
-			systemMessage(speaker, "You cannot eject that from the house!");
-			return(0x01);
-		}
 		if (!putOut(usedon)) {
 			systemMessage(speaker, "You cannot eject this person!");
 			return(0x01);
