@@ -45,16 +45,28 @@ function void Q4SF(int Q65M) {
 
 function void Q5JV(obj this) {
 	list Q5ZN;
-	obj Q48I = findClosestBBoard(getLocation(this));
-	obj Q58D = createNoResObjectIn(0x0EB0, Q48I);
+	obj Q58D = getObjVar(this, "myBoardPost");
+	if (!isValid(Q58D)) {
+		Q58D = createNoResObjectIn(0x0EB0, findClosestBBoard(getLocation(this)));
+	}
+	obj Q48I = containedBy(Q58D);
 	loc Q5M7;
 	string Q496;
 	string Q636;
 	list Q5JR = "Escort needed", "Guard needed", "I need an escort!", "Traveling companion?", "Seeking companion", "Now hiring", "Hiring a guard", "Hiring an escort", "Seeking escort";
 	Q636 = Q5JR[random(0x00, numInList(Q5JR) - 0x01)];
-	list postText = Q636;
+	list postText;
+	if (hasObjListVar(Q58D, "postText")) {
+		getObjListVar(postText, Q58D, "postText");
+		Q636 = postText[0x00];
+	}
+	postText = Q636;
 	Q4SF(Q65M);
-	list Q5Y7 = "  I can be found", getDistance(getLocation(Q48I), getLocation(this)), getDirection(getLocation(Q48I), getLocation(this)) + "", "of here. When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	string way = getDirection(getLocation(Q48I), getLocation(this));
+	list Q5Y7 = "  I can be found", getDistance(getLocation(Q48I), getLocation(this)), way, "of here. When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	if (way == "right here") {
+		Q5Y7 = "  I can be found right here.", "When thou dost find", "me, look at me close to accept", "the task of taking me to", Q4RI(Q4O8) + ".", "    " + getName(this);
+	}
 	string blah;
 	for (int Q53X = 0x00; Q53X < numInList(Q48N); Q53X++) {
 		blah = Q48N[Q53X];
@@ -177,9 +189,7 @@ trigger creation {
 
 trigger objectloaded {
 	if (hasObjVar(this, "isWaitingForEscort")) {
-		if (!isValid(getObjVar(this, "myBoardPost"))) {
-			Q5JV(this);
-		}
+		Q5JV(this);
 	}
 	return(0x01);
 }

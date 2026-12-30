@@ -9434,3 +9434,6 @@ isBanned
 "You may not enter this house."
 "The ban is lifted."
 "msgTime"
+way
+"  I can be found right here."
+"When thou dost find"
