@@ -129,7 +129,7 @@ function void Q4CQ(obj speaker) {
 		bark(this, Q58D);
 		return();
 	}
-	if (isMurderer(speaker) || (getFameLevel(speaker) < 0x03)) {
+	if (isMurderer(speaker)) {
 		Q5H7 = "Thou art not worthy of being a member of our fraternity.", "The guards will not accept thee until thy reputation improves.", "Thou hast not the unblemished record we expect from our members.", "Thy record is not good enough to join the guards.", "Only those of utmost probity are accepted into the guards.", "Only the very best of citizens may join the guards.", "Thou dost not qualify for the virtue guards; thy record is not good enough.";
 		Q58D = Q5H7[random(0x00, numInList(Q5H7) - 0x01)];
 		bark(this, Q58D);

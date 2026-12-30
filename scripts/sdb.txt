@@ -9409,3 +9409,4 @@ tiles
 isAtGoal
 goal
 "town_ocllo"
+" Thy shield is in thy backpack. Be sure that thou dost not lose thy reputation, or else thou shalt lose thy life with it."

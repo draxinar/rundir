@@ -1,15 +1,7 @@
 inherits guildbase;
 
 trigger message("checkGuildRequirements") {
-	int Q56Y = 0x01;
-	if (getFameLevel(this) < 0x03) {
-		Q56Y = 0x00;
-	} else {
-		if (isMurderer(this)) {
-			Q56Y = 0x00;
-		}
-	}
-	setObjVar(this, "metGuildRequirements", Q56Y);
+	setObjVar(this, "metGuildRequirements", !isMurderer(this));
 	return(0x01);
 }
 
@@ -36,14 +28,6 @@ trigger message("removedFromSpecialGuild") {
 
 trigger message("addedToSpecialGuild") {
 	setObjVar(this"displayGuildAbbr", 0x01);
-	return(0x01);
-}
-
-trigger famechanged {
-	if (getFameLevel(this) < 0x03) {
-		systemMessage(this, "You are no longer famous enough to remain in your guild.");
-		Q5MP(this);
-	}
 	return(0x01);
 }
 
