@@ -15,14 +15,6 @@ trigger callback(0x2F) {
 
 trigger objectloaded {
 	callback(this, 0x01, 0x2F);
-	list Q4E4;
-	getContents(Q4E4, this);
-	for (int i = numInList(Q4E4); i; i--) {
-		if (hasObjVar(Q4E4[0x00], "killer")) {
-			deleteObject(Q4E4[0x00]);
-		}
-		removeItem(Q4E4, 0x00);
-	}
 	return(0x00);
 }
 
@@ -47,12 +39,15 @@ trigger lookedat {
 
 forward void postKillerToBB(list args);
 
-trigger message("clearBounties") {
+trigger message("keepBounties") {
 	list Q4E4;
 	getContents(Q4E4, this);
 	for (int i = numInList(Q4E4); i; i--) {
 		if (hasObjVar(Q4E4[0x00], "killer")) {
-			deleteObject(Q4E4[0x00]);
+			obj killer = getObjVar(Q4E4[0x00], "killer");
+			if (!isInList(args, killer)) {
+				deleteObject(Q4E4[0x00]);
+			}
 		}
 		removeItem(Q4E4, 0x00);
 	}
@@ -325,10 +320,19 @@ function void postKillerToBB(list args) {
 		int Q4UT = oprlist(args[0x03], 0x02);
 		int Q4UR = oprlist(args[0x03], 0x03);
 		int Q5TN = oprlist(args[0x03], 0x04);
+		string news = Q522 + " " + bounty + " " + murderCount + " " + Q5RO + " " + Q4UT + " " + Q4UR + " " + Q5TN;
 		obj Q58D = Q5K6(this, killer);
 		if (Q58D == NULL()) {
 			Q58D = createNoResObjectIn(0x0EB0, this);
+		} else {
+			if (hasObjVar(Q58D, "news")) {
+				string told = getObjVar(Q58D, "news");
+				if (told == news) {
+					return();
+				}
+			}
 		}
+		setObjVar(Q58D, "news", news);
 		setObjVar(Q58D, "killer", killer);
 		string Q5Y5;
 		string Q5Y6;
