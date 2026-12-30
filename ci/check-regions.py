@@ -78,6 +78,12 @@ def read_templates(path):
         yield int(number), body
 
 
+def read_words(body, key):
+    """Return the words of the line <key { TAG NUMBER ... }> or <key TAG> of a template."""
+    line = re.search(rf"^<{key}\s+([^>]*)>", body, re.M)
+    return re.findall(r"[^\s{}]+", line[1].upper()) if line else []
+
+
 Kind = namedtuple("Kind", "limit frequency thing human keeper monster")
 
 
@@ -85,11 +91,7 @@ def read_tags(templates):
     """Return for each tag, in the server's order, its templates as {number: Kind}."""
     tags = {}
     for number, body in templates:
-        region = re.search(r"^<region\s+([^>]*)>", body, re.M)
-        if not region:
-            continue
-        limit = re.search(r"^<regionlimit\s+([^>]*)>", body, re.M)
-        words = re.findall(r"[^\s{}]+", limit[1].upper()) if limit else []
+        words = read_words(body, "regionlimit")
         limits = dict(zip(words[::2], map(int, words[1::2])))
         frequency = re.search(r"^<frequency\s+(\d+)", body, re.M)
         frequency = int(frequency[1]) if frequency else 0
@@ -97,7 +99,7 @@ def read_tags(templates):
         human = re.search(r"^<type\s+\w+\s+40[01]\b", body, re.M) is not None
         keeper = re.search(r"^<type\s+SHOPKEEPER\b", body, re.M) is not None
         monster = re.search(r"^<alignment\s+EVIL>", body, re.M) is not None
-        for tag in re.findall(r"[^\s{}]+", region[1].upper())[::2]:
+        for tag in read_words(body, "region")[::2]:
             tags.setdefault(tag, {})[number] = Kind(max(limits.get(tag, 1), 1), frequency, thing, human, keeper, monster)
     return tags
 
@@ -272,6 +274,13 @@ def check_monsters(templates):
             yield f"template {number}: the monster has no production, and is soon back when it dies"
 
 
+def check_limits(templates):
+    """Yield a line for each tag of a template without a limit, and for each limit without its tag."""
+    for number, body in templates:
+        for tag in sorted(set(read_words(body, "region")[::2]) ^ set(read_words(body, "regionlimit")[::2])):
+            yield f"template {number}: {tag} stands in <region> or <regionlimit> alone"
+
+
 def check_tries(rows, tags, banks):
     """Yield a line for each box that gets too few tries for the things that it may hold."""
     for bank in banks:
@@ -298,6 +307,7 @@ def check(rundir):
     rows = list(read_rows(rundir / "uogolddemo/regions.txt"))
     guards = Guards(rows)
     yield from check_monsters(templates)
+    yield from check_limits(templates)
     yield from check_zoo(rows)
     yield from check_towns(rows, guards)
     yield from check_tries(rows, tags, banks)
