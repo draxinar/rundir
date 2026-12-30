@@ -1,102 +1,113 @@
 inherits housestuff;
 
+function int heeds(obj house, obj speaker) {
+	if (!Q4X6(house, speaker)) {
+		return(0x00);
+	}
+	obj here = multiAround(getLocation(speaker));
+	if ((here == house) || (Q4S1(here) < 0x00)) {
+		return(0x01);
+	}
+	return(!Q4X6(here, speaker));
+}
+
 trigger speech("*i wish to lock this down*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Lock what down?");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x01);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*i wish to release this*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Choose the item you wish to release");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x02);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*i wish to secure this*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Choose the item you wish to secure");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x03);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*i wish to unsecure this*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Choose the item you wish to unsecure");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x04);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*i ban thee*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Target the individual to ban from this house.");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x07);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*remove thyself*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	systemMessage(speaker, "Target the individual to eject from this house.");
 	setObjVar(this, "cmdSpeaker", speaker);
 	setObjVar(this, "cmdAction", 0x08);
 	targetObj(speaker, this);
-	return(0x01);
+	return(0x00);
 }
 
 trigger speech("*i wish to place a trash barrel*") {
 	obj multi = getMultiSlaveId(this);
-	if (!Q4X6(multi, speaker)) {
+	if (!heeds(multi, speaker)) {
 		return(0x01);
 	}
 	loc place = getLocation(speaker);
 	if (multiUnder(place) != multi) {
 		systemMessage(speaker, "You must be in your house to do this.");
-		return(0x01);
+		return(0x00);
 	}
 	if (hasObjVar(multi, "trashBarrel")) {
 		if (isValid(getObjVar(multi, "trashBarrel"))) {
 			systemMessage(speaker, "You already have a trash barrel!");
-			return(0x01);
+			return(0x00);
 		}
 	}
 	if (isAtDoorOrSteps(place)) {
 		systemMessage(speaker, "You cannot place a trash barrel near a door or near steps.");
-		return(0x01);
+		return(0x00);
 	}
 	obj barrel = createNoResObjectAt(0x0E77, place);
 	attachScript(barrel, "trashbarrel");
 	setObjVar(multi, "trashBarrel", barrel);
 	systemMessage(speaker, "You have a new trash barrel.  Three minutes after you put something in the barrel, the trash will be emptied.  Be forewarned, this is permanent!");
-	return(0x01);
+	return(0x00);
 }
 
 function string objection(obj it, string never) {
