@@ -2000,6 +2000,9 @@ function int Q4TP(obj this, obj speaker, string arg) {
 	if (Q603 == "right here") {
 		Q5N7 = "But 'tis " + Q603 + "! Look thee " + Q602 + ".";
 	}
+	if (Q602 == "right here") {
+		Q5N7 = "But 'tis " + Q602 + "!";
+	}
 	bark(this, Q5N7);
 	return(0x00);
 }
