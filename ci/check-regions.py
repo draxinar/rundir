@@ -53,7 +53,7 @@ HIDDEN = {1685, 2625, 3552, 5625, 5744, 6415, 8510}
 # Monsters of Origin's own that produce nothing: the ghosts.
 IDLE = {530}
 
-MUSIC = {"DUNGN": [26], "JUNGLE": [29], "OCEAN": [32], "SWAMP": [33], "TAVERN": [34, 35, 36, 37]}
+MUSIC = {"DUNGN": [26], "DUNGNSMALL": [26], "JUNGLE": [29], "OCEAN": [32], "SWAMP": [33], "TAVERN": [34, 35, 36, 37]}
 
 VERSION = "version 64207"  # The server reads the columns of a row by it.
 
