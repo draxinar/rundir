@@ -388,5 +388,6 @@ function void postKillerToBB(list args) {
 	}
 	setObjVar(Q58D, "postText", postText);
 	setPostTime(Q58D);
+	removeObjVar(Q58D, "msgTime");
 	return();
 }

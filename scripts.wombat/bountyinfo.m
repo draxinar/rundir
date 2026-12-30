@@ -58,6 +58,7 @@ trigger destroyed {
 	if (subject == NULL()) {
 		return(0x01);
 	}
+	bounty = 0x00;
 	Q66G();
 	return(0x01);
 }

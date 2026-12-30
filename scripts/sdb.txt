@@ -9433,3 +9433,4 @@ isInside
 isBanned
 "You may not enter this house."
 "The ban is lifted."
+"msgTime"
