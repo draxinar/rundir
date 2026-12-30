@@ -175,6 +175,25 @@ trigger creation {
 	return(0x01);
 }
 
+trigger objectloaded {
+	if (hasObjVar(this, "isWaitingForEscort")) {
+		if (!isValid(getObjVar(this, "myBoardPost"))) {
+			Q5JV(this);
+		}
+	}
+	return(0x01);
+}
+
+trigger destroyed {
+	if (hasObjVar(this, "myBoardPost")) {
+		obj Q58F = getObjVar(this, "myBoardPost");
+		if (isValid(Q58F)) {
+			deleteObject(Q58F);
+		}
+	}
+	return(0x01);
+}
+
 trigger 0x64 enterrange(0x01) {
 	if (hasObjVar(this, "isWaitingForEscort")) {
 		bark(this, "I am waiting for my escort to " + Q4RI(Q4O8) + ". If thou art interested, check the local bulletin board for details, or just say 'I will take thee.'");

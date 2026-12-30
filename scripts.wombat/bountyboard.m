@@ -18,7 +18,9 @@ trigger objectloaded {
 	list Q4E4;
 	getContents(Q4E4, this);
 	for (int i = numInList(Q4E4); i; i--) {
-		deleteObject(Q4E4[0x00]);
+		if (hasObjVar(Q4E4[0x00], "killer")) {
+			deleteObject(Q4E4[0x00]);
+		}
 		removeItem(Q4E4, 0x00);
 	}
 	return(0x00);
@@ -49,7 +51,9 @@ trigger message("clearBounties") {
 	list Q4E4;
 	getContents(Q4E4, this);
 	for (int i = numInList(Q4E4); i; i--) {
-		deleteObject(Q4E4[0x00]);
+		if (hasObjVar(Q4E4[0x00], "killer")) {
+			deleteObject(Q4E4[0x00]);
+		}
 		removeItem(Q4E4, 0x00);
 	}
 	return(0x01);
