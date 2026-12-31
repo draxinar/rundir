@@ -30,11 +30,13 @@ function void Q5ME(obj it) {
 	}
 	Q5JI = numInList(Q5FK);
 	for (int x = 0x00; x < Q5JI; x++) {
-		objSlot = getObjVar(Q5FK[x], "objSlot");
-		removeObjVar(Q5FK[x], "objSlot");
-		// FIXED: what finds its place taken goes to the backpack
-		if (!equipObj(Q5FK[x], it, objSlot)) {
-			Q51J = toMobile(Q5FK[x], it);
+		// FIXED: what the caster has given away stays as it is, and what finds its place taken goes to the backpack
+		if ((containedBy(Q5FK[x]) == it) && hasObjVar(Q5FK[x], "objSlot")) {
+			objSlot = getObjVar(Q5FK[x], "objSlot");
+			removeObjVar(Q5FK[x], "objSlot");
+			if (!equipObj(Q5FK[x], it, objSlot)) {
+				Q51J = toMobile(Q5FK[x], it);
+			}
 		}
 	}
 	shortcallback(it, 0x01, 0x71);
