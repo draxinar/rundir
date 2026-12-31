@@ -3,12 +3,17 @@ inherits spelskil;
 member int Q4MY;
 
 trigger callback(0x71) {
+	// FIXED: a shape that has begun since the end of the last one needs this script
+	if (hasObjVar(this, "oldBodyType")) {
+		return(0x01);
+	}
 	detachScript(this, "polychec");
 	return(0x01);
 }
 
 function void Q5ME(obj it) {
-	if (Q4MY) {
+	// FIXED: a shape that has begun since the end of the last one ends too
+	if (Q4MY && (!hasObjVar(it, "oldBodyType"))) {
 		return();
 	}
 	int Q51J;
